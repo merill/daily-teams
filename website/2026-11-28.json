@@ -1,0 +1,61 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Teams/teams-viva-experiences.md",
+      "status": "modified",
+      "additions": 49,
+      "deletions": 18,
+      "changes": 67,
+      "patch": "diff --git a/Teams/teams-viva-experiences.md b/Teams/teams-viva-experiences.md\nindex 59abccf..ef98d0d 100644\n--- a/Teams/teams-viva-experiences.md\n+++ b/Teams/teams-viva-experiences.md\n@@ -13,7 +13,7 @@ ms.author: v-lilkafka\n manager: v-jesserowe\n ms.reviewer: adriennet\n ms.topic: how-to\n-ms.date: 2026-01-26T00:00:00.0000000Z\n+ms.date: 2026-11-19T00:00:00.0000000Z\n ms.service: msteams\n ms.subservice: teams-chat\n audience: admin\n@@ -56,11 +56,11 @@ platformId: e6cefe67-e675-0af6-77d5-3c5a5338bfb2\n \n Note\r\n \r\n-Engage storylines in Teams is generally available. Engage communities in Teams is currently in public preview. Features in public preview might not be complete and could undergo changes before the public GA release. They're provided for evaluation purposes only. For more information about Engage communities in Teams, see [Getting started with Viva Engage Communities in Microsoft Teams](https://support.microsoft.com/en-us/office/getting-started-with-viva-engage-communities-in-microsoft-teams-b9fa52b8-4d1f-4ed4-b285-03e2537d3dbe).\r\n+The Engage storylines experience in Teams is generally available. The Engage communities experience in Teams is currently in public preview. Features in public preview might not be complete and could undergo changes before the public GA release. They're provided for evaluation purposes only. For more information about Engage communities in Teams, see [Getting started with Viva Engage Communities in Microsoft Teams](https://support.microsoft.com/en-us/office/getting-started-with-viva-engage-communities-in-microsoft-teams-b9fa52b8-4d1f-4ed4-b285-03e2537d3dbe).\r\n \r\n Viva Engage unites your organization, allowing people to connect with leaders, coworkers, and communities. With Viva Engage, your users can generate ideas, share their work and experiences, and find connection at work.\r\n \r\n-Now, Viva Engage integrates into your users' Teams workflows. This article outlines the technical details of the integration of Viva Engage experiences into Teams and advises IT admins on feature management.\r\n+Viva Engage integrates communities, storylines, notifications, and personalized digest experiences into your users' Teams workflows. This article describes the Viva Engage experiences available in Teams and explains how IT admins can manage them.\r\n \r\n ## Admin requirements for Viva Engage experiences in Teams\r\n \r\n@@ -74,7 +74,7 @@ Before rolling out Viva Engage experiences to Teams, observe the following guide\n \r\n ### User requirements for Viva Engage experiences in Teams\r\n \r\n-To access Engage features, Teams users must have the following licenses:\r\n+To access Engage features, Teams users must have the following:\r\n \r\n - A Microsoft 365 license\r\n - A Microsoft Teams license\r\n@@ -90,7 +90,7 @@ The following Engage features and activities are usable only in the Viva Engage\n - Create communities\r\n - Several right rail features, such as community campaigns and events, aren't currently supported.\r\n \r\n-Engage experiences in Teams aren't available for educational (EDU) tenants, or for tenants that don't support the Engage app, such as special clouds, GCC, and GCC-H.\r\n+Engage experiences in Teams aren't available for educational (EDU) tenants or for tenants that don't support the Engage app, such as special clouds, GCC, and GCC-H.\r\n \r\n Engage experiences in Teams aren't usable for organizations that configure and use [segmentation](/en-us/viva/engage/engage-segmentation/engage-segmentation) in their network. For [multi-tenant organizations](/en-us/entra/identity/multi-tenant-organizations/overview) (MTOs), members of hub tenants can see MTO communities in the Teams navigation. Members of spoke tenants can't see MTO communities.\r\n \r\n@@ -106,7 +106,7 @@ Note\n \r\n **What's happening across your organization** doesn't have a separate setting. To prevent community content from appearing in this section, turn off the **Communities** setting. To prevent storyline content from appearing, turn off the **Storylines** setting.\r\n \r\n-**Set the communities experience in Teams**\r\n+### Set the communities experience in Teams\r\n \r\n To change the communities setting, complete the following steps: \r\n \r\n@@ -118,7 +118,7 @@ To change the communities setting, complete the following steps:\n 6. To enable **communities in Teams**, switch on the toggle.\r\n 7. Choose **Save**.\r\n \r\n-**Set the storylines experience in Teams**\r\n+### Set the storylines experience in Teams\r\n \r\n To change the storyline setting, complete the following steps: \r\n \r\n@@ -145,32 +145,63 @@ Teams chats support storyline pages with the following user features:\n - Receive notifications in Teams for relevant activity in storyline\r\n - Post a storyline or comment on storyline posts on behalf of others as a delegate\r\n - Change the cover photo at the top of their storyline\r\n-- A similar look and feel for Storyline conversations to other messaging experiences in Teams.\r\n+- Experience storyline conversations with a look and feel similar to other messaging experiences in Teams.\r\n \r\n-[Viva Engage Premium](/en-us/viva/engage/setup#set-up-licensing-for-viva-engage) licensed users can use the following features:\r\n+Users with a [Viva Engage Premium](/en-us/viva/engage/setup#set-up-licensing-for-viva-engage) license can use the following features:\r\n \r\n - Assigned leaders can send storyline announcements\r\n - Users can view personal analytics about their storyline\r\n-- Review analytics to get insights into engagement trends, to measure impact and optimize content strategies.\r\n+- Review analytics to understand engagement trends, measure impact, and optimize content strategies.\r\n \r\n-## User experience of Engage communities in Team chats\r\n+## User experience of Engage communities in Teams chats\r\n \r\n The communities in Teams experience includes the following features:\r\n \r\n-**Unified access in Teams**: Find Communities in the Teams navigation pane (Chat app for unified view or Teams and Channels app for split view), which reduces friction and keeps collaboration in one place. Navigation includes the following options: \r\n+### Unified access in Teams\r\n \r\n-- Show (or hide) communities in the nav that are most important to them\r\n-- Create custom sections for tailored organization\r\n+Find Communities in the Teams navigation pane (Chat app for unified view or Teams and Channels app for split view), which reduces friction and keeps collaboration in one place.\r\n+\r\n+Navigation includes the following options:\r\n+\r\n+- Show (or hide) communities that are most important to them.\r\n+- Create custom sections for tailored organization.\r\n - Use a-z or recency-based sort order for the default **Communities** section.\r\n+- Relevant community posts can also appear in a personalized Viva Engage weekly digest delivered through the Teams Activity feed.\r\n \r\n-**Discoverability & Personalization**: Users can browse and join communities aligned with interests and organizational priorities.\r\n+### Discoverability & Personalization\r\n \r\n-**Rich Engagement Features:**\r\n+Users can browse and join communities aligned with interests and organizational priorities.\r\n+\r\n+### Rich Engagement Features\r\n \r\n - Users can scroll through the community feed, post discussions, questions, praise, or polls, react to posts and see who else reacts, and create announcements (if an admin).\r\n - Delegated posting for designated roles (requires delegate set up in Viva Engage).\r\n-- Notifications for announcements, user mentions and other community experiences appear in the Teams Activity feed. Users can deep-link into these new experiences.\r\n+- Notifications for announcements, user mentions, and other community experiences appear in the Teams Activity feed. Users can deep-link into these new experiences.\r\n - Use community-scoped search to search in communities for specific content, or search across communities with the Teams search bar.\r\n - Join and engage with events in communities: ask questions, upvote, view live, or rewatch events.\r\n - Review analytics for insight into engagement trends (requires premium Viva Engage license).\r\n-- Manage community settings, membership, admin, and expert roles seamlessly from the new experience (community admin only).\n\\ No newline at end of file\n+- Manage community settings, membership, admin, and expert roles seamlessly from the new experience (community admin only).\r\n+\r\n+## Viva Engage weekly digest in Teams\r\n+\r\n+Viva Engage can deliver a personalized weekly digest in the Teams Activity feed. The digest helps users catch up on relevant Viva Engage content from within Teams.\r\n+\r\n+The weekly digest can include:\r\n+\r\n+- Posts from people the user follows.\r\n+- Posts from communities the user joined.\r\n+- Recommended posts from other storylines and communities in the organization.\r\n+\r\n+From the digest, users can:\r\n+\r\n+- View and reply to posts.\r\n+- React to posts.\r\n+- Follow people.\r\n+- Join communities.\r\n+- Open the related conversation in Viva Engage.\r\n+\r\n+Viva Engage determines whether to deliver the weekly digest through Teams or Outlook based on content relevance and the appropriate delivery channel.\r\n+\r\n+Note\r\n+\r\n+The weekly digest doesn't replace the Viva Engage daily email digest.\n\\ No newline at end of file\n",
+      "baseCommitSha": "0505446eebb5d72ed415afc2fbbac78ae1131bc7",
+      "commitSha": "40198c06414ec3f22e3fc890bfeeb24a2c6b8444",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-11-28 13:26:44 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/teams-viva-experiences.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/teams-viva-experiences",
+      "eventId": "teams-docs:40198c06414ec3f22e3fc890bfeeb24a2c6b8444:modified:Teams/teams-viva-experiences.md",
+      "firstSeenAt": "2026-11-28T21:47:26.551Z",
+      "englishSummary": {
+        "category": "New feature",
+        "headline": "Viva Engage weekly digest in Teams is now documented",
+        "summary": "The article adds a Viva Engage weekly digest experience in the Teams Activity feed, including relevant posts and actions such as replying, reacting, following people, and joining communities. It also updates descriptions of Teams integration and user access.",
+        "adminImpact": "Administrators should be aware that users may receive and interact with personalized Viva Engage digest content in Teams. No administrator action is specified.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 1,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 1 updated, and 0 removed Microsoft Teams documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "New feature",
+        "title": "Microsoft Teams",
+        "summary": "The article adds a Viva Engage weekly digest experience in the Teams Activity feed, including relevant posts and actions such as replying, reacting, following people, and joining communities. It also updates descriptions of Teams integration and user access.",
+        "sourceFiles": [
+          "Teams/teams-viva-experiences.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "New feature",
+        "headline": "Microsoft Teams",
+        "detail": "The article adds a Viva Engage weekly digest experience in the Teams Activity feed, including relevant posts and actions such as replying, reacting, following people, and joining communities. It also updates descriptions of Teams integration and user access."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}

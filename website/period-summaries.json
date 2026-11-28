@@ -801,6 +801,28 @@
         "outputTokens": 1662,
         "costUsd": 0.002309
       }
+    },
+    "2026-11-28": {
+      "headline": "Teams guidance now details Viva Engage weekly digests in Activity feed",
+      "overview": "The period contains one focused Teams update: the Viva Experiences article now describes a Viva Engage weekly digest experience in the Teams Activity feed, including relevant posts and actions such as replying, reacting, following people, and joining communities. It also revises descriptions of Teams integration and user access.",
+      "adminImpact": "Administrators should be aware that users may receive and interact with personalized Viva Engage digest content in Teams. The update specifies no administrator action.",
+      "keyChanges": [
+        {
+          "title": "Viva Engage digest experience documented for Teams Activity feed",
+          "detail": "The updated Teams Viva Experiences guidance adds the weekly digest scenario and lists user actions including replying to posts, reacting, following people, and joining communities. It also updates the article’s descriptions of Teams integration and user access.",
+          "product": "Teams",
+          "sourceId": "doc-2026-11-28-teams-viva-experiences-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-11-28T21:47:35.455Z",
+      "usage": {
+        "inputTokens": 1017,
+        "outputTokens": 568,
+        "costUsd": 0.000885
+      }
     }
   },
   "weeks": {
@@ -943,102 +965,102 @@
       }
     },
     "2026-11-23": {
-      "headline": "Teams mobile users must update before April 1, 2027 to retain file access",
-      "overview": "The week’s clearest administrator outcomes are a firm mobile-client compatibility deadline and a forthcoming change to town hall and webinar recording access. New or sharpened guidance covers meeting-level Conditional Access and Copilot data retention, while Teams Phone documentation clarifies a tenant-wide click-to-call limit across all voice applications.",
-      "adminImpact": "Begin updating Teams mobile clients now: Android must reach 1416/1.0.0.2026151302 or iOS 8.19.0 by April 1, 2027. For events, account for the mid-January 2027 change to recording and transcript access settings. Administrators in GCC High and DoD should include possible Copilot prompt and response retention in compliance planning. The Conditional Access article provides configuration guidance but states no required action or deadline.",
+      "headline": "Teams mobile file access now depends on updates before April 2027",
+      "overview": "An authentication change gives Teams mobile administrators the clearest deadline of the week: Android and iOS clients below specified versions will lose file functionality after April 1, 2027, as pre-authenticated URLs are replaced by Microsoft Entra ID authentication. Event administrators also get a new NDI production control, higher town hall and webinar registration limits, and a forthcoming recording-access behavior change. Much of the remaining work was routine documentation maintenance, especially Teams Phone pages broadening auto attendant and call queue terminology to “voice applications.”",
+      "adminImpact": "Update Teams mobile to Android version 1416/1.0.0.2026151302 or iOS version 8.19.0 by April 1, 2027. Organizations using NDI production must enable NDI streaming and have producers activate production capabilities. The registration-capacity and recording-access notices require no action, but administrators should understand that RecordingForTownhall and RecordingForWebinar will govern event recording and transcript access instead of AllowCloudRecording. Compliance teams should account for the documented possibility that Copilot prompts and responses are retained under Microsoft Purview policies even when recording and transcription are disabled.",
       "keyChanges": [
         {
-          "title": "Mobile Teams file access will require current app versions by April 1, 2027",
-          "detail": "The Message Center notice requires Android version 1416/1.0.0.2026151302 or iOS version 8.19.0 by April 1, 2027. Older versions will lose file functionality as Teams replaces pre-authenticated URLs with Microsoft Entra ID authentication.",
+          "title": "Mobile Teams file access gets an April 1, 2027 version cutoff",
+          "detail": "Microsoft says Android users must update to version 1416/1.0.0.2026151302 and iOS users to version 8.19.0 by April 1, 2027, to maintain file access. Older versions will lose file functionality as pre-authenticated URLs are replaced by Microsoft Entra ID authentication.",
           "product": "Teams",
           "sourceId": "MC1567258"
         },
         {
-          "title": "Town hall and webinar recording access will use event-specific settings",
-          "detail": "Starting in mid-January 2027, the Events App setting “Who has access to the recording or transcript” will depend on RecordingForTownhall or RecordingForWebinar rather than AllowCloudRecording. The notice says no administrator action is required.",
+          "title": "Town hall and webinar recording access will follow event-specific settings",
+          "detail": "Starting in mid-January 2027, the “Who has access to the recording or transcript” option for Events App town halls and webinars will depend on RecordingForTownhall or RecordingForWebinar, rather than AllowCloudRecording. The notice says no administrator action is required.",
           "product": "Teams",
           "sourceId": "MC1550542"
         },
         {
-          "title": "New guidance maps granular Conditional Access enforcement for Teams meetings",
-          "detail": "The new article documents authentication contexts, policy configuration in the Microsoft Entra admin center, publication through the Teams admin center, and meeting-level enforcement for MFA, device compliance, trusted networks, and identity verification.",
-          "product": "Meetings and events",
-          "sourceId": "doc-2026-11-26-use-conditional-access-to-protect-microsoft-teams-meetings-microsoft-teams-01"
+          "title": "NDI streaming switchboard adds control for up to eight event sources",
+          "detail": "Teams is introducing a switchboard that lets event producers manage and stream up to eight NDI sources in meetings and events. Worldwide rollout runs from mid-November through mid-December 2026; administrators must enable NDI streaming, and users must activate production capabilities.",
+          "product": "Teams",
+          "sourceId": "MC1521613"
         },
         {
-          "title": "Updated guidance says Copilot data may be retained despite disabled recording",
-          "detail": "The article now states that Copilot prompts and responses may be retained under Microsoft Purview policies in Commercial, GCC, GCC High, and DoD environments even when recording and transcription are disabled.",
+          "title": "Town hall and webinar registration capacity expands to 20,000",
+          "detail": "Beginning in December 2026, registration capacity will scale with event attendee limits, reaching up to 20,000 registrations per event. Teams Enterprise supports 3,000, while Attendee Capacity Packs can support up to 20,000; rollout runs from mid-December 2026 through late January 2027.",
+          "product": "Teams",
+          "sourceId": "MC1557760"
+        },
+        {
+          "title": "Copilot retention guidance covers meetings without recording or transcription",
+          "detail": "Updated guidance says Copilot prompts and responses may be retained under Microsoft Purview policies in Commercial, GCC, GCC High, and DoD environments even when recording and transcription are disabled. GCC High and DoD administrators should account for this possibility in compliance planning.",
           "product": "Meetings and events",
           "sourceId": "doc-2026-11-26-copilot-teams-transcription-03"
-        },
-        {
-          "title": "Teams Phone guidance documents a tenant-wide 40-call-per-minute limit",
-          "detail": "The reference page now states a maximum of 40 click-to-call calls per minute across all voice applications, replacing wording that scoped the limit specifically to auto attendants and call queues.",
-          "product": "Teams Phone",
-          "sourceId": "doc-2026-11-25-aa-cq-reference-limits-supported-configurations-25"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-11-26T11:03:59.783Z",
+      "generatedAt": "2026-11-28T21:47:35.455Z",
       "usage": {
-        "inputTokens": 8780,
-        "outputTokens": 6099,
-        "costUsd": 0.009075
+        "inputTokens": 8910,
+        "outputTokens": 8678,
+        "costUsd": 0.012196
       }
     }
   },
   "months": {
     "2026-11": {
-      "headline": "Teams TAC-to-PMP migration and April mobile file-access deadline lead November changes",
-      "overview": "November’s consequential Teams changes center on administration and compatibility: device management is moving from the Teams Admin Center (TAC) to the Teams Rooms Pro Management Portal, while older mobile clients will lose file functionality after April 1, 2027. Meeting AI governance is splitting into MeetingAI and TranscriptionWithMeetingAI in December, and Facilitator is scheduled for February 2027 with Microsoft 365 Copilot (Premium) and manual-enablement requirements. The period also brings the December retirement of off-network invitations to Teams Free; existing Teams Free collaboration and federation remain unchanged. Additional guidance covers Frontier-only voicemail AI-triage billing and Granular Conditional Access for Teams meetings.",
-      "adminImpact": "Prioritize the TAC-to-PMP migration by completing the required steps, updating device software, and verifying prerequisites before management is deprecated. Begin Teams mobile updates now and ensure Android 1416/1.0.0.2026151302 or iOS 8.19.0 is deployed by April 1, 2027 where file access must be retained. Existing meeting policy settings will map automatically during the AI-policy split, while Facilitator requires Microsoft 365 Copilot (Premium) and manual enablement. Update user guidance before off-network Teams Free invitations retire in December. For Frontier voicemail AI triage, review Copilot licensing and usage-based billing, then configure spending and voicemail policies.",
+      "headline": "Teams device management migration and mobile file-access deadlines reshape administrator priorities",
+      "overview": "November’s operational center of gravity was Teams administration: device management is moving from the Teams Admin Center to the Teams Rooms Pro Management Portal, while Teams mobile file access will depend on current clients by April 1, 2027. Meeting governance is also changing as the Copilot meeting policy splits into MeetingAI and TranscriptionWithMeetingAI, alongside new tenant controls for recording and transcription. External collaboration will change in December when off-network invitations to Teams Free retire.",
+      "adminImpact": "Prioritize the TAC-to-portal migration by completing the required migration steps, updating device software, and verifying prerequisites. Schedule Teams mobile updates to Android 1416/1.0.0.2026151302 or iOS 8.19.0 by April 1, 2027. The meeting AI policy split requires no migration action because existing settings will be mapped automatically. The recording policy requires action only if presenter recording needs to be restricted; update user guidance for the Teams Free invitation change, while existing Teams Free collaboration and federation remain unchanged.",
       "keyChanges": [
         {
-          "title": "Teams device management is moving to the Teams Rooms Pro Management Portal",
-          "detail": "Teams Admin Center device management is slated for deprecation by November 2026 in favor of the Teams Rooms Pro Management Portal. Administrators must complete migration steps, update device software, and meet prerequisites; timing varies by device type and cloud environment to avoid management disruption.",
-          "product": "Teams Rooms",
+          "title": "Teams device management shifts from TAC to the Teams Rooms Pro portal",
+          "detail": "Teams Admin Center device management is being deprecated by November 2026 in favor of the Teams Rooms Pro Management Portal. Administrators must complete migration steps, update device software, and verify device and cloud-environment prerequisites to avoid management disruption; timing varies by device type and environment.",
+          "product": "Teams device management / Teams Rooms Pro Management Portal",
           "sourceId": "MC1448373"
         },
         {
-          "title": "Teams mobile file access gets an April 1, 2027 client deadline",
-          "detail": "To retain file access, update Android Teams to 1416/1.0.0.2026151302 or iOS to 8.19.0 by April 1, 2027. Older versions will lose file functionality as Teams moves from pre-authenticated URLs to Microsoft Entra ID authentication.",
+          "title": "Teams mobile file access requires specified clients by April 2027",
+          "detail": "To maintain file access after April 1, 2027, update Teams to Android version 1416/1.0.0.2026151302 or iOS version 8.19.0. Older versions will lose file functionality as pre-authenticated URLs are replaced by Microsoft Entra ID authentication.",
           "product": "Teams mobile",
           "sourceId": "MC1567258"
         },
         {
-          "title": "Meeting AI governance splits into MeetingAI and TranscriptionWithMeetingAI",
-          "detail": "Starting in December 2026, Teams will replace the Copilot meeting policy with two policies and add more granular meeting options for AI and transcription. Existing settings will be mapped automatically, so no administrator remapping is required.",
-          "product": "Teams meetings",
+          "title": "Copilot meeting policy splits into MeetingAI and TranscriptionWithMeetingAI",
+          "detail": "Teams is replacing the Copilot meeting policy with separate MeetingAI and TranscriptionWithMeetingAI policies, alongside more granular meeting options for AI use. Rollout begins in December 2026, and existing settings will be mapped automatically.",
+          "product": "Teams meetings / AI and Copilot",
           "sourceId": "MC1532253"
         },
         {
-          "title": "Facilitator will answer meeting knowledge gaps through web search",
-          "detail": "Facilitator is scheduled to become available from February 2027, detecting knowledge gaps and providing relevant web-search answers in meeting chat. It requires Microsoft 365 Copilot (Premium), manual enablement, and supports administrator controls plus user opt-out.",
-          "product": "Teams",
-          "sourceId": "MC1409304"
+          "title": "Tenant policy gains granular control over meeting recording and transcription",
+          "detail": "A new tenant policy will let administrators set recording and transcription permissions for organizers, co-organizers, and presenters, with options to lock settings or allow changes. Rollout begins in December 2026; action is needed only when restricting presenter recording.",
+          "product": "Teams meetings / recording and transcription",
+          "sourceId": "MC1560924"
         },
         {
           "title": "Off-network invitations to Teams Free retire in December",
-          "detail": "Starting December 2026, users will no longer be able to invite external people by email or chat links to create Teams Free accounts. Existing Teams Free collaboration and federation remain unchanged; Microsoft says no administrator action is required, but user guidance should be updated.",
-          "product": "Teams Free",
+          "detail": "Starting in December 2026, users will no longer be able to invite external people by email or chat links to create Teams Free accounts. Existing Teams Free collaboration and federation remain unchanged, and Microsoft says no tenant action is required beyond updating user guidance.",
+          "product": "Teams Free / external collaboration",
           "sourceId": "MC1546409"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-11-26T11:03:59.783Z",
+      "generatedAt": "2026-11-28T21:47:35.455Z",
       "usage": {
-        "inputTokens": 6621,
-        "outputTokens": 7135,
-        "costUsd": 0.009886
+        "inputTokens": 6688,
+        "outputTokens": 7290,
+        "costUsd": 0.010086
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-11-26T11:03:59.783Z",
+  "generatedAt": "2026-11-28T21:47:35.455Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1145,18 +1167,24 @@
       "outputTokens": 14896,
       "requests": 3,
       "costUsd": 0.02127
+    },
+    "2026-11-28": {
+      "inputTokens": 16615,
+      "outputTokens": 16536,
+      "requests": 3,
+      "costUsd": 0.023166
     }
   },
   "lastRun": {
-    "inputTokens": 16973,
-    "outputTokens": 14896,
+    "inputTokens": 16615,
+    "outputTokens": 16536,
     "requests": 3,
-    "costUsd": 0.02127
+    "costUsd": 0.023166
   },
   "totalUsage": {
-    "inputTokens": 356156,
-    "outputTokens": 401826,
-    "requests": 84,
-    "costUsd": 0.55342
+    "inputTokens": 372771,
+    "outputTokens": 418362,
+    "requests": 87,
+    "costUsd": 0.576586
   }
 }

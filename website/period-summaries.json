@@ -823,6 +823,34 @@
         "outputTokens": 568,
         "costUsd": 0.000885
       }
+    },
+    "2026-12-01": {
+      "headline": "Teams PowerShell notes flag deprecated Statistics removal from Get-CsCallQueue output",
+      "overview": "The period contains two Teams documentation updates. The more consequential change records removal of the deprecated Statistics attribute from Get-CsCallQueue output, while the settings reference clarifies which SMTP domain list controls channel email acceptance.",
+      "adminImpact": "Review automation that consumes Get-CsCallQueue output and use the expanded sign-in troubleshooting details when investigating authentication issues. For channel email, the clarified precedence rule requires no configuration change by itself.",
+      "keyChanges": [
+        {
+          "title": "Get-CsCallQueue release notes record removal of the Statistics attribute",
+          "detail": "The November 2026 Teams PowerShell release notes document removal of the deprecated Statistics attribute from Get-CsCallQueue output. The update also adds more verbose sign-in troubleshooting details and FileTypeBlockList-related additions.",
+          "product": "Teams PowerShell and automation",
+          "sourceId": "doc-2026-12-01-teams-powershell-release-notes-02"
+        },
+        {
+          "title": "Tenant SMTP domains override channel-level domain lists",
+          "detail": "The Settings Policies Reference now states that the tenant-level SMTP domain list overrides a channel’s own domain list when the channel accepts email from anyone or from specific domains.",
+          "product": "Teams policies and settings",
+          "sourceId": "doc-2026-12-01-settings-policies-reference-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-01T04:47:03.914Z",
+      "usage": {
+        "inputTokens": 1120,
+        "outputTokens": 792,
+        "costUsd": 0.001174
+      }
     }
   },
   "weeks": {
@@ -1009,6 +1037,52 @@
         "outputTokens": 8678,
         "costUsd": 0.012196
       }
+    },
+    "2026-11-30": {
+      "headline": "Teams enables default external-chat file sharing with OneDrive-backed permissions",
+      "overview": "Teams is changing external-chat file sharing while preparing separate Teams Events reporting controls, higher town hall and webinar registration limits, and expanded Markdown authoring. Administrators should also account for a documented PowerShell output change that may affect automation.",
+      "adminImpact": "Use Teams PowerShell to disable the external-chat file-sharing experience if required by tenant policy. Review Teams Events policies before the separate controls reach preview and general availability, coordinate event licensing with organizers, and check scripts that consume Get-CsCallQueue output for reliance on the removed Statistics attribute. No administrator action is required for the Markdown update.",
+      "keyChanges": [
+        {
+          "title": "External-chat file sharing is enabled by default",
+          "detail": "Attach file and drag-and-drop are enabled by default in external chats. Files upload to the sender’s OneDrive, automatic permissions are assigned, and existing OneDrive and SharePoint policies continue to apply. Administrators can disable the experience through Teams PowerShell; rollout dates have not yet been announced.",
+          "product": "Teams external chats",
+          "sourceId": "MC1479514"
+        },
+        {
+          "title": "Teams Events receives independent reporting controls",
+          "detail": "The new CsTeamsEventsPolicy separates Teams Events attendance and engagement report settings from Teams Meetings. Independent configuration is scheduled for preview in mid-December 2026 and general availability in mid-January 2027, so administrators should review and update policies accordingly.",
+          "product": "Teams Events",
+          "sourceId": "MC1455014"
+        },
+        {
+          "title": "Town hall and webinar registration capacity rises to 20,000",
+          "detail": "Registration capacity will scale with attendee capacity: Teams Enterprise supports 3,000 registrations, while Attendee Capacity Packs support up to 20,000. The change starts in December, with rollout beginning in early January 2027; organizers should be informed and licenses assigned as needed.",
+          "product": "Teams town halls and webinars",
+          "sourceId": "MC1557760"
+        },
+        {
+          "title": "Markdown authoring expands in the compose box",
+          "detail": "Public preview starts in early January 2027 and general availability in mid-January 2027. Users will be able to write with visible Markdown syntax, use a Markdown toolbar, preview messages, and switch between Markdown and rich text. No admin action is required.",
+          "product": "Teams compose box",
+          "sourceId": "MC1562278"
+        },
+        {
+          "title": "Get-CsCallQueue output removes the deprecated Statistics attribute",
+          "detail": "The November 2026 Teams PowerShell release notes record removal of the deprecated Statistics attribute from Get-CsCallQueue output. They also add more verbose sign-in troubleshooting details and FileTypeBlockList-related additions; scripts consuming the call-queue output should be reviewed.",
+          "product": "Teams PowerShell",
+          "sourceId": "doc-2026-12-01-teams-powershell-release-notes-02"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-01T04:47:03.914Z",
+      "usage": {
+        "inputTokens": 1548,
+        "outputTokens": 2644,
+        "costUsd": 0.003482
+      }
     }
   },
   "months": {
@@ -1057,10 +1131,38 @@
         "outputTokens": 7290,
         "costUsd": 0.010086
       }
+    },
+    "2026-12": {
+      "headline": "Teams removes Get-CsCallQueue Statistics attribute and clarifies channel email domain precedence",
+      "overview": "December’s Teams updates focus on administrator-facing PowerShell behavior and channel email policy interpretation. The November 2026 release notes record removal of the deprecated Statistics attribute from Get-CsCallQueue output, alongside more detailed sign-in troubleshooting and FileTypeBlockList additions. The settings reference clarifies which domain list governs channel email acceptance.",
+      "adminImpact": "Review automation that consumes Get-CsCallQueue output for reliance on the removed Statistics attribute. Use the expanded verbose sign-in troubleshooting guidance when investigating access issues. For channel email, the tenant-level SMTP domain list takes precedence in the documented cases; the reference update requires no configuration change.",
+      "keyChanges": [
+        {
+          "title": "Get-CsCallQueue output drops the deprecated Statistics attribute",
+          "detail": "The November 2026 Teams PowerShell release notes document removal of the deprecated Statistics attribute from Get-CsCallQueue output. They also add more verbose sign-in troubleshooting details and FileTypeBlockList-related entries.",
+          "product": "Teams PowerShell and automation",
+          "sourceId": "doc-2026-12-01-teams-powershell-release-notes-02"
+        },
+        {
+          "title": "Tenant SMTP domains override channel domain lists in specified cases",
+          "detail": "The Settings Policies Reference now explains that the tenant-level SMTP domain list overrides a channel’s own domain list when the channel accepts email from anyone or from specific domains.",
+          "product": "Teams policies and settings",
+          "sourceId": "doc-2026-12-01-settings-policies-reference-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-01T04:47:03.914Z",
+      "usage": {
+        "inputTokens": 1087,
+        "outputTokens": 833,
+        "costUsd": 0.001217
+      }
     }
   },
   "version": 3,
-  "generatedAt": "2026-11-28T21:47:35.455Z",
+  "generatedAt": "2026-12-01T04:47:03.914Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1173,18 +1275,24 @@
       "outputTokens": 16536,
       "requests": 3,
       "costUsd": 0.023166
+    },
+    "2026-12-01": {
+      "inputTokens": 3755,
+      "outputTokens": 4269,
+      "requests": 3,
+      "costUsd": 0.005874
     }
   },
   "lastRun": {
-    "inputTokens": 16615,
-    "outputTokens": 16536,
+    "inputTokens": 3755,
+    "outputTokens": 4269,
     "requests": 3,
-    "costUsd": 0.023166
+    "costUsd": 0.005874
   },
   "totalUsage": {
-    "inputTokens": 372771,
-    "outputTokens": 418362,
-    "requests": 87,
-    "costUsd": 0.576586
+    "inputTokens": 376526,
+    "outputTokens": 422631,
+    "requests": 90,
+    "costUsd": 0.58246
   }
 }

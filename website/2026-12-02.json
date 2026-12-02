@@ -1,0 +1,193 @@
+{
+  "newFiles": [
+    {
+      "filename": "Teams/preapproval-rsc-permissions.md",
+      "status": "added",
+      "additions": 240,
+      "deletions": 0,
+      "changes": 240,
+      "patch": "diff --git a/Teams/preapproval-rsc-permissions.md b/Teams/preapproval-rsc-permissions.md\nnew file mode 100644\nindex 0000000..06e2ab2\n--- /dev/null\n+++ b/Teams/preapproval-rsc-permissions.md\n@@ -0,0 +1,240 @@\n+---\n+layout: Conceptual\n+title: Preapproval of RSC permissions - Microsoft Teams | Microsoft Learn\n+canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/preapproval-rsc-permissions\n+breadcrumb_path: /microsoftteams/breadcrumb/toc.json\n+uhfHeaderId: MSDocsHeader-MicrosoftTeams\n+ms.suite: office\n+feedback_system: Standard\n+feedback_product_url: https://aka.ms/TeamsFeedback\n+recommendations: true\n+description: Learn how to create, manage, and delete resource-specific consent preapproval policies for apps in Microsoft Teams.\n+author: MSFTRickyCastaneda\n+ms.author: rcastaneda\n+manager: nickwalkmsft\n+ms.topic: how-to\n+audience: admin\n+ms.service: msteams\n+ms.subservice: teams-apps\n+ms.collection:\n+- M365-collaboration\n+search.appverid: MET150\n+ms.date: 2026-11-27T00:00:00.0000000Z\n+ms.localizationpriority: medium\n+locale: en-us\n+document_id: f889eaf6-b425-005f-89be-d8abbd19d932\n+document_version_independent_id: f889eaf6-b425-005f-89be-d8abbd19d932\n+original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/preapproval-rsc-permissions.md\n+site_name: Docs\n+depot_name: office.OfficeDocs-MicrosoftTeams\n+page_type: conceptual\n+toc_rel: toc.json\n+pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}\n+feedback_help_link_type: ''\n+feedback_help_link_url: ''\n+asset_id: preapproval-rsc-permissions\n+moniker_range_name: \n+monikers: []\n+item_type: Content\n+source_path: Teams/preapproval-rsc-permissions.md\n+cmProducts:\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f\n+spProducts:\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13\n+platformId: 733b61ab-36e1-0f12-6fea-6be1890e90dd\n+---\n+\n+# Preapproval of RSC permissions - Microsoft Teams | Microsoft Learn\n+\n+Resource-specific consent (RSC) permissions preapproval gives you granular control over the RSC permissions an app can request when it's installed. RSC permissions are granted to an app at installation time. With preapproval policies, you can define the maximum permissions an app can request from users and receive consent for during installation.\r\n+\r\n+For an RSC permissions preapproval policy to take effect, the app must be allowed for installation in your organization. If the app isn't available for installation, its preapproval policy doesn't take effect. For more information, see [Manage apps in Teams admin center](manage-apps).\r\n+\r\n+You can create a detailed preapproval policy based on the app ID, permissions, and sensitivity of the accessed data. These policies are designed for admins who need advanced custom policies for their organization.\r\n+\r\n+By default, Microsoft manages the preapproval policies. Keep the `ManagedByMicrosoft` state so that Microsoft's security team can manage the policy based on security best practices.\r\n+\r\n+Note\r\n+\r\n+- Preapproval of RSC permissions is available only in [public developer preview](/en-us/microsoftteams/platform/developer-preview-features).\r\n+- Preapproval of RSC permissions and its operating procedures are subject to change.\r\n+\r\n+## Set up PowerShell to manage preapproval of RSC permissions\r\n+\r\n+You manage RSC permissions preapproval through Microsoft Graph PowerShell. For setup instructions, see [Get started with Microsoft Graph PowerShell](/en-us/powershell/microsoftgraph/get-started).\r\n+\r\n+To create, manage, and delete RSC preapproval policies, grant the following permissions:\r\n+\r\n+- `TeamworkAppSettings.ReadWrite.All`.\r\n+- `Policy.ReadWrite.Authorization`.\r\n+- `AppCatalog.Read.All`.\r\n+- `Policy.ReadWrite.PermissionGrant`.\r\n+- `InformationProtectionPolicy.Read`.\r\n+- `Application.ReadWrite.All`.\r\n+\r\n+Note\r\n+\r\n+You need Global Administrator privileges to connect Microsoft Graph to your organization for the first time.\r\n+\r\n+The following example connects to Microsoft Graph to manage RSC preapproval policies:\r\n+\r\n+```powershell\r\n+Connect-MgGraph -Scopes @('TeamworkAppSettings.ReadWrite.All', 'Policy.ReadWrite.Authorization', 'AppCatalog.Read.All', 'Policy.ReadWrite.PermissionGrant', 'InformationProtectionPolicy.Read', 'Application.ReadWrite.All')\r\n+```\r\n+\r\n+## Allow RSC permissions for apps in your organization\r\n+\r\n+For both team-specific and chat-specific RSC permissions, you can set one of four states for your organization. Except for `DisabledForAllApps`, these states allow RSC permissions to different degrees. Set the states with the `Set-MgBetaChatRscConfiguration` and `Set-MgBetaTeamRscConfiguration` cmdlets.\r\n+\r\n+For example, to allow RSC permissions for all unblocked apps in your organization, use `Set-MgBetaTeamRscConfiguration -State EnabledForAllApps`.\r\n+\r\n+The following table describes the states:\r\n+\r\n+| Configuration | Description |\r\n+| --- | --- |\r\n+| `ManagedByMicrosoft` | A dynamic policy administered by Microsoft. It might be updated based on best security practices. By default, this state enables RSC for all unblocked apps in the organization. |\r\n+| `EnabledForAllApps` | Users can consent to RSC permissions for any unblocked apps in the organization. |\r\n+| `EnabledForPreApprovedAppsOnly` | Users in the organization can consent to only those unblocked apps that also have an explicit preapproval policy associated with them. Use this option only if you want to explicitly limit the allowed RSC permissions on a per-app basis. |\r\n+| `DisabledForAllApps` | Users can't consent to the RSC permissions required by any app, even if the app is unblocked in the organization. This state doesn't allow installation of apps that need RSC permissions. |\r\n+\r\n+Warning\r\n+\r\n+If you change your chat or team RSC configuration to `DisabledForAllApps`, it disables preapproval in your tenant. Users encounter errors when they install RSC-enabled apps.\r\n+\r\n+## Enable RSC permissions for all unblocked apps in the organization\r\n+\r\n+To enable RSC for all unblocked apps in your organization, change the RSC permission setting state to `EnabledForAllApps`. Set the state for both team and chat RSC settings as follows:\r\n+\r\n+```powershell\r\n+Set-MgBetaTeamRscConfiguration -State EnabledForAllApps\r\n+Set-MgBetaChatRscConfiguration -State EnabledForAllApps\r\n+```\r\n+\r\n+## Enable RSC for a specific set of apps only\r\n+\r\n+You can create a preapproval policy for specific apps with the permissions and sensitivity labels of the data you want to preapprove. The following sections describe how to create a preapproval policy with and without a sensitivity label.\r\n+\r\n+### Create a preapproval policy based on app ID and permissions\r\n+\r\n+Preapproval policies allow users in your organization to consent to RSC permissions for a specific set of apps. You can determine which RSC-enabled apps your organization can access without limiting RSC permissions for all apps in your organization.\r\n+\r\n+To create a preapproval policy without a sensitivity label, you need:\r\n+\r\n+- The Teams app ID.\r\n+- The RSC permissions associated with the app.\r\n+- Teams Administrator or Global Administrator privileges in your tenant.\r\n+\r\n+Use the `New-MgBetaTeamAppPreApproval` cmdlet with the app ID and the RSC permissions you want to preapprove. Specify the permissions with the appropriate parameter:\r\n+\r\n+| Configuration | Description |\r\n+| --- | --- |\r\n+| `ResourceSpecificApplicationPermissionsAllowedForChats` | Use this parameter for chat RSC permissions. For a list of permissions, see [RSC permissions](/en-us/microsoftteams/platform/graph-api/rsc/resource-specific-consent). |\r\n+| `ResourceSpecificApplicationPermissionsAllowedForTeams` | Use this parameter for team RSC permissions. For a list of permissions, see [RSC permissions](/en-us/microsoftteams/platform/graph-api/rsc/resource-specific-consent). |\r\n+\r\n+To preapprove an app with team RSC permissions:\r\n+\r\n+```powershell\r\n+New-MgBetaTeamAppPreapproval -TeamsAppId c626ce8b-6d15-4c07-bfb1-a5fd0bc3c20e -ResourceSpecificApplicationPermissionsAllowedForTeams @('ChannelMessage.Read.Group') -TeamLevelSensitivityLabelCondition AnySensitivityLabel\r\n+```\r\n+\r\n+To preapprove an app with chat RSC permissions:\r\n+\r\n+```powershell\r\n+New-MgBetaTeamAppPreapproval -TeamsAppId c626ce8b-6d15-4c07-bfb1-a5fd0bc3c20e -ResourceSpecificApplicationPermissionsAllowedForChats @('OnlineMeeting.ReadBasic.Chat')\r\n+```\r\n+\r\n+To preapprove an app with both team and chat RSC permissions:\r\n+\r\n+```powershell\r\n+New-MgBetaTeamAppPreapproval -TeamsAppId c626ce8b-6d15-4c07-bfb1-a5fd0bc3c20e -ResourceSpecificApplicationPermissionsAllowedForChats @('OnlineMeeting.ReadBasic.Chat') -ResourceSpecificApplicationPermissionsAllowedForTeams @('ChannelMessage.Read.Group') -TeamLevelSensitivityLabelCondition AnySensitivityLabel\r\n+```\r\n+\r\n+Warning\r\n+\r\n+Your preapproval policy creation might fail if you associate permissions with the wrong permission type. Ensure that chat RSC permissions end with `.Chat` and team RSC permissions end with `.Group`.\r\n+\r\n+### Create a preapproval policy based on app ID, permissions and sensitivity labels\r\n+\r\n+You can create preapproval policies for RSC permissions that apply to specific sensitivity labels in your tenant. This approach lets you control the data that RSC-enabled apps can access.\r\n+\r\n+You can preapprove specific permissions in addition to specific sensitivity labels. You can also allow all RSC consent requests for a particular permission. To create a preapproval policy, you need:\r\n+\r\n+- The Teams app ID.\r\n+- The RSC permissions associated with the app.\r\n+- The sensitivity label ID. You don't need this ID if the policy applies to all sensitivity labels or if you preapprove only chat RSC permissions.\r\n+- Teams Administrator or Global Administrator privileges in your tenant.\r\n+\r\n+Use the `New-MgBetaTeamAppPreApproval` cmdlet with the app ID, permissions, and sensitivity label information. Specify the permissions with the appropriate parameter:\r\n+\r\n+| Configuration | Description |\r\n+| --- | --- |\r\n+| `ResourceSpecificApplicationPermissionsAllowedForChats` | Use this parameter for chat RSC permissions. For a list of permissions, see [RSC permissions](/en-us/microsoftteams/platform/graph-api/rsc/resource-specific-consent). |\r\n+| `ResourceSpecificApplicationPermissionsAllowedForTeams` | Use this parameter for team RSC permissions. For a list of permissions, see [RSC permissions](/en-us/microsoftteams/platform/graph-api/rsc/resource-specific-consent). |\r\n+\r\n+Use `SpecificSensitivityLabel` to apply the RSC preapproval policy to specific sensitivity labels, as shown in the following example:\r\n+\r\n+```powershell\r\n+New-MgBetaTeamAppPreapproval -TeamsAppId c626ce8b-6d15-4c07-bfb1-a5fd0bc3c20e -ResourceSpecificApplicationPermissionsAllowedForTeams @('ChannelMessage.Read.Group') -TeamLevelSensitivityLabelCondition SpecificSensitivityLabel -SpecificSensitivityLabelIdsApplicableToTeams @('4de11089-adb9-4be8-9b7a-8336be68f3c4')\r\n+```\r\n+\r\n+### Change RSC configuration to only allow apps with custom defined preapproval policies\r\n+\r\n+After you create your preapproval policies, change your organization's RSC settings to use them. This setting is more restrictive and might cause some apps not to function for your users. Change the state of your organization's team and chat RSC settings as follows:\r\n+\r\n+```powershell\r\n+Set-MgBetaTeamRscConfiguration -State EnabledForPreApprovedAppsOnly\r\n+Set-MgBetaChatRscConfiguration -State EnabledForPreApprovedAppsOnly\r\n+```\r\n+\r\n+## Manage the existing preapproval policies\r\n+\r\n+After you create a preapproval policy, you can modify its permissions and sensitivity labels. When an app adds permissions, update its preapproval policy to include the new permissions so that the app can be installed in your tenant. You need the same information to manage an existing preapproval policy as you do to create one.\r\n+\r\n+You can also delete an existing preapproval policy to stop preapproving an app's RSC permissions.\r\n+\r\n+### Update an existing preapproval policy\r\n+\r\n+Use the `Update-MgBetaTeamAppPreApproval` cmdlet to update a preapproval policy. Specify the type of RSC permissions with the appropriate parameter:\r\n+\r\n+| Configuration | Description |\r\n+| --- | --- |\r\n+| `ResourceSpecificApplicationPermissionsAllowedForChats` | Use this parameter for chat RSC permissions. For a list of permissions, see [RSC permissions](/en-us/microsoftteams/platform/graph-api/rsc/resource-specific-consent). |\r\n+| `ResourceSpecificApplicationPermissionsAllowedForTeams` | Use this parameter for team RSC permissions. For a list of permissions, see [RSC permissions](/en-us/microsoftteams/platform/graph-api/rsc/resource-specific-consent). |\r\n+\r\n+#### Update the preapproval policy for chat RSC\r\n+\r\n+Use the following cmdlet to update chat RSC permissions:\r\n+\r\n+```powershell\r\n+Update-MgBetaTeamAppPreapproval -TeamsAppId c626ce8b-6d15-4c07-bfb1-a5fd0bc3c20e -ResourceSpecificApplicationPermissionsAllowedForChats @('OnlineMeeting.ReadBasic.Chat', 'TeamsAppInstallation.Read.Chat')\r\n+```\r\n+\r\n+#### Update the preapproval policy for team RSC\r\n+\r\n+Use the following cmdlet to update team RSC permissions:\r\n+\r\n+```powershell\r\n+Update-MgBetaTeamAppPreapproval -TeamsAppId c626ce8b-6d15-4c07-bfb1-a5fd0bc3c20e -ResourceSpecificApplicationPermissionsAllowedForTeams @('ChannelMessage.Read.Group', 'TeamsAppInstallation.Read.Group') -TeamLevelSensitivityLabelCondition AnySensitivityLabel\r\n+```\r\n+\r\n+To change a preapproval policy from specific sensitivity labels to all sensitivity labels, set `TeamLevelSensitivityLabelCondition` to `AnySensitivityLabel` and clear `SpecificSensitivityLabelIdsApplicableToTeams`:\r\n+\r\n+```powershell\r\n+Update-MgBetaTeamAppPreapproval -TeamsAppId c626ce8b-6d15-4c07-bfb1-a5fd0bc3c20e -ResourceSpecificApplicationPermissionsAllowedForTeams @('ChannelMessage.Read.Group') -TeamLevelSensitivityLabelCondition AnySensitivityLabel -SpecificSensitivityLabelIdsApplicableToTeams $null\r\n+```\r\n+\r\n+Note\r\n+\r\n+Include all relevant permissions in your `Update-MgBetaTeamAppPreApproval` cmdlet, even if you already declared them in the existing preapproval.\r\n+\r\n+### Delete an existing preapproval policy\r\n+\r\n+To stop preapproving an app's RSC permissions, delete its preapproval policy. You need the Teams app ID.\r\n+\r\n+Use the `Remove-MgBetaTeamAppPreapproval` cmdlet:\r\n+\r\n+```powershell\r\n+Remove-MgBetaTeamAppPreapproval -TeamsAppId c626ce8b-6d15-4c07-bfb1-a5fd0bc3c20e\r\n+```\n\\ No newline at end of file\n",
+      "baseCommitSha": "bd904bf76116e26805aab3747791a7978bbc6430",
+      "commitSha": "c7f08dac561f3a44eb7614b8b5c9dc38fcebd25a",
+      "commitMessage": "Mirror Learn: 2 changed, 1 added",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-01 07:11:27 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/preapproval-rsc-permissions.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/preapproval-rsc-permissions",
+      "eventId": "teams-docs:c7f08dac561f3a44eb7614b8b5c9dc38fcebd25a:added:Teams/preapproval-rsc-permissions.md",
+      "firstSeenAt": "2026-12-02T05:54:53.403Z",
+      "englishSummary": {
+        "category": "Public preview",
+        "headline": "Documentation added for RSC permission preapproval policies",
+        "summary": "The new page explains how to create, manage, and delete resource-specific consent preapproval policies through Microsoft Graph PowerShell. Policies define the maximum permissions apps can request and apply only when the app is allowed for installation.",
+        "adminImpact": "Administrators using this capability need the listed Graph permissions; the first connection requires Global Administrator privileges.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "modifiedFiles": [
+    {
+      "filename": "Teams/manage-consent-app-permissions.md",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 1,
+      "changes": 6,
+      "patch": "diff --git a/Teams/manage-consent-app-permissions.md b/Teams/manage-consent-app-permissions.md\nindex dacfa78..805d56f 100644\n--- a/Teams/manage-consent-app-permissions.md\n+++ b/Teams/manage-consent-app-permissions.md\n@@ -46,8 +46,10 @@ item_type: Content\n source_path: Teams/manage-consent-app-permissions.md\n cmProducts:\n - https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d\n spProducts:\n - https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778\n platformId: c86aba17-452e-4de2-e1e5-dc92a9e45fe3\n ---\n \n@@ -139,4 +141,6 @@ Resource-specific consent (RSC) permissions let an app access and modify a team'\n \r\n You define RSC permissions in the app manifest, not in Microsoft Entra admin center. Team owners can grant consent for these permissions when they add the app to a team or a chat. For more information, see [Resource-specific consent (RSC)](/en-us/microsoftteams/platform/graph-api/rsc/resource-specific-consent).\r\n \r\n-You can view RSC permissions for an app in the **Permissions** tab of the app details page. The RSC permissions are listed along with the other permissions under the sections of Application and Delegated permissions.\n\\ No newline at end of file\n+You can view RSC permissions for an app in the **Permissions** tab of the app details page. The RSC permissions are listed along with the other permissions under the sections of Application and Delegated permissions.\r\n+\r\n+To control which RSC permissions users can consent to when they install an app, see [Preapproval of RSC permissions](preapproval-rsc-permissions).\n\\ No newline at end of file\n",
+      "baseCommitSha": "bd904bf76116e26805aab3747791a7978bbc6430",
+      "commitSha": "c7f08dac561f3a44eb7614b8b5c9dc38fcebd25a",
+      "commitMessage": "Mirror Learn: 2 changed, 1 added",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-01 07:11:27 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/manage-consent-app-permissions.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/manage-consent-app-permissions",
+      "eventId": "teams-docs:c7f08dac561f3a44eb7614b8b5c9dc38fcebd25a:modified:Teams/manage-consent-app-permissions.md",
+      "firstSeenAt": "2026-12-02T05:54:53.399Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Added guidance for preapproving RSC permissions",
+        "summary": "The documentation now links to guidance on controlling which RSC permissions users can consent to when installing an app. It also retains instructions for viewing RSC permissions in the app details page.",
+        "adminImpact": "No immediate action is required; administrators who manage app consent can review the linked preapproval guidance.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/security-report-privacy.md",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 8,
+      "changes": 20,
+      "patch": "diff --git a/Teams/security-report-privacy.md b/Teams/security-report-privacy.md\nindex 073dab7..f2e037c 100644\n--- a/Teams/security-report-privacy.md\n+++ b/Teams/security-report-privacy.md\n@@ -16,7 +16,7 @@ manager: charup\n ms.service: msteams\n ms.subservice: msteams-admin\n ms.topic: how-to\n-ms.date: 2026-09-17T00:00:00.0000000Z\n+ms.date: 2026-11-30T00:00:00.0000000Z\n ms.custom:\n - Security\n locale: en-us\n@@ -35,29 +35,33 @@ moniker_range_name:\n monikers: []\n item_type: Content\n source_path: Teams/security-report-privacy.md\n+cmProducts:\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47\n+spProducts:\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6\n platformId: 5184dd56-8774-6a60-5085-af06d39d07f6\n ---\n \n # Privacy and data handling for security reports in Microsoft Teams - Microsoft Teams | Microsoft Learn\n \n-When you report a security concern in Microsoft Teams, Microsoft processes information related to your report to investigate potentially malicious activity, improve security protections, and maintain the safety of Microsoft services.\r\n+When users in your organization report a security concern in Microsoft Teams, Microsoft processes information related to the reports to investigate potentially malicious activity, improve security protections, and maintain the safety of Microsoft services.\r\n \r\n-You might report security concerns that involve Teams communications, including messages, calls, meetings, or users. Microsoft might process this information to address your report.\r\n+Users in your organization might report security concerns that involve Teams communications, including messages, calls, meetings, or users. Microsoft might process this information to address the reports.\r\n \r\n ## What information is collected?\r\n \r\n-Depending on what you report, Microsoft might collect and process:\r\n+Depending on what users report, Microsoft might collect and process:\r\n \r\n-- Information you provide, such as the reason for the report and the user accounts you identify.\r\n-- The reported content and its context, including the reported message, call, or meeting, and associated metadata, such as the time of the report, your identity as the reporter, and applicable identifiers.\r\n+- Information users provide, such as the reason for the report and the user accounts they identify.\r\n+- The reported content and its context, including the reported message, messages before and after the message, call, or meeting, and associated metadata, such as the time of the report, the reporter's identity, and applicable identifiers.\r\n - Information about the reported user and other participants, such as account details associated with the communication.\r\n - Technical and diagnostic information needed to investigate suspected spam, phishing, fraud, impersonation, or other malicious activity.\r\n \r\n ## Who can access report data?\r\n \r\n-The person you report isn't informed that you submitted a report.\r\n+The reported person isn't informed that a report was submitted.\r\n \r\n-If your organization enables reporting, authorized administrators in your organization might access report information, including your identity as the reporter, to support security investigation and remediation.\r\n+If your organization enables reporting, authorized administrators in your organization might access report information, including the reporter's identity, to support security investigation and remediation.\r\n \r\n Report data is also shared with Microsoft for threat analysis and service protection.\r\n \r\n",
+      "baseCommitSha": "bd904bf76116e26805aab3747791a7978bbc6430",
+      "commitSha": "c7f08dac561f3a44eb7614b8b5c9dc38fcebd25a",
+      "commitMessage": "Mirror Learn: 2 changed, 1 added",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-01 07:11:27 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/security-report-privacy.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/security-report-privacy",
+      "eventId": "teams-docs:c7f08dac561f3a44eb7614b8b5c9dc38fcebd25a:modified:Teams/security-report-privacy.md",
+      "firstSeenAt": "2026-12-02T05:54:53.419Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Security report privacy documentation expands reported-content scope",
+        "summary": "The documentation now states that Microsoft may process the reported message, messages before and after it, and related context when users report security concerns. It also updates the wording to refer to users in the organization and the reporter’s identity.",
+        "adminImpact": "Administrators should account for the broader described data scope when reviewing security-report privacy practices and communications. No configuration change is stated.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1574663",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-01",
+      "title": "Facilitator followup mode",
+      "summary": "Facilitator followup mode lets users chat naturally in Teams meeting chats without repeatedly tagging it. It uses recent context to identify follow-ups and remains silent if uncertain. Rolling out worldwide from mid-December 2026 to late January 2027 for Copilot-licensed users. No action required.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1574663/",
+      "originalUrl": "https://mc.merill.net/message/MC1574663",
+      "body": "<p><b><b>What and Why:</b></b></p><p>Chat naturally with Facilitator without tagging it each time.</p><p>Users can continue conversations with Facilitator in Teams meeting chat without repeatedly tagging it. After Facilitator responds, it uses recent conversation context to determine whether subsequent messages are intended as follow-ups. When uncertain, Facilitator remains silent. Users can still explicitly @mention it at any time.</p><p><b><b>Rollout Schedule:</b></b></p><p>Targeted Release (Worldwide): We will begin rolling out on mid December 2026 and expect to complete by late January 2027.</p><p>General Availability (Worldwide): We will begin rolling out on late January 2027 and expect to complete by late January 2027.</p><p><b><b>Impact on Your Organization:</b></b></p><p>This experience will be available to Copilot-licensed users in meetings where Facilitator is enabled. It reduces repeated @mentions and enables a more natural conversational experience.</p><p>For example, after receiving an answer from Facilitator, a user can ask a related question without tagging it again.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>No action is required. You may want to inform your support teams and users about this new conversational experience.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "New feature",
+        "User impact"
+      ],
+      "startDate": "2026-12-01T01:07:02Z",
+      "endDate": "2027-03-15T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-01T01:07:07.493Z",
+      "version": "2026-12-01T01:07:07.493Z",
+      "eventId": "message-center:MC1574663:2026-12-01T01:07:07.493Z",
+      "firstSeenAt": "2026-12-02T05:55:03.275Z"
+    },
+    {
+      "id": "MC1574658",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-01",
+      "title": "Reactions support for 100,000 person Events",
+      "summary": "Users in Microsoft 365 events with up to 100,000 participants can now send and see reactions. This feature will roll out worldwide from mid to late January 2026. No action is required, but updating internal documentation is recommended. No compliance issues identified.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1574658/",
+      "originalUrl": "https://mc.merill.net/message/MC1574658",
+      "body": "<p><b><b>What and Why:</b></b></p><p>With this new update, users in events that scale to 100,000 users can send reactions, and see reactions that are sent by others in the Event. This message is associated with Microsoft 365 Roadmap ID 581719.</p><p><b><b>Rollout Schedule:</b></b></p><p>General Availability (Worldwide): We will begin rolling out mid January 2026 and expect to complete by late January 2026.</p><p><b><b>Impact on Your Organization:</b></b></p><p>Users in events of up to 100,000 users can now send and see reactions in events optimized for a large audience.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>We recommend updating your internal documentation to reflect this new change. No action is required to adopt this feature.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "New feature",
+        "User impact"
+      ],
+      "startDate": "2026-12-01T01:05:09Z",
+      "endDate": "2027-02-01T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-01T01:05:17.003Z",
+      "version": "2026-12-01T01:05:17.003Z",
+      "eventId": "message-center:MC1574658:2026-12-01T01:05:17.003Z",
+      "firstSeenAt": "2026-12-02T05:55:03.275Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 3,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 1 new, 2 updated, and 0 removed Microsoft Teams documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Public preview",
+        "title": "Microsoft Teams",
+        "summary": "The new page explains how to create, manage, and delete resource-specific consent preapproval policies through Microsoft Graph PowerShell. Policies define the maximum permissions apps can request and apply only when the app is allowed for installation. The documentation now links to guidance on controlling which RSC permissions users can consent to when installing an app. It also retains instructions for viewing RSC permissions in the app details page. The documentation now states that Microsoft may process the reported message, messages before and after it, and related context when users report security concerns. It also updates the wording to refer to users in the organization and the repo",
+        "sourceFiles": [
+          "Teams/preapproval-rsc-permissions.md",
+          "Teams/manage-consent-app-permissions.md",
+          "Teams/security-report-privacy.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Public preview",
+        "headline": "Microsoft Teams",
+        "detail": "The new page explains how to create, manage, and delete resource-specific consent preapproval policies through Microsoft Graph PowerShell. Policies define the maximum permissions apps can request and apply only when the app is allowed for installation. The documentation now links to guidance on controlling which RSC permissions users can consent to when installing an app. It also retains instructions for viewing RSC permissions in the app details page. The documentation now states that Microsoft may process the reported message, messages before and after it, and related context when users report security concerns. It also updates the wording to refer to users in the organization and the repo"
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}

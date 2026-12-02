@@ -851,6 +851,40 @@
         "outputTokens": 792,
         "costUsd": 0.001174
       }
+    },
+    "2026-12-02": {
+      "headline": "New RSC preapproval guidance defines app permission ceilings through Graph PowerShell",
+      "overview": "The period centers on administrator guidance for resource-specific consent (RSC) permissions in Teams apps. A related consent-management page now points administrators to that guidance, while a security-report privacy update expands the documented data scope.",
+      "adminImpact": "Administrators managing app consent can use the new RSC preapproval policy guidance to create, manage, and delete policies through Microsoft Graph PowerShell. The first connection requires Global Administrator privileges and the listed Graph permissions. Security-report owners should review privacy communications against the newly described handling of surrounding messages and related context; no configuration change is stated.",
+      "keyChanges": [
+        {
+          "title": "RSC preapproval policies are documented for app permission control",
+          "detail": "The new Apps guidance explains how to create, manage, and delete resource-specific consent preapproval policies through Microsoft Graph PowerShell. These policies define the maximum permissions an app can request and apply only when the app is allowed for installation. The first Graph PowerShell connection requires Global Administrator privileges and the listed Graph permissions.",
+          "product": "Apps",
+          "sourceId": "doc-2026-12-02-preapproval-of-rsc-permissions-microsoft-teams-01"
+        },
+        {
+          "title": "Consent-management guidance now links to RSC preapproval procedures",
+          "detail": "The Manage Consent App Permissions page now directs administrators to guidance for controlling which RSC permissions users can consent to when installing an app, while retaining instructions for viewing an app's RSC permissions on its details page. Administrators who manage app consent can review the linked procedure; no immediate action is stated.",
+          "product": "Apps",
+          "sourceId": "doc-2026-12-02-manage-consent-app-permissions-02"
+        },
+        {
+          "title": "Security-report privacy guidance broadens the described message context",
+          "detail": "The security-report privacy page now says Microsoft may process the reported message, messages before and after it, and related context when users report security concerns. It also refers to users in the organization and the reporter's identity, giving administrators a broader documented scope to reflect in privacy practices and communications.",
+          "product": "Analytics",
+          "sourceId": "doc-2026-12-02-privacy-and-data-handling-for-security-reports-in-microsoft-teams-microsoft-teams-03"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-02T05:55:03.527Z",
+      "usage": {
+        "inputTokens": 1300,
+        "outputTokens": 1182,
+        "costUsd": 0.001678
+      }
     }
   },
   "weeks": {
@@ -1039,49 +1073,49 @@
       }
     },
     "2026-11-30": {
-      "headline": "Teams enables default external-chat file sharing with OneDrive-backed permissions",
-      "overview": "Teams is changing external-chat file sharing while preparing separate Teams Events reporting controls, higher town hall and webinar registration limits, and expanded Markdown authoring. Administrators should also account for a documented PowerShell output change that may affect automation.",
-      "adminImpact": "Use Teams PowerShell to disable the external-chat file-sharing experience if required by tenant policy. Review Teams Events policies before the separate controls reach preview and general availability, coordinate event licensing with organizers, and check scripts that consume Get-CsCallQueue output for reliance on the removed Statistics attribute. No administrator action is required for the Markdown update.",
+      "headline": "External-chat file sharing moves to OneDrive-backed uploads by default",
+      "overview": "External chats are gaining default Attach file and drag-and-drop support: files will upload to the sender’s OneDrive with automatic permissions while honoring existing OneDrive and SharePoint policies. The week also announces independent Teams Events reporting controls, raises event registration capacity to 20,000, and records a Teams PowerShell output change affecting call-queue scripts.",
+      "adminImpact": "Review whether external-chat sharing should remain enabled and identify scripts that depend on the Get-CsCallQueue Statistics attribute. Plan for CsTeamsEventsPolicy review as preview starts in mid-December 2026 and general availability follows in mid-January 2027; inform event organizers and assign capacity-pack licenses where needed. App-governance teams using RSC preapproval should verify the required Graph permissions and the Global Administrator requirement for the first connection.",
       "keyChanges": [
         {
-          "title": "External-chat file sharing is enabled by default",
-          "detail": "Attach file and drag-and-drop are enabled by default in external chats. Files upload to the sender’s OneDrive, automatic permissions are assigned, and existing OneDrive and SharePoint policies continue to apply. Administrators can disable the experience through Teams PowerShell; rollout dates have not yet been announced.",
-          "product": "Teams external chats",
+          "title": "External chats gain OneDrive-backed file uploads by default",
+          "detail": "Attach file and drag-and-drop will be enabled by default in external chats. Files upload to the sender’s OneDrive with automatic permission assignment and continue to respect existing OneDrive and SharePoint policies. Administrators can disable the experience through Teams PowerShell; rollout dates will be announced later.",
+          "product": "Teams",
           "sourceId": "MC1479514"
         },
         {
-          "title": "Teams Events receives independent reporting controls",
-          "detail": "The new CsTeamsEventsPolicy separates Teams Events attendance and engagement report settings from Teams Meetings. Independent configuration is scheduled for preview in mid-December 2026 and general availability in mid-January 2027, so administrators should review and update policies accordingly.",
-          "product": "Teams Events",
+          "title": "Teams Events reporting separates from meeting policy controls",
+          "detail": "The new CsTeamsEventsPolicy separates Teams Events attendance and engagement report controls from Teams Meetings. Preview is scheduled for mid-December 2026 and general availability for mid-January 2027, so administrators should review and update policies accordingly.",
+          "product": "Teams",
           "sourceId": "MC1455014"
         },
         {
-          "title": "Town hall and webinar registration capacity rises to 20,000",
-          "detail": "Registration capacity will scale with attendee capacity: Teams Enterprise supports 3,000 registrations, while Attendee Capacity Packs support up to 20,000. The change starts in December, with rollout beginning in early January 2027; organizers should be informed and licenses assigned as needed.",
-          "product": "Teams town halls and webinars",
+          "title": "Town hall and webinar registration capacity reaches 20,000",
+          "detail": "Registration capacity will scale up to 20,000. Teams Enterprise supports 3,000 registrations, while Attendee Capacity Packs support up to 20,000; rollout begins in early January 2027. Organizers should be informed and licenses assigned as needed.",
+          "product": "Teams",
           "sourceId": "MC1557760"
         },
         {
-          "title": "Markdown authoring expands in the compose box",
-          "detail": "Public preview starts in early January 2027 and general availability in mid-January 2027. Users will be able to write with visible Markdown syntax, use a Markdown toolbar, preview messages, and switch between Markdown and rich text. No admin action is required.",
-          "product": "Teams compose box",
-          "sourceId": "MC1562278"
+          "title": "Get-CsCallQueue output drops the deprecated Statistics attribute",
+          "detail": "The November 2026 Teams PowerShell release notes record removal of the deprecated Statistics attribute from Get-CsCallQueue output. They also document more verbose sign-in troubleshooting details and FileTypeBlockList-related additions. Scripts consuming call-queue output should be reviewed.",
+          "product": "Teams",
+          "sourceId": "doc-2026-12-01-teams-powershell-release-notes-02"
         },
         {
-          "title": "Get-CsCallQueue output removes the deprecated Statistics attribute",
-          "detail": "The November 2026 Teams PowerShell release notes record removal of the deprecated Statistics attribute from Get-CsCallQueue output. They also add more verbose sign-in troubleshooting details and FileTypeBlockList-related additions; scripts consuming the call-queue output should be reviewed.",
-          "product": "Teams PowerShell",
-          "sourceId": "doc-2026-12-01-teams-powershell-release-notes-02"
+          "title": "RSC app-permission preapproval gets Graph PowerShell procedures",
+          "detail": "New guidance explains how to create, manage, and delete resource-specific consent preapproval policies through Microsoft Graph PowerShell. Policies define the maximum permissions apps can request and apply only when an app is allowed for installation. The listed Graph permissions are required, and the first connection requires Global Administrator privileges.",
+          "product": "Apps",
+          "sourceId": "doc-2026-12-02-preapproval-of-rsc-permissions-microsoft-teams-01"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-01T04:47:03.914Z",
+      "generatedAt": "2026-12-02T05:55:03.527Z",
       "usage": {
-        "inputTokens": 1548,
-        "outputTokens": 2644,
-        "costUsd": 0.003482
+        "inputTokens": 2194,
+        "outputTokens": 5063,
+        "costUsd": 0.006514
       }
     }
   },
@@ -1133,36 +1167,54 @@
       }
     },
     "2026-12": {
-      "headline": "Teams removes Get-CsCallQueue Statistics attribute and clarifies channel email domain precedence",
-      "overview": "December’s Teams updates focus on administrator-facing PowerShell behavior and channel email policy interpretation. The November 2026 release notes record removal of the deprecated Statistics attribute from Get-CsCallQueue output, alongside more detailed sign-in troubleshooting and FileTypeBlockList additions. The settings reference clarifies which domain list governs channel email acceptance.",
-      "adminImpact": "Review automation that consumes Get-CsCallQueue output for reliance on the removed Statistics attribute. Use the expanded verbose sign-in troubleshooting guidance when investigating access issues. For channel email, the tenant-level SMTP domain list takes precedence in the documented cases; the reference update requires no configuration change.",
+      "headline": "Facilitator followup mode begins worldwide rollout for Copilot-licensed Teams users",
+      "overview": "December’s clearest user-facing change is the worldwide rollout window for Facilitator followup mode, which uses recent meeting-chat context to identify follow-ups without repeated tagging and stays silent when uncertain. The period also records a potentially script-affecting PowerShell output change, new RSC consent-preapproval administration guidance, expanded documented security-report context, and reactions support for events with up to 100,000 participants.",
+      "adminImpact": "No action is required for the two Message Center rollouts, though administrators should note their stated licensing, participant-scale, and rollout scope. Review scripts that consume Get-CsCallQueue output. Teams managing app consent should verify the required Graph permissions and Global Administrator requirement for the first connection. Privacy owners should account for the broader message context described in security-report guidance; no configuration change is stated.",
       "keyChanges": [
         {
-          "title": "Get-CsCallQueue output drops the deprecated Statistics attribute",
-          "detail": "The November 2026 Teams PowerShell release notes document removal of the deprecated Statistics attribute from Get-CsCallQueue output. They also add more verbose sign-in troubleshooting details and FileTypeBlockList-related entries.",
-          "product": "Teams PowerShell and automation",
+          "title": "Facilitator followup mode rolls out to Copilot-licensed users",
+          "detail": "The Message Center announcement says worldwide rollout runs from mid-December 2026 through late January 2027. In meeting chats, the mode uses recent context to identify follow-ups without repeated tagging and remains silent when uncertain. No action is required.",
+          "product": "Teams",
+          "sourceId": "MC1574663"
+        },
+        {
+          "title": "Get-CsCallQueue no longer returns the deprecated Statistics attribute",
+          "detail": "The November 2026 release notes record removal of the deprecated Statistics attribute from Get-CsCallQueue output, along with more verbose sign-in troubleshooting details and FileTypeBlockList-related additions. Review scripts that consume the output.",
+          "product": "Teams",
           "sourceId": "doc-2026-12-01-teams-powershell-release-notes-02"
         },
         {
-          "title": "Tenant SMTP domains override channel domain lists in specified cases",
-          "detail": "The Settings Policies Reference now explains that the tenant-level SMTP domain list overrides a channel’s own domain list when the channel accepts email from anyone or from specific domains.",
-          "product": "Teams policies and settings",
-          "sourceId": "doc-2026-12-01-settings-policies-reference-01"
+          "title": "RSC permission preapproval gains Graph PowerShell administration guidance",
+          "detail": "A new page explains how to create, manage, and delete resource-specific consent preapproval policies through Microsoft Graph PowerShell. The policies define the maximum permissions apps can request and apply only when the app is allowed for installation. The first connection requires Global Administrator privileges and the listed Graph permissions.",
+          "product": "Apps",
+          "sourceId": "doc-2026-12-02-preapproval-of-rsc-permissions-microsoft-teams-01"
+        },
+        {
+          "title": "Security-report guidance names a broader message-context scope",
+          "detail": "The updated page now says Microsoft may process the reported message, messages before and after it, and related context when users report security concerns. It also refers to users in the organization and the reporter’s identity; no configuration change is stated.",
+          "product": "Analytics",
+          "sourceId": "doc-2026-12-02-privacy-and-data-handling-for-security-reports-in-microsoft-teams-microsoft-teams-03"
+        },
+        {
+          "title": "Reactions support is announced for events with up to 100,000 participants",
+          "detail": "The Message Center notice says users in Microsoft 365 events with up to 100,000 participants can send and see reactions. It recommends updating internal documentation, requires no admin action, and identifies no compliance issues.",
+          "product": "Teams",
+          "sourceId": "MC1574658"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-01T04:47:03.914Z",
+      "generatedAt": "2026-12-02T05:55:03.527Z",
       "usage": {
-        "inputTokens": 1087,
-        "outputTokens": 833,
-        "costUsd": 0.001217
+        "inputTokens": 1778,
+        "outputTokens": 4012,
+        "costUsd": 0.00517
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-01T04:47:03.914Z",
+  "generatedAt": "2026-12-02T05:55:03.527Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1281,18 +1333,24 @@
       "outputTokens": 4269,
       "requests": 3,
       "costUsd": 0.005874
+    },
+    "2026-12-02": {
+      "inputTokens": 5272,
+      "outputTokens": 10257,
+      "requests": 3,
+      "costUsd": 0.013363
     }
   },
   "lastRun": {
-    "inputTokens": 3755,
-    "outputTokens": 4269,
+    "inputTokens": 5272,
+    "outputTokens": 10257,
     "requests": 3,
-    "costUsd": 0.005874
+    "costUsd": 0.013363
   },
   "totalUsage": {
-    "inputTokens": 376526,
-    "outputTokens": 422631,
-    "requests": 90,
-    "costUsd": 0.58246
+    "inputTokens": 381798,
+    "outputTokens": 432888,
+    "requests": 93,
+    "costUsd": 0.595823
   }
 }

@@ -885,6 +885,52 @@
         "outputTokens": 1182,
         "costUsd": 0.001678
       }
+    },
+    "2026-12-03": {
+      "headline": "Transcript-free intelligent recap gets new policy and expiration guidance",
+      "overview": "A new admin page details how to enable or disable intelligent recap, configure it by meeting type, and set expiration for AI summaries when transcripts are not saved. Supporting guidance specifies the prerequisites: Copilot licensing, applicable meeting policies and options, and recording and transcription disabled. Starting transcription instead creates a persistent transcript.",
+      "adminImpact": "Review intelligent recap policies and meeting options before relying on the transcript-free workflow. Controls are available through Teams admin center or PowerShell, but policy changes apply only to newly created meetings and meeting-type controls may not yet be available in every tenant. Admins should also account for the persistent transcript and documented Microsoft Purview eDiscovery and legal hold support when transcription is started.",
+      "keyChanges": [
+        {
+          "title": "New guidance covers meeting-type and AI-summary expiration controls",
+          "detail": "The management guidance explains how to enable or disable intelligent recap, configure it by meeting type, and set expiration for AI summaries when transcripts are not saved. Admins can use Teams admin center or PowerShell; existing saved-transcript recaps are unaffected, and meeting-type controls are still rolling out.",
+          "product": "Meetings and events",
+          "sourceId": "doc-2026-12-03-manage-intelligent-recap-for-teams-meetings-microsoft-teams-01"
+        },
+        {
+          "title": "Requirements for transcript-free recap are now explicit",
+          "detail": "Updated guidance lists a Copilot license, relevant meeting policy settings and meeting options, with recording and transcription disabled, for generating an AI summary without saving a recording or transcript. Starting transcription saves a persistent transcript, with Microsoft Purview eDiscovery and legal hold support documented.",
+          "product": "Meetings and events",
+          "sourceId": "doc-2026-12-03-intelligent-recap-without-saving-transcripts-04"
+        },
+        {
+          "title": "Teams Phone guidance separates saved-transcript and transcript-free recap paths",
+          "detail": "Saved transcripts are required for intelligent recap in calls and events and for the full meeting experience. Scheduled meeting organizers with a Copilot license can generate AI summaries without saving a transcript.",
+          "product": "Teams Phone",
+          "sourceId": "doc-2026-12-03-intelligent-recap-calls-meetings-03"
+        },
+        {
+          "title": "Facilitator planning now includes Android Teams Rooms",
+          "detail": "Updated guidance states that Facilitator is available on both Teams Rooms on Windows and Teams Rooms on Android, allowing administrators to include Android rooms when planning for the capability.",
+          "product": "Teams Rooms",
+          "sourceId": "doc-2026-12-03-facilitator-teams-rooms-06"
+        },
+        {
+          "title": "Graph app installation guidance adds a personal-scope automation path",
+          "detail": "The updated Apps guidance documents using Microsoft Graph to check and install Teams apps in a user’s personal scope, including catalog IDs, permissions, authentication and verification. Automation depends on the app being published and allowed for the target users and the calling Microsoft Entra application having the required permissions.",
+          "product": "Apps",
+          "sourceId": "doc-2026-12-03-install-teams-apps-02"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-03T10:22:09.760Z",
+      "usage": {
+        "inputTokens": 1683,
+        "outputTokens": 3730,
+        "costUsd": 0.004813
+      }
     }
   },
   "weeks": {
@@ -1073,49 +1119,49 @@
       }
     },
     "2026-11-30": {
-      "headline": "External-chat file sharing moves to OneDrive-backed uploads by default",
-      "overview": "External chats are gaining default Attach file and drag-and-drop support: files will upload to the sender’s OneDrive with automatic permissions while honoring existing OneDrive and SharePoint policies. The week also announces independent Teams Events reporting controls, raises event registration capacity to 20,000, and records a Teams PowerShell output change affecting call-queue scripts.",
-      "adminImpact": "Review whether external-chat sharing should remain enabled and identify scripts that depend on the Get-CsCallQueue Statistics attribute. Plan for CsTeamsEventsPolicy review as preview starts in mid-December 2026 and general availability follows in mid-January 2027; inform event organizers and assign capacity-pack licenses where needed. App-governance teams using RSC preapproval should verify the required Graph permissions and the Global Administrator requirement for the first connection.",
+      "headline": "Teams eCDN requires tenant-specific runner keys by January 18 for legacy Silent Test runners",
+      "overview": "The week's biggest administrator deadline is January 18, 2027, when legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys. Separately, Teams is introducing independent Events attendance and engagement reporting controls; external-chat file sharing and Loop note storage also change, while new intelligent-recap guidance details transcript-free summary controls.",
+      "adminImpact": "Generate and configure runner keys in the Microsoft eCDN admin portal for affected script-based and Direct Runner deployments on Windows and Mac before January 18. Review CsTeamsEventsPolicy as its preview and general availability milestones arrive. For external chats, Teams PowerShell can disable the default attachment and drag-and-drop experience, while existing OneDrive and SharePoint policies continue to apply. Loop storage needs no configuration change, but governance and compliance policies should be reviewed; intelligent recap settings can be configured for newly created meetings, with meeting-type controls not yet available in every tenant.",
       "keyChanges": [
         {
-          "title": "External chats gain OneDrive-backed file uploads by default",
-          "detail": "Attach file and drag-and-drop will be enabled by default in external chats. Files upload to the sender’s OneDrive with automatic permission assignment and continue to respect existing OneDrive and SharePoint policies. Administrators can disable the experience through Teams PowerShell; rollout dates will be announced later.",
+          "title": "Legacy eCDN Silent Test runners require tenant-specific keys",
+          "detail": "From January 18, 2027, legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys. The requirement covers script-based and Direct Runner deployments on Windows and Mac; administrators should generate and configure the keys through the Microsoft eCDN admin portal.",
           "product": "Teams",
-          "sourceId": "MC1479514"
+          "sourceId": "MC1575961"
         },
         {
-          "title": "Teams Events reporting separates from meeting policy controls",
-          "detail": "The new CsTeamsEventsPolicy separates Teams Events attendance and engagement report controls from Teams Meetings. Preview is scheduled for mid-December 2026 and general availability for mid-January 2027, so administrators should review and update policies accordingly.",
+          "title": "Teams Events gets independent attendance and engagement controls",
+          "detail": "The new CsTeamsEventsPolicy separates Teams Events attendance and engagement report controls from Teams Meetings, allowing them to be configured independently. The policy is scheduled for preview in mid-December 2026 and general availability in mid-January 2027.",
           "product": "Teams",
           "sourceId": "MC1455014"
         },
         {
-          "title": "Town hall and webinar registration capacity reaches 20,000",
-          "detail": "Registration capacity will scale up to 20,000. Teams Enterprise supports 3,000 registrations, while Attendee Capacity Packs support up to 20,000; rollout begins in early January 2027. Organizers should be informed and licenses assigned as needed.",
+          "title": "External-chat file sharing becomes enabled by default",
+          "detail": "Attach file and drag-and-drop will be enabled by default in external chats. Files upload to the sender's OneDrive with automatic permission assignment, subject to existing OneDrive and SharePoint policies; administrators can disable the experience through Teams PowerShell. Rollout dates have not yet been announced.",
           "product": "Teams",
-          "sourceId": "MC1557760"
+          "sourceId": "MC1479514"
         },
         {
-          "title": "Get-CsCallQueue output drops the deprecated Statistics attribute",
-          "detail": "The November 2026 Teams PowerShell release notes record removal of the deprecated Statistics attribute from Get-CsCallQueue output. They also document more verbose sign-in troubleshooting details and FileTypeBlockList-related additions. Scripts consuming call-queue output should be reviewed.",
+          "title": "Loop meeting notes move to the organizer's OneDrive",
+          "detail": "For non-channel Teams meetings, Loop meeting notes are stored in the meeting organizer's OneDrive for Business, establishing consistent ownership. Existing notes remain unchanged, and Microsoft calls for governance and compliance policy review rather than a configuration change.",
           "product": "Teams",
-          "sourceId": "doc-2026-12-01-teams-powershell-release-notes-02"
+          "sourceId": "MC1523076"
         },
         {
-          "title": "RSC app-permission preapproval gets Graph PowerShell procedures",
-          "detail": "New guidance explains how to create, manage, and delete resource-specific consent preapproval policies through Microsoft Graph PowerShell. Policies define the maximum permissions apps can request and apply only when an app is allowed for installation. The listed Graph permissions are required, and the first connection requires Global Administrator privileges.",
-          "product": "Apps",
-          "sourceId": "doc-2026-12-02-preapproval-of-rsc-permissions-microsoft-teams-01"
+          "title": "New guidance details transcript-free intelligent recap controls",
+          "detail": "The new intelligent recap administration guidance covers enabling or disabling the feature, configuring it by meeting type, and setting expiration for AI summaries when transcripts are not saved. Policy changes apply to newly created meetings, while existing saved-transcript recaps are unaffected; meeting-type controls may not yet be available in every tenant.",
+          "product": "Meetings and events",
+          "sourceId": "doc-2026-12-03-manage-intelligent-recap-for-teams-meetings-microsoft-teams-01"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-02T05:55:03.527Z",
+      "generatedAt": "2026-12-03T10:22:09.760Z",
       "usage": {
-        "inputTokens": 2194,
-        "outputTokens": 5063,
-        "costUsd": 0.006514
+        "inputTokens": 3698,
+        "outputTokens": 4417,
+        "costUsd": 0.00604
       }
     }
   },
@@ -1167,54 +1213,54 @@
       }
     },
     "2026-12": {
-      "headline": "Facilitator followup mode begins worldwide rollout for Copilot-licensed Teams users",
-      "overview": "December’s clearest user-facing change is the worldwide rollout window for Facilitator followup mode, which uses recent meeting-chat context to identify follow-ups without repeated tagging and stays silent when uncertain. The period also records a potentially script-affecting PowerShell output change, new RSC consent-preapproval administration guidance, expanded documented security-report context, and reactions support for events with up to 100,000 participants.",
-      "adminImpact": "No action is required for the two Message Center rollouts, though administrators should note their stated licensing, participant-scale, and rollout scope. Review scripts that consume Get-CsCallQueue output. Teams managing app consent should verify the required Graph permissions and Global Administrator requirement for the first connection. Privacy owners should account for the broader message context described in security-report guidance; no configuration change is stated.",
+      "headline": "eCDN runner-key deadline leads Teams’ December security and meeting controls",
+      "overview": "December’s most consequential administrator item is the January 18, 2027 enforcement date for tenant-specific Microsoft eCDN runner keys. The period also brought a changed Loop meeting-note storage location, new guidance for controlling intelligent recap, RSC app-permission preapproval guidance, and a substantially larger Calls history. Other reported items were primarily user-facing rollouts or documentation refinements without a stated administrator change.",
+      "adminImpact": "Generate and configure runner keys in the Microsoft eCDN admin portal for affected legacy Silent Test runners before January 18. Review intelligent recap controls in Teams admin center or PowerShell, noting that meeting-type controls may not yet be available in every tenant. Organizations using RSC app governance should prepare the required Graph permissions and Global Administrator access for the first connection. Update governance and compliance practices for Loop note ownership; no configuration change is required. For the Calls history upgrade, user communication is recommended, but no administrator action is stated.",
       "keyChanges": [
         {
-          "title": "Facilitator followup mode rolls out to Copilot-licensed users",
-          "detail": "The Message Center announcement says worldwide rollout runs from mid-December 2026 through late January 2027. In meeting chats, the mode uses recent context to identify follow-ups without repeated tagging and remains silent when uncertain. No action is required.",
-          "product": "Teams",
-          "sourceId": "MC1574663"
+          "title": "Microsoft eCDN Silent Test runners move to tenant-specific keys",
+          "detail": "Tenant-specific runner keys become required by January 18, 2027, for legacy script-based and Direct Runner Silent Test deployments on Windows and Mac. Administrators must generate and configure the keys through the Microsoft eCDN admin portal.",
+          "product": "Microsoft eCDN",
+          "sourceId": "MC1575961"
         },
         {
-          "title": "Get-CsCallQueue no longer returns the deprecated Statistics attribute",
-          "detail": "The November 2026 release notes record removal of the deprecated Statistics attribute from Get-CsCallQueue output, along with more verbose sign-in troubleshooting details and FileTypeBlockList-related additions. Review scripts that consume the output.",
-          "product": "Teams",
-          "sourceId": "doc-2026-12-01-teams-powershell-release-notes-02"
+          "title": "New guidance details intelligent recap controls for transcript-free summaries",
+          "detail": "The new Teams meeting guidance covers enabling or disabling intelligent recap, configuring it by meeting type, and setting expiration for AI summaries when transcripts are not saved. Policy changes apply to newly created meetings; existing saved-transcript recaps are unaffected, and meeting-type controls may not yet be available in every tenant.",
+          "product": "Teams intelligent recap",
+          "sourceId": "doc-2026-12-03-manage-intelligent-recap-for-teams-meetings-microsoft-teams-01"
         },
         {
-          "title": "RSC permission preapproval gains Graph PowerShell administration guidance",
-          "detail": "A new page explains how to create, manage, and delete resource-specific consent preapproval policies through Microsoft Graph PowerShell. The policies define the maximum permissions apps can request and apply only when the app is allowed for installation. The first connection requires Global Administrator privileges and the listed Graph permissions.",
-          "product": "Apps",
+          "title": "RSC app-permission preapproval is documented through Graph PowerShell",
+          "detail": "New guidance explains how to create, manage, and delete resource-specific consent preapproval policies. These policies define the maximum permissions an app can request and apply only when the app is allowed for installation; the first Graph PowerShell connection requires Global Administrator privileges.",
+          "product": "Teams apps",
           "sourceId": "doc-2026-12-02-preapproval-of-rsc-permissions-microsoft-teams-01"
         },
         {
-          "title": "Security-report guidance names a broader message-context scope",
-          "detail": "The updated page now says Microsoft may process the reported message, messages before and after it, and related context when users report security concerns. It also refers to users in the organization and the reporter’s identity; no configuration change is stated.",
-          "product": "Analytics",
-          "sourceId": "doc-2026-12-02-privacy-and-data-handling-for-security-reports-in-microsoft-teams-microsoft-teams-03"
+          "title": "Loop meeting notes move to the organizer’s OneDrive",
+          "detail": "For non-channel Teams meetings, Loop meeting notes are stored in the meeting organizer’s OneDrive for Business, with the change beginning in mid-November 2026. Existing notes remain unchanged; Microsoft says no configuration is needed, but governance and compliance policies should be reviewed.",
+          "product": "Teams meetings and Loop",
+          "sourceId": "MC1523076"
         },
         {
-          "title": "Reactions support is announced for events with up to 100,000 participants",
-          "detail": "The Message Center notice says users in Microsoft 365 events with up to 100,000 participants can send and see reactions. It recommends updating internal documentation, requires no admin action, and identifies no compliance issues.",
-          "product": "Teams",
-          "sourceId": "MC1574658"
+          "title": "Calls history consolidates entries and expands to 3,000 records",
+          "detail": "The Calls app now consolidates missed calls and voicemails into single entries and expands history from 100 to 3,000 records or six months. Rollout began in mid-November 2026; no administrator action is required, although user communication is recommended.",
+          "product": "Teams Calls app",
+          "sourceId": "MC1485056"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-02T05:55:03.527Z",
+      "generatedAt": "2026-12-03T10:22:09.760Z",
       "usage": {
-        "inputTokens": 1778,
-        "outputTokens": 4012,
-        "costUsd": 0.00517
+        "inputTokens": 3310,
+        "outputTokens": 3271,
+        "costUsd": 0.004587
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-02T05:55:03.527Z",
+  "generatedAt": "2026-12-03T10:22:09.760Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1339,18 +1385,24 @@
       "outputTokens": 10257,
       "requests": 3,
       "costUsd": 0.013363
+    },
+    "2026-12-03": {
+      "inputTokens": 8691,
+      "outputTokens": 11418,
+      "requests": 3,
+      "costUsd": 0.01544
     }
   },
   "lastRun": {
-    "inputTokens": 5272,
-    "outputTokens": 10257,
+    "inputTokens": 8691,
+    "outputTokens": 11418,
     "requests": 3,
-    "costUsd": 0.013363
+    "costUsd": 0.01544
   },
   "totalUsage": {
-    "inputTokens": 381798,
-    "outputTokens": 432888,
-    "requests": 93,
-    "costUsd": 0.595823
+    "inputTokens": 390489,
+    "outputTokens": 444306,
+    "requests": 96,
+    "costUsd": 0.611263
   }
 }

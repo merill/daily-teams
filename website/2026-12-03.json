@@ -1,0 +1,445 @@
+{
+  "newFiles": [
+    {
+      "filename": "Teams/manage-intelligent-recap-meetings.md",
+      "status": "added",
+      "additions": 143,
+      "deletions": 0,
+      "changes": 143,
+      "patch": "diff --git a/Teams/manage-intelligent-recap-meetings.md b/Teams/manage-intelligent-recap-meetings.md\nnew file mode 100644\nindex 0000000..b5edead\n--- /dev/null\n+++ b/Teams/manage-intelligent-recap-meetings.md\n@@ -0,0 +1,143 @@\n+---\n+layout: Conceptual\n+title: Manage intelligent recap for Teams meetings - Microsoft Teams | Microsoft Learn\n+canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-intelligent-recap-meetings\n+breadcrumb_path: /microsoftteams/breadcrumb/toc.json\n+uhfHeaderId: MSDocsHeader-MicrosoftTeams\n+ms.suite: office\n+feedback_system: Standard\n+feedback_product_url: https://aka.ms/TeamsFeedback\n+recommendations: true\n+ms.author: huhu\n+author: Chibaheit\n+manager: jiazha\n+ms.reviewer: xiale\n+ms.date: 2026-12-02T00:00:00.0000000Z\n+ms.update-cycle: 180-days\n+ms.topic: how-to\n+ms.service: msteams\n+ms.subservice: meetings\n+audience: Admin\n+ms.localizationpriority: medium\n+search.appverid: MET150\n+f1.keywords:\n+- CSH\n+ms.custom: \n+ms.collection:\n+- magic-ai-copilot\n+description: Learn how to use meeting policies to manage intelligent recap and expiration of AI summary documents for Microsoft Teams meetings.\n+locale: en-us\n+document_id: 5c30ad6d-387d-c551-3d12-69f138a6bdd9\n+document_version_independent_id: 5c30ad6d-387d-c551-3d12-69f138a6bdd9\n+original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-intelligent-recap-meetings.md\n+site_name: Docs\n+depot_name: office.OfficeDocs-MicrosoftTeams\n+page_type: conceptual\n+toc_rel: toc.json\n+pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}\n+feedback_help_link_type: ''\n+feedback_help_link_url: ''\n+asset_id: manage-intelligent-recap-meetings\n+moniker_range_name: \n+monikers: []\n+item_type: Content\n+source_path: Teams/manage-intelligent-recap-meetings.md\n+cmProducts:\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47\n+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5\n+spProducts:\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6\n+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132\n+platformId: cd273114-1dd5-8428-2d2b-c023532586a5\n+---\n+\n+# Manage intelligent recap for Teams meetings - Microsoft Teams | Microsoft Learn\n+\n+**APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of an x for No](/en-us/office/media/icons/cancel-teams.png)Events ![Image of an x for No](/en-us/office/media/icons/cancel-teams.png)Calls\r\n+\r\n+As an admin, you use Teams meeting policies to control intelligent recap for meetings created by organizers who are assigned the policy. You can enable or disable intelligent recap for meetings with or without a saved transcript without changing the **Copilot** setting in the policy.\r\n+\r\n+Where the meeting type controls are available, you can also set different default values for meetings with saved transcripts and meetings without a saved transcript. For meetings without a saved transcript, you can also set when AI summary documents expire.\r\n+\r\n+Changes to the intelligent recap policy apply to newly created meetings. The meeting type controls apply when `AllowIntelligentRecap` is `$true`. Existing recaps from meetings with saved transcripts aren't affected by policy changes.\r\n+\r\n+## Enable intelligent recap\r\n+\r\n+Intelligent recap is enabled by default in Teams meeting policies.\r\n+\r\n+If you previously turned it off, use the [Set-CsTeamsMeetingPolicy](/en-us/powershell/module/microsoftteams/set-csteamsmeetingpolicy) cmdlet and set `-AllowIntelligentRecap` to `$true`.\r\n+\r\n+```powershell\r\n+Set-CsTeamsMeetingPolicy -Identity \"SalesMeetingPolicy\" -AllowIntelligentRecap $true\r\n+```\r\n+\r\n+Enabling intelligent recap doesn't override the settings for each meeting type or the [prerequisites](intelligent-recap-without-saving-transcripts#prerequisites) for intelligent recap without saving transcripts. These prerequisites include a Microsoft Copilot license, the **Copilot** meeting option set to **Only during the meeting**, and no recording or persistent transcription started. For more information about how to configure the Copilot policy setting, see [Manage Microsoft Copilot in Teams meetings and events](copilot-teams-transcription).\r\n+\r\n+## Turn off intelligent recap\r\n+\r\n+To turn off intelligent recap for both meeting types, use the [Set-CsTeamsMeetingPolicy](/en-us/powershell/module/microsoftteams/set-csteamsmeetingpolicy) cmdlet and set `-AllowIntelligentRecap` to `$false`.\r\n+\r\n+```powershell\r\n+Set-CsTeamsMeetingPolicy -Identity \"SalesMeetingPolicy\" -AllowIntelligentRecap $false\r\n+```\r\n+\r\n+This setting takes precedence over the meeting type controls. The intelligent recap option isn't available in **Meeting options** for meetings where the policy turns it off. This setting doesn't turn off Copilot.\r\n+\r\n+## Configure intelligent recap by meeting type\r\n+\r\n+You can use the Teams admin center or PowerShell to configure intelligent recap by meeting type.\r\n+\r\n+Note\r\n+\r\n+The meeting type controls are currently rolling out and might not be available in your tenant yet. These controls apply to newly created meetings when `AllowIntelligentRecap` is `$true`.\r\n+\r\n+### Use the Teams admin center\r\n+\r\n+1. In the left navigation of the Teams admin center, go to **Meetings** &gt; **Meeting policies**.\r\n+2. Select the policy you want to change.\r\n+3. Under **Copilot and other AI**, choose one of the **Intelligent recap** options: **For all meetings**, **Only for transcribed meetings**, or **Off**.\r\n+\r\n+    | Preset option | Meetings without a saved transcript | Meetings with a saved transcript |\r\n+    | --- | --- | --- |\r\n+    | **For all meetings** | On by default. Organizers can turn it off. | On by default. Organizers can turn it off. |\r\n+    | **Only for transcribed meetings** | Off. Organizers can't turn it on. | On by default. Organizers can turn it off. |\r\n+    | **Off** | Off. Organizers can't turn it on. | Off. Organizers can't turn it on. |\r\n+4. Select **Save**.\r\n+\r\n+### Use PowerShell\r\n+\r\n+Use `-IntelligentRecapForEphemeralMeetings` for meetings without a saved transcript and `-IntelligentRecapForTranscribedMeetings` for meetings with a saved transcript. You can configure the two settings independently.\r\n+\r\n+To set intelligent recap to off by default for meetings without a saved transcript while allowing organizers to turn it on, run:\r\n+\r\n+```powershell\r\n+Set-CsTeamsMeetingPolicy -Identity \"SalesMeetingPolicy\" `\r\n+    -IntelligentRecapForEphemeralMeetings DefaultDisabledUserOverrideEnabled\r\n+```\r\n+\r\n+For meetings with a saved transcript, use `-IntelligentRecapForTranscribedMeetings` with the same value. The Teams admin center shows **Custom configuration** for these settings, not **Off**.\r\n+\r\n+## Configure expiration for AI summary documents\r\n+\r\n+Note\r\n+\r\n+This setting currently applies only to AI summary documents from meetings without a saved transcript. Support for setting expiration for documents from meetings with a saved transcript is in development.\r\n+\r\n+Teams stores AI summary documents in the Meetings folder of the meeting organizer's OneDrive. By default, they expire after 120 days. You can change the expiration period in the Teams admin center or by using PowerShell.\r\n+\r\n+### Use the Teams admin center\r\n+\r\n+1. In the left navigation of the Teams admin center, go to **Meetings** &gt; **Meeting policies**.\r\n+2. Select an existing policy or create a new one.\r\n+3. Under **Copilot and other AI**, next to **Set a default expiration time for Intelligent Recap .docx files for non-transcribed meetings**, enter the number of days that documents are retained. You can specify a value from **1** to **9999** days, or **-1** for no expiration.\r\n+4. Select **Save**.\r\n+\r\n+### Use PowerShell\r\n+\r\n+Use the [Set-CsTeamsMeetingPolicy](/en-us/powershell/module/microsoftteams/set-csteamsmeetingpolicy) cmdlet with the `-IntelligentRecapDocxFileExpirationDays` parameter.\r\n+\r\n+The following example sets the default expiration time to 180 days.\r\n+\r\n+```powershell\r\n+Set-CsTeamsMeetingPolicy -Identity \"SalesMeetingPolicy\" -IntelligentRecapDocxFileExpirationDays 180\r\n+```\n\\ No newline at end of file\n",
+      "baseCommitSha": "c7f08dac561f3a44eb7614b8b5c9dc38fcebd25a",
+      "commitSha": "06b6186c35485046b5651ec1d8bb26c835cc95aa",
+      "commitMessage": "Mirror Learn: 6 changed, 1 added",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-02 08:10:58 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/manage-intelligent-recap-meetings.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/manage-intelligent-recap-meetings",
+      "eventId": "teams-docs:06b6186c35485046b5651ec1d8bb26c835cc95aa:added:Teams/manage-intelligent-recap-meetings.md",
+      "firstSeenAt": "2026-12-03T10:21:52.902Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Manage intelligent recap with meeting policies",
+        "summary": "The guidance explains how to enable or disable intelligent recap, configure it by meeting type, and set expiration for AI summaries when transcripts aren't saved. Policy changes apply to newly created meetings; existing saved-transcript recaps aren't affected.",
+        "adminImpact": "Admins can configure these settings in Teams admin center or PowerShell. Meeting-type controls are rolling out and might not yet be available in every tenant.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "modifiedFiles": [
+    {
+      "filename": "Teams/install-teams-apps.md",
+      "status": "modified",
+      "additions": 66,
+      "deletions": 1,
+      "changes": 67,
+      "patch": "diff --git a/Teams/install-teams-apps.md b/Teams/install-teams-apps.md\nindex 8d0fa96..de67589 100644\n--- a/Teams/install-teams-apps.md\n+++ b/Teams/install-teams-apps.md\n@@ -16,7 +16,7 @@ ms.service: msteams\n ms.subservice: teams-apps\n ms.custom: intro-get-started\n audience: admin\n-ms.date: 2026-02-27T00:00:00.0000000Z\n+ms.date: 2026-11-30T00:00:00.0000000Z\n ms.collection:\n - M365-collaboration\n - tier2\n@@ -111,6 +111,71 @@ To install apps using the app centric management UI, follow these steps:\n \r\n         [![Screenshot showing app installation option for admins on the app details page.](media/app-install-app-details-page.png)](media/app-install-app-details-page.png#lightbox)\r\n \r\n+## Install apps using Microsoft Graph\r\n+\r\n+You can use Microsoft Graph to check whether an app is installed and install it in a user's personal scope. This approach lets you automate installation of an existing app without requiring users to install it themselves.\r\n+\r\n+### App requirements and permissions\r\n+\r\n+Before you begin, ensure that:\r\n+\r\n+- The app is published to your organization's app store or the Teams Store. Microsoft Graph can't install an app that isn't published to either store.\r\n+- The app supports personal scope and is [allowed for the target users](manage-apps#allow-or-block).\r\n+- The Microsoft Entra application that calls Microsoft Graph has admin consent for the required permissions. These permissions authorize the calling application, not the users who receive the installed app.\r\n+\r\n+For unattended installation, use [app-only authentication](/en-us/graph/auth-v2-service). The requests in this section use the following application permissions:\r\n+\r\n+| Permission | Purpose |\r\n+| --- | --- |\r\n+| `AppCatalog.Read.All` | Look up an app in the Teams app catalog. |\r\n+| `TeamsAppInstallation.ReadWriteForUser.All` | Check installation status and install an app for a user without a signed-in user. |\r\n+\r\n+Use permissions appropriate to the installation scenario. If a Teams app only needs to install itself, use `TeamsAppInstallation.ReadWriteSelfForUser.All` instead of permission to manage other apps. For self-installation, the app manifest must include `webApplicationInfo`, with an `id` that matches the Microsoft Entra application ID used to obtain the access token and a `resource` URL for the app. For other supported permissions, see [Install app for user](/en-us/graph/api/userteamwork-post-installedapps).\r\n+\r\n+### Get the app's catalog ID\r\n+\r\n+For an app published to your organization's app store, look up its catalog ID by using the `id` from its app manifest as the `externalId` filter:\r\n+\r\n+```http\r\n+GET https://graph.microsoft.com/v1.0/appCatalogs/teamsApps?$filter=externalId eq '{IdFromManifest}'\r\n+Authorization: Bearer {token}\r\n+```\r\n+\r\n+Use the `id` of the returned `teamsApp` object as `{teamsAppId}` in subsequent requests. This catalog-generated ID differs from the app manifest ID. For an app published to the Teams Store, the catalog ID is the same as the app manifest ID; don't use the `externalId` filter for that app.\r\n+\r\n+The catalog ID identifies the Teams app, not the Microsoft Entra application used to authenticate requests. For more information, see [List apps in the Teams app catalog](/en-us/graph/api/appcatalogs-list-teamsapps).\r\n+\r\n+### Check whether the app is installed\r\n+\r\n+Replace `{user-id}` with the target user's Microsoft Entra object ID and `{teamsAppId}` with the app's catalog ID:\r\n+\r\n+```http\r\n+GET https://graph.microsoft.com/v1.0/users/{user-id}/teamwork/installedApps?$expand=teamsApp&$filter=teamsApp/id eq '{teamsAppId}'\r\n+Authorization: Bearer {token}\r\n+```\r\n+\r\n+A successful request returns `200 OK`. An empty `value` array means the app isn't installed. If you use `TeamsAppInstallation.ReadWriteSelfForUser.All`, the request also returns an empty array when the `webApplicationInfo``id` doesn't match the Microsoft Entra application ID used to obtain the access token. Make sure these IDs match before you treat an empty result as not installed.\r\n+\r\n+If the array contains a `teamsAppInstallation` object, the app is already installed. An error response doesn't mean the app is absent. For more information, see [List apps installed for a user](/en-us/graph/api/userteamwork-list-installedapps).\r\n+\r\n+### Install the app for a user\r\n+\r\n+If the app isn't installed, send the following request:\r\n+\r\n+```http\r\n+POST https://graph.microsoft.com/v1.0/users/{user-id}/teamwork/installedApps\r\n+Authorization: Bearer {token}\r\n+Content-Type: application/json\r\n+\r\n+{\r\n+  \"teamsApp@odata.bind\": \"https://graph.microsoft.com/v1.0/appCatalogs/teamsApps/{teamsAppId}\"\r\n+}\r\n+```\r\n+\r\n+This example installs an app without granting resource-specific consent (RSC) application permissions. If the app requires those permissions, use an appropriate permission such as `TeamsAppInstallation.ReadWriteAndConsentForUser.All` and include the required `consentedPermissionSet` in the request. For the consent requirements and request body, see [Install an app and consent to its resource-specific permissions](/en-us/graph/api/userteamwork-post-installedapps#example-2-install-an-app-for-a-user-and-consent-to-the-resource-specific-permissions-required-by-the-app).\r\n+\r\n+A successful installation returns `201 Created` with no response body. Repeat the installation check to verify that the app is installed. A user might need to restart Teams to see the app.\r\n+\r\n ## Install apps in an existing team\r\n \r\n Apps in teams allow better collaboration for the users. You can also install an app in a team to improve app discovery and usage. To add apps in teams that will be created in the future, [add apps to a teams template](/en-us/microsoftteams/get-started-with-teams-templates-in-the-admin-console). To add apps in the existing teams, follow these steps.\r\n",
+      "baseCommitSha": "c7f08dac561f3a44eb7614b8b5c9dc38fcebd25a",
+      "commitSha": "06b6186c35485046b5651ec1d8bb26c835cc95aa",
+      "commitMessage": "Mirror Learn: 6 changed, 1 added",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-02 08:10:58 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/install-teams-apps.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/install-teams-apps",
+      "eventId": "teams-docs:06b6186c35485046b5651ec1d8bb26c835cc95aa:modified:Teams/install-teams-apps.md",
+      "firstSeenAt": "2026-12-03T10:21:52.865Z",
+      "englishSummary": {
+        "category": "New feature",
+        "headline": "Microsoft Graph app installation guidance added",
+        "summary": "The page now documents using Microsoft Graph to check and install Teams apps in a user’s personal scope, including permissions, catalog IDs, authentication, and verification steps.",
+        "adminImpact": "Admins can automate app installation, provided apps are published, allowed for target users, and the calling Microsoft Entra application has the required permissions.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/intelligent-recap-calls-meetings.md",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 6,
+      "changes": 16,
+      "patch": "diff --git a/Teams/intelligent-recap-calls-meetings.md b/Teams/intelligent-recap-calls-meetings.md\nindex c8fa0c4..fcb59f7 100644\n--- a/Teams/intelligent-recap-calls-meetings.md\n+++ b/Teams/intelligent-recap-calls-meetings.md\n@@ -8,10 +8,10 @@ ms.suite: office\n feedback_system: Standard\n feedback_product_url: https://aka.ms/TeamsFeedback\n recommendations: true\n-ms.author: mabond\n-author: mkbond007\n-manager: pamgreen\n-ms.reviewer: weizxue, nijait, benjamin.olson, harinlee, chenanqi\n+ms.author: v-lanchin\n+author: LanaChin8\n+manager: v-jesserowe\n+ms.reviewer: weizxue, nijait, benjamin.olson, harinlee, chenanqi, huhu\n ms.date: 2026-05-07T00:00:00.0000000Z\n ms.update-cycle: 180-days\n ms.topic: how-to\n@@ -71,7 +71,9 @@ For scheduled meetings, intelligent recap is also available without saving meeti\n \r\n ## Prerequisites\r\n \r\n-Intelligent recap is automatically available to users in your organization with the following required licenses and policies.\r\n+Intelligent recap is available to users in your organization with the following required licenses and policies.\r\n+\r\n+For information about configuring intelligent recap for meetings, see [Manage intelligent recap for Teams meetings](manage-intelligent-recap-meetings).\r\n \r\n ### Licensing\r\n \r\n@@ -83,7 +85,9 @@ Intelligent recap is automatically available to users in your organization with\n \r\n #### Transcription\r\n \r\n-To allow your users to use intelligent recap, you must turn on transcription:\r\n+A saved transcript is required for intelligent recap in calls and events, and for the full intelligent recap experience in meetings. For scheduled meetings, organizers with a Microsoft Copilot license can generate AI summaries without saving a transcript. For more information, see [Intelligent recap in Teams meetings without saving transcripts](intelligent-recap-without-saving-transcripts).\r\n+\r\n+To enable transcription, see the following articles:\r\n \r\n - **PSTN, 1:1 peer-to-peer Voice over Internet Protocol (VoIP) calls:** To turn on transcription, see [Configure call recording, transcription, and captions in Teams](call-recording-transcription-captions#enable-call-transcription).\r\n - **Meetings, events, and group VoIP calls:** To turn on transcription, see [Admins - Manage transcription and captions for Teams meetings](meeting-transcription-captions#live-transcription).\r\n",
+      "baseCommitSha": "c7f08dac561f3a44eb7614b8b5c9dc38fcebd25a",
+      "commitSha": "06b6186c35485046b5651ec1d8bb26c835cc95aa",
+      "commitMessage": "Mirror Learn: 6 changed, 1 added",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-02 08:10:58 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/intelligent-recap-calls-meetings.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/intelligent-recap-calls-meetings",
+      "eventId": "teams-docs:06b6186c35485046b5651ec1d8bb26c835cc95aa:modified:Teams/intelligent-recap-calls-meetings.md",
+      "firstSeenAt": "2026-12-03T10:21:52.888Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Intelligent recap documentation adds transcript requirements",
+        "summary": "The documentation now states that saved transcripts are required for intelligent recap in calls and events and for the full meeting experience. Scheduled meeting organizers with a Copilot license can generate AI summaries without saving a transcript.",
+        "adminImpact": "Review transcription and intelligent recap policies to ensure users have the required transcript or summary experience.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/intelligent-recap-without-saving-transcripts.md",
+      "status": "modified",
+      "additions": 50,
+      "deletions": 45,
+      "changes": 95,
+      "patch": "diff --git a/Teams/intelligent-recap-without-saving-transcripts.md b/Teams/intelligent-recap-without-saving-transcripts.md\nindex b1853bf..653e136 100644\n--- a/Teams/intelligent-recap-without-saving-transcripts.md\n+++ b/Teams/intelligent-recap-without-saving-transcripts.md\n@@ -12,11 +12,13 @@ author: LanaChin8\n ms.author: v-lanchin\n manager: v-jesserowe\n ms.reviewer: xiale\n-ms.date: 2026-11-12T00:00:00.0000000Z\n+ms.date: 2026-12-02T00:00:00.0000000Z\n ms.topic: how-to\n ms.service: msteams\n ms.subservice: meetings\n audience: admin\n+ms.collection:\n+- magic-ai-copilot\n f1.keywords:\n - NOCSH\n description: Learn how to manage intelligent recap without transcript retention. This feature lets Copilot-licensed organizers generate AI meeting summaries without saving transcripts.\n@@ -37,11 +39,11 @@ monikers: []\n item_type: Content\n source_path: Teams/intelligent-recap-without-saving-transcripts.md\n cmProducts:\n-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47\n - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47\n spProducts:\n-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6\n - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6\n platformId: 885eedf8-382d-ed44-7ce9-c88126e433aa\n ---\n \n@@ -53,75 +55,70 @@ platformId: 885eedf8-382d-ed44-7ce9-c88126e433aa\n \r\n Intelligent recap without saving transcripts provides AI-generated meeting summaries for organizations that don't allow meeting transcripts or recordings, or that need to limit transcript and recording retention for compliance reasons. Organizers with a Microsoft Copilot license can generate AI summaries of Teams meetings without saving a recording or persistent transcript.\r\n \r\n-With this feature, an AI summary is generated even when recording and transcription aren't enabled. Organizers in your organization with a Copilot license can generate the summary, and attendees in your organization who have a Copilot license can view it on the **Recap** tab after the meeting. No meeting transcript or recording is saved as part of this experience. The AI summary is stored as a read-only Word document in the organizer's OneDrive. For more information about the user experience, see [Use intelligent recap in Microsoft Teams meetings without transcription](https://support.microsoft.com/teams/meetings/use-intelligent-recap-microsoft-teams-meetings-without-transcription).\r\n-\r\n-This feature is supported for scheduled meetings only.\r\n-\r\n-As an admin, you can manage whether this feature is available in meetings and how long AI summary documents are retained before they expire.\r\n+When the prerequisites are met, an AI summary can be generated without saving a meeting recording or transcript. Organizers in your organization with a Copilot license can generate the summary, and attendees in your organization who have a Copilot license can view it on the **Recap** tab after the meeting. No meeting transcript or recording is saved as part of this experience. The AI summary is stored as a read-only Word document in the organizer's OneDrive. For more information about the user experience, see [Use intelligent recap in Microsoft Teams meetings without transcription](https://support.microsoft.com/teams/meetings/use-intelligent-recap-microsoft-teams-meetings-without-transcription).\r\n \r\n Note\r\n \r\n This article covers intelligent recap without transcript retention. For information about the full intelligent recap experience that includes transcription and recordings, see [Intelligent recap for Teams calls, meetings, and events](intelligent-recap-calls-meetings).\r\n \r\n-## Manage intelligent recap without saving transcripts\r\n+## Prerequisites\r\n \r\n-### Enable intelligent recap without saving transcripts\r\n+To use intelligent recap without saving a recording or transcript, all of the following conditions must be met:\r\n \r\n-Intelligent recap without saving transcripts is automatically available to users who have a Microsoft Copilot license and are assigned a Teams meeting policy with Copilot enabled. For more information about enabling Copilot in Teams meetings for users, see [Manage Microsoft Copilot in Teams meetings and events](copilot-teams-transcription).\r\n+- The meeting is a scheduled Teams meeting.\r\n+- The meeting organizer has a Microsoft Copilot license.\r\n+- The organizer's assigned Teams meeting policy allows Copilot without a saved transcript and intelligent recap for meetings without a saved transcript. For more information about recap policy controls, see [Manage intelligent recap for Teams meetings](manage-intelligent-recap-meetings).\r\n+- In **Meeting options**, **Allow Copilot** is set to **Only during the meeting**.\r\n+- Intelligent recap is turned on for the meeting.\r\n+- Recording and transcription aren't started, either automatically or manually. In **Meeting options**, **Record and transcribe automatically** is turned off.\r\n \r\n-When intelligent recap without saving transcripts is available:\r\n+    **Only during the meeting** is required for this experience, but selecting it doesn't prevent a participant with permissions from starting recording or transcription. If transcription starts, a persistent transcript is saved rather than using only temporary transcription data. For organizations that need to prohibit saved recordings and transcripts, see Can I allow intelligent recap while keeping recording and transcription turned off?.\r\n \r\n-- Organizers with a Copilot license can turn it on or off in **Meeting options** before the meeting.\r\n-- Organizers, co-organizers, and presenters with a Copilot license can turn it on or off during the meeting by using the meeting controls.\r\n-\r\n-### Turn off intelligent recap\r\n+## Default behavior\r\n \r\n-There isn't a separate policy setting for intelligent recap without saving transcripts. To prevent users from using this feature while keeping Copilot enabled, turn off intelligent recap in the Teams meeting policy.\r\n+When the prerequisites are met, intelligent recap without saving transcripts is available to eligible meeting organizers.\r\n \r\n-Important\r\n+When intelligent recap without saving transcripts is available and the meeting policy allows changes:\r\n \r\n-Turning off intelligent recap disables intelligent recap for all meetings, regardless of whether transcripts are saved.\r\n+- Organizers with a Copilot license can turn it on or off in **Meeting options** before the meeting.\r\n+- Organizers, co-organizers, and presenters with a Copilot license can turn it on or off during the meeting by using the meeting controls.\r\n \r\n-To turn off intelligent recap, use the [Set-CsTeamsMeetingPolicy](/en-us/powershell/module/microsoftteams/set-csteamsmeetingpolicy) cmdlet and set the `-AllowIntelligentRecap` parameter to `$false`.\r\n+## Compliance\r\n \r\n-Example:\r\n+- AI summary documents support Microsoft Purview eDiscovery. The document title, keywords, and content are indexed for search.\r\n+- AI summary documents support Microsoft Purview legal hold.\r\n \r\n-```powershell\r\n-Set-CsTeamsMeetingPolicy -Identity <policyname> -AllowIntelligentRecap $false\r\n-```\r\n+## FAQ\r\n \r\n-## Configure expiration for AI summary documents\r\n+### How can I enable or disable this feature?\r\n \r\n-AI summary documents are stored in the Meetings folder of the meeting organizer's OneDrive and, by default, expire after 120 days. You can configure a different expiration period in the Teams admin center or by using PowerShell.\r\n+For more information about how to manage intelligent recap availability and default settings, see [Manage intelligent recap for Teams meetings](manage-intelligent-recap-meetings).\r\n \r\n-### Use the Teams admin center\r\n+### Can I allow intelligent recap while keeping recording and transcription turned off?\r\n \r\n-1. In the left navigation of the Teams admin center, go to **Meetings** &gt; **Meeting policies**.\r\n-2. Select an existing policy or create a new one.\r\n-3. Under **Copilot and other AI**, next to **Set a default expiration time for Intelligent Recap .docx files for non-transcribed meetings**, enter the number of days that documents are retained. You can specify a value from **1** to **9999** days, or **-1** for no expiration.\r\n-4. Select **Save**.\r\n+Yes. First check the prerequisites, then configure the organizer's policy to prevent saved recordings and transcripts.\r\n \r\n-### Use PowerShell\r\n+1. In the Teams admin center:\r\n+    1. Go to **Meetings** &gt; **Meeting policies**, and select the policy assigned to the organizer.\r\n+    2. Set **Meeting recording** to **Off**, set **Transcription** to **Off**, and set **Copilot** to **On** (instead of **On with saved transcript required**).\r\n+    3. Make sure the policy [allows intelligent recap](manage-intelligent-recap-meetings#enable-intelligent-recap), including for meetings without a saved transcript where the meeting type controls are available.\r\n+2. In **Meeting options**, set **Allow Copilot** to **Only during the meeting**.\r\n \r\n-Use the [Set-CsTeamsMeetingPolicy](/en-us/powershell/module/microsoftteams/set-csteamsmeetingpolicy) cmdlet with the `-IntelligentRecapDocxFileExpirationDays` parameter.\r\n+These settings allow temporary speech-to-text processing for the AI summary without enabling a saved meeting recording or transcript. Verify that the meeting policy is assigned to the organizer, because changes to one policy don't affect other policies. For more information, see [Manage recording](meeting-recording#allow-or-prevent-users-from-recording), [Manage transcription](meeting-transcription-captions#live-transcription), and [Manage Copilot for Teams meetings and events](copilot-teams-transcription#manage-copilot-for-teams-meetings-and-events).\r\n \r\n-The following example sets the default expiration time to 180 days.\r\n+### Why doesn't \"During and after the meeting\" work when transcription is turned off?\r\n \r\n-```powershell\r\n-Set-CsTeamsMeetingPolicy -Identity <policyname> -IntelligentRecapDocxFileExpirationDays 180\r\n-```\r\n+**During and after the meeting** requires a saved transcript and doesn't meet the prerequisites for this experience. Selecting a meeting option doesn't override the transcription policy. For more information, see [Copilot and transcription](copilot-teams-transcription#transcription).\r\n \r\n-## Compliance\r\n+### Can I turn off Copilot and keep intelligent recap without saving transcripts?\r\n \r\n-- AI summary documents support Microsoft Purview eDiscovery. The document title, keywords, and content are indexed for search.\r\n-- AI summary documents support Microsoft Purview legal hold.\r\n+This experience requires Copilot to be enabled. **Only during the meeting** limits when Copilot is available. It doesn't turn off in-meeting Copilot. The intelligent recap policy controls recap generation and doesn't independently block Copilot chat. For the supported Copilot settings, see [Manage Copilot for Teams meetings and events](copilot-teams-transcription#manage-copilot-for-teams-meetings-and-events).\r\n \r\n-## FAQ\r\n+Intelligent recap also has its own meeting policy controls, which are separate from the **Copilot** setting. The meeting type controls are rolling out and might not be available in your tenant yet. Where available, admins can go to **Meetings** &gt; **Meeting policies** &gt; **Copilot and other AI** in the Teams admin center, and choose an **Intelligent recap** setting. The `-IntelligentRecapForEphemeralMeetings` PowerShell parameter configures recap for meetings without a saved transcript independently of recap for transcribed meetings. These controls don't remove the Copilot prerequisite for this experience. For more information, see [Configure intelligent recap by meeting type](manage-intelligent-recap-meetings#configure-intelligent-recap-by-meeting-type).\r\n \r\n-### How can I enable or disable this feature?\r\n+### How can I set expiration for AI summary documents?\r\n \r\n-- Enable: Intelligent recap without saving transcripts is automatically available to users who have a Copilot license and a meeting policy with Copilot enabled.\r\n-- Disable: Use the [Set-CsTeamsMeetingPolicy](/en-us/powershell/module/microsoftteams/set-csteamsmeetingpolicy) cmdlet with the `-AllowIntelligentRecap` parameter to turn off intelligent recap while keeping Copilot enabled. Turning off intelligent recap disables intelligent recap for all meetings, regardless of whether transcripts are saved, and the related settings are unavailable in Teams.\r\n+To set when AI summary documents expire, see [Configure expiration for AI summary documents](manage-intelligent-recap-meetings#configure-expiration-for-ai-summary-documents).\r\n \r\n ### Is an AI summary generated for scheduled meetings, unscheduled meetings, and calls?\r\n \r\n@@ -129,7 +126,15 @@ AI summaries are generated for scheduled meetings only.\n \r\n ### While a recap is being generated from live meeting data, where is the transcription data temporarily stored?\r\n \r\n-During recap generation, transcription data is temporarily stored in a service-managed cache used by the recap service to generate the AI summary. Meeting participants don't have access to this temporary data. The cached data is automatically purged within one day. No meeting transcript is saved or retained after the meeting.\r\n+The intelligent recap service uses temporary transcription data, also called an *ephemeral transcript*, to generate the AI summary. The data is held in a service-managed cache and automatically purged within 24 hours. Meeting participants can't access the cache, and no persistent meeting transcript is saved for viewing, downloading, or exporting.\r\n+\r\n+The AI summary is saved separately as a Word document in the organizer's OneDrive. The 24-hour limit applies to the temporary transcript cache, not the summary document. For more information about Microsoft Purview support, see Compliance.\r\n+\r\n+### Does not saving a transcript also anonymize the AI summary?\r\n+\r\n+No. Not saving a transcript is a retention choice, not an anonymization control. The AI summary can still contain participant names and identify who said or agreed to something. Turning off **Automatically identify me in live captions and live transcripts** doesn't guarantee that the AI summary will omit names, speaker labels, or other identifying details.\r\n+\r\n+If your organization requires summaries without participant attribution, assess that requirement separately from transcript retention before enabling this feature.\r\n \r\n ### Who can access the AI summary?\r\n \r\n",
+      "baseCommitSha": "c7f08dac561f3a44eb7614b8b5c9dc38fcebd25a",
+      "commitSha": "06b6186c35485046b5651ec1d8bb26c835cc95aa",
+      "commitMessage": "Mirror Learn: 6 changed, 1 added",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-02 08:10:58 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/intelligent-recap-without-saving-transcripts.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/intelligent-recap-without-saving-transcripts",
+      "eventId": "teams-docs:06b6186c35485046b5651ec1d8bb26c835cc95aa:modified:Teams/intelligent-recap-without-saving-transcripts.md",
+      "firstSeenAt": "2026-12-03T10:21:52.898Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Intelligent recap prerequisites are now specified",
+        "summary": "The documentation now lists the conditions for generating an AI summary without saving a recording or transcript, including Copilot licensing, meeting policy settings, meeting options, and disabled recording/transcription. It also clarifies that starting transcription saves a persistent transcript and documents Microsoft Purview eDiscovery and legal hold support.",
+        "adminImpact": "Review meeting policies and meeting settings if your organization relies on this experience. Disabling intelligent recap disables it for all meetings; no mandatory administrator change is stated.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/plan-meetings.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "patch": "diff --git a/Teams/plan-meetings.md b/Teams/plan-meetings.md\nindex 19e57e9..e12d12f 100644\n--- a/Teams/plan-meetings.md\n+++ b/Teams/plan-meetings.md\n@@ -181,6 +181,7 @@ Teams admins and organizers have different policies and settings to control the\n | [Feedback surveys for anonymous participants](meeting-surveys-anonymous-participants) | Manage whether anonymous participants who join meetings hosted in your org can rate their meeting experience through surveys. | No control |\r\n | [Green room](https://support.microsoft.com/office/5b744652-789f-42da-ad56-78a68e8460d5) | No control | Can choose if green room is used for a meeting. Can use the **End meeting** button to end the meeting for attendees while allowing organizers and presenters to stay in the green room until they're ready to leave. |\r\n | [Intelligent meeting recap (Teams Premium or Microsoft Copilot)](intelligent-recap-calls-meetings) | Assigned licenses and transcription policies control this feature. | No control. Organizers, co-organizers, presenters, and participants can access intelligent recap after the meeting ends. |\r\n+| [Intelligent meeting recap without saving transcripts (Microsoft Copilot)](intelligent-recap-without-saving-transcripts) | Can manage whether intelligent recap without saving transcripts is available for scheduled meetings and configure the default setting. | When allowed by policy, organizers with a Microsoft Copilot license can turn it on or off in their meeting options and organizers, co-organizers, and presenters with a Microsoft Copilot license can turn it on or off during the meeting using the meeting controls. |\r\n | [Interpreter agent (Microsoft Copilot)](interpreter-agent-teams) | Can control whether users with a Microsoft Copilot license can use Interpreter agent. You can also select the default setting for voice representation. | No control for organizers. Users can control which language they want to hear how their voice is represented to others. |\r\n | [Language interpretation](https://support.microsoft.com/office/use-language-interpretation-in-microsoft-teams-meetings-b9fdde0f-1896-48ba-8540-efc99f5f4b2e) | No control | Can turn on language interpretation settings for a meeting, add interpreters before the meeting, and designate interpreters during the meeting. |\r\n | [Limit presenter role permissions](presenter-role-reduction) | Can limit presenter role permissions for the tenant. | No control |\r\n",
+      "baseCommitSha": "c7f08dac561f3a44eb7614b8b5c9dc38fcebd25a",
+      "commitSha": "06b6186c35485046b5651ec1d8bb26c835cc95aa",
+      "commitMessage": "Mirror Learn: 6 changed, 1 added",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-02 08:10:58 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/plan-meetings.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/plan-meetings",
+      "eventId": "teams-docs:06b6186c35485046b5651ec1d8bb26c835cc95aa:modified:Teams/plan-meetings.md",
+      "firstSeenAt": "2026-12-03T10:21:52.921Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Added guidance for intelligent meeting recap settings",
+        "summary": "The meeting-planning documentation now links to guidance on managing intelligent meeting recap without saving transcripts for scheduled meetings, including configuring its default setting.",
+        "adminImpact": "Administrators can use the linked guidance to review availability and default-setting controls.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/rooms/facilitator-teams-rooms.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "patch": "diff --git a/Teams/rooms/facilitator-teams-rooms.md b/Teams/rooms/facilitator-teams-rooms.md\nindex 90348db..d9109b8 100644\n--- a/Teams/rooms/facilitator-teams-rooms.md\n+++ b/Teams/rooms/facilitator-teams-rooms.md\n@@ -144,7 +144,7 @@ To access notes after the meeting, navigate to the Teams meeting chat titled “\n **Is this feature available in both Teams Rooms on Windows and Android?**\r\n \r\n > \r\n-> Facilitator is available on Teams Rooms on Windows and is projected to release on Teams Rooms on Android in a future release.\r\n+> Facilitator is available on Teams Rooms on Windows and Teams Rooms on Android.\r\n \r\n **Where do I access the notes after the meeting?**\r\n \r\n",
+      "baseCommitSha": "c7f08dac561f3a44eb7614b8b5c9dc38fcebd25a",
+      "commitSha": "06b6186c35485046b5651ec1d8bb26c835cc95aa",
+      "commitMessage": "Mirror Learn: 6 changed, 1 added",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-02 08:10:58 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/rooms/facilitator-teams-rooms.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/rooms/facilitator-teams-rooms",
+      "eventId": "teams-docs:06b6186c35485046b5651ec1d8bb26c835cc95aa:modified:Teams/rooms/facilitator-teams-rooms.md",
+      "firstSeenAt": "2026-12-03T10:21:52.930Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Facilitator is now available on Teams Rooms on Android",
+        "summary": "The documentation now states that Facilitator is available on both Teams Rooms on Windows and Teams Rooms on Android.",
+        "adminImpact": "Administrators can include Teams Rooms on Android when planning for Facilitator availability.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1575961",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-02",
+      "title": "Microsoft eCDN: Update legacy Silent Test runners to use runner keys",
+      "summary": "Legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys by January 18, 2027, to enhance security. This affects script-based and Direct Runner deployments on Windows and Mac. Administrators should generate and configure runner keys via the Microsoft eCDN admin portal before the enforcement date.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Major update",
+      "url": "/message-center/MC1575961/",
+      "originalUrl": "https://mc.merill.net/message/MC1575961",
+      "body": "<p><b><b>What and why</b></b></p><p>We are introducing tenant-specific runner keys for the legacy Microsoft eCDN Silent Testing experience to strengthen the security of Silent Test runners. Currently, legacy runners use a tenant ID for configuration. With this change, each runner must also provide a valid tenant-specific runner key.</p><p><b>Beginning January 18, 2027</b>, legacy Silent Test runners without a valid tenant-specific runner key will no longer receive Silent Tests. This change applies only to legacy Silent Test deployments, including script-based and Direct Runner configurations. It does not affect the new Teams-based Silent Testing experience.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>General Availability (Worldwide, GCC, GCC High, DoD):</b> Rollout will begin in early December 2026 and is expected to complete by mid-December 2026.</li><li><b>Monitoring period:</b> December 7, 2026, through January 17, 2027. Existing legacy Silent Test runners will continue to work without a runner key during this period.</li><li><b>Enforcement:</b> Beginning January 18, 2027, legacy Silent Test runners without a valid runner key will no longer receive Silent Tests.</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Organizations using the legacy Microsoft eCDN Silent Testing experience, including script-based and Direct Runner deployments.</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft eCDN Silent Testing</li><li>Windows Silent Test runners</li><li>Mac Silent Test runners</li><li>Direct Runner deployments</li></ul><p><i>What will happen</i></p><ul><li>Legacy Silent Test runners will require a valid tenant-specific runner key in addition to the existing tenant ID.</li><li>Windows Silent Test runners will require the <code>$RunnerKey</code> value alongside the existing <code>$TenantID</code>.</li><li>Mac Silent Test runners will require the <code>runnerKey</code> value alongside the existing <code>ecdnCustomerId</code>.</li><li>Direct Runner deployments will require the runner key in the runner URL using <code>#rk=</code>.</li><li>Administrators can manage runner keys through the new Runner keys page in the Microsoft eCDN admin portal. Organizations can maintain up to five active runner keys, each valid for 12 months.</li></ul><p></p><p></p><p><i>Runner keys help page</i></p><p></p><p></p><p><b><b>Action required and recommendations</b></b></p><p>If your organization uses legacy Microsoft eCDN Silent Testing, complete these following actions <b>before January 18, 2027</b>:</p><ol><li>Schedule a Silent Test in the Microsoft eCDN admin portal.</li><li>Generate a tenant-specific runner key. Copy and securely store the key when it appears during creation.</li><li>Update your runner configuration:&nbsp;<ul><li><b>Windows:</b> Add <code>$RunnerKey</code> alongside <code>$TenantID</code>. Redeploy the script using your existing deployment method, such as Intune, Microsoft Configuration Manager, or Group Policy.</li><li><b>Mac:</b> Add <code>runnerKey</code> alongside <code>ecdnCustomerId</code> and redeploy the script.</li><li><b>Direct Runner:</b> Update the runner URL to include the runner key using <code>#rk=</code>.</li></ul></li><li>Confirm that the updated runners continue to participate successfully in Silent Tests.</li></ol><p>We recommend that you manage runner keys through the <b><i>Runner keys</i></b> page in the Microsoft eCDN admin portal and account for their 12-month validity when planning key maintenance.</p><p><b><b>Learn more</b></b></p><ul><li><a href=\"https://learn.microsoft.com/ecdn/how-to/perform-silent-test\" rel=\"noopener noreferrer\">How to Perform a silent test | Microsoft Learn</a></li></ul><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Feature update",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-02T00:51:27Z",
+      "endDate": "2027-03-08T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-02T00:52:20.677Z",
+      "version": "2026-12-02T00:52:20.677Z",
+      "eventId": "message-center:MC1575961:2026-12-02T00:52:20.677Z",
+      "firstSeenAt": "2026-12-03T10:22:09.420Z"
+    },
+    {
+      "id": "MC1523076",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-01",
+      "title": "Microsoft Teams: Loop meeting notes stored in the meeting organizer's OneDrive",
+      "summary": "Starting mid-November 2026, Loop meeting notes for non-channel Microsoft Teams meetings will be stored in the meeting organizer’s OneDrive for Business, ensuring consistent ownership. Existing notes remain unchanged. No configuration is needed, but organizations should update governance and review compliance policies accordingly.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1523076/",
+      "originalUrl": "https://mc.merill.net/message/MC1523076",
+      "body": "<p>Updated December 1, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and Why:</b></b></p><p>For non-channel Microsoft Teams meetings, collaborative meeting notes, including Loop-powered meeting notes and Facilitator notes, will be stored in the meeting organizer’s OneDrive for Business instead of the OneDrive of the person who starts notes. This update provides more consistent ownership and management of meeting content while preserving the existing note-taking and collaboration experience for meeting participants.</p><p><b><b>Rollout Schedule:</b></b></p><p>General Availability (Worldwide): We will begin rolling out in mid-November 2026 and expect to complete by late December 2026 (previously late November).</p><p><b><b>Impact on Your Organization:</b></b></p><p>For non-channel meetings, newly created collaborative meeting notes will be stored in the meeting organizer’s OneDrive for Business, in the Meetings folder. The organizer will own the notes file even when another participant starts notes or Facilitator. Participants can continue to open and collaborate on notes in Teams, subject to your organization’s existing sharing policies. Notes created before this change will remain in their current location; they will not be moved to the organizer’s OneDrive. Storage for channel meeting notes is not changing.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>No configuration change is required for this storage update. Review any internal guidance or governance processes that assume meeting notes are stored in the OneDrive of the person who starts them, and update those processes to account for organizer-owned storage for newly created non-channel meeting notes.</p><p><b><b>Compliance considerations:</b></b></p><p>This update changes where newly created meeting notes are stored (from the note-starter’s OneDrive to the organizer’s OneDrive). Review your organization’s data location and retention policies as appropriate.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "User impact"
+      ],
+      "startDate": "2026-10-23T23:03:53Z",
+      "endDate": "2027-02-01T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-01T17:56:55.69Z",
+      "version": "2026-12-01T17:56:55.69Z",
+      "eventId": "message-center:MC1523076:2026-12-01T17:56:55.69Z",
+      "firstSeenAt": "2026-12-03T10:22:09.420Z"
+    },
+    {
+      "id": "MC1519857",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-01",
+      "title": "Microsoft Teams: Chat for organizers and presenters in structured meetings and webinars on Teams Rooms on Android",
+      "summary": "Teams Rooms on Android with Pro licenses will gain access to a private presenters' chat (\"Event group\" or \"Planning group\") during green room-enabled meetings or events when joined as organizers. Rollout begins August 2025 (preview) and completes December 2026 (general availability). No admin action needed.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1519857/",
+      "originalUrl": "https://mc.merill.net/message/MC1519857",
+      "body": "<p>Updated December 1, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and Why:</b></b></p><p>When a Teams meeting or event has green room enabled and a Teams Rooms on Android joins the meeting/event as an organizer, people in the room will have access to the private chat for presenters that appears as a separate chat tab on the meeting chat pane. The chat tab is labelled \"Event group\" for events and \"Planning group\" for meetings. Presenters can use this private chat for backstage coordination. Users in the room can also switch to a separate chat that is shared by both presenters and attendees. This feature is available in Teams Rooms Pro licensed rooms.</p><p>This message is associated with Microsoft 365 Roadmap ID 574107</p><p><b><b>Rollout Schedule:</b></b></p><p>Targeted Release (Worldwide): We will begin rolling out in late October 2026 and expect to complete by mid November 2026.</p><p>Public Preview (Worldwide): We will begin rolling out in late August 2025 and expect to complete by mid November 2026.</p><p>General Availability (Worldwide): We will begin rolling out in mid November 2026 and expect to complete by late December 2026 (previously late November).</p><p><b><b>Impact on Your Organization:</b></b></p><p><b>Who is affected:</b></p><ul><li>Organizations using Teams Rooms on Android, specifically Teams Rooms Pro licensed rooms.</li></ul><p><b>Platforms/Services:</b></p><ul><li>Microsoft Teams Rooms on Android</li><li>Microsoft Teams meetings and events (green room enabled)</li></ul><p><b>What will happen:</b></p><ul><li>When a Teams Room on Android is joined to a meeting or event as an organizer, people in the room will have access to the private chat for presenters if the meeting or event has green room enabled.</li></ul><p><b><b>Action Required/Recommendations:</b></b></p><p>No Teams Admin Center or Teams Pro Management Portal configuration changes are required to enable this feature.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-10-21T23:26:03Z",
+      "endDate": "2027-01-29T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-01T17:54:58.693Z",
+      "version": "2026-12-01T17:54:58.693Z",
+      "eventId": "message-center:MC1519857:2026-12-01T17:54:58.693Z",
+      "firstSeenAt": "2026-12-03T10:22:09.420Z"
+    },
+    {
+      "id": "MC1484013",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-01",
+      "title": "Microsoft Teams: Multi-line call history tabs in the Calls app",
+      "summary": "Microsoft Teams is updating the Calls app for multi-line calling users by adding dedicated tabs for each phone line to organize call history, voicemails, and recordings. The rollout begins early November 2026, with no action required. Users without multi-line calling are unaffected.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1484013/",
+      "originalUrl": "https://mc.merill.net/message/MC1484013",
+      "body": "<p>Updated December 1, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and why</b></b></p><p>Microsoft Teams is introducing a redesigned call history experience for Teams Phone users who have multi-line calling enabled. Call activity, including call history, voicemails, and recordings, will be organized by phone line in dedicated tabs within the Calls app.</p><p>This change simplifies navigation for users who manage multiple phone lines.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>Targeted Release:</b> Beginning in <b>early November 2026</b> (previously early October) and expected to complete by <b>early November 2026</b> (previously early October)</li><li><b>General Availability (Worldwide, GCC, GCC High, DoD):</b> Beginning in <b>early November 2026</b> and expected to complete by <b>late January 2027</b> (previously end of November 2026)</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Teams Phone users with multi-line calling enabled and multiple phone numbers assigned</li><li>Users without multi-line calling enabled are not affected</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Teams desktop for Windows</li><li>Microsoft Teams desktop for Mac</li><li>Microsoft Teams on the web</li><li>Teams Phone</li></ul><p><i>What will happen</i></p><ul><li>A dedicated tab will be created in the Calls app for each assigned phone line.</li><li>Call history will be displayed under the phone line associated with the activity.</li><li>Voicemails will appear under the phone line where they were received.</li><li>Call recordings will appear under the phone line associated with the call.</li><li>Users will be able to view and manage activity separately for each phone line.</li><li>The feature will be enabled automatically for eligible users with multi-line calling configured.</li><li>No changes will occur for users who do not use multi-line calling.</li></ul><p><b><b>Action required and recommendations</b></b></p><p>No action is required.</p><p>We recommend that you:</p><ul><li>Notify your help desk and support teams about the updated Calls app experience.</li><li>Inform affected users who manage multiple phone lines.</li><li>Update internal documentation, training materials, and support content that references call history, voicemail, or recordings in the Teams Calls app.</li></ul><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "Feature update",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-09-30T22:59:30Z",
+      "endDate": "2027-03-01T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-01T17:51:37.087Z",
+      "version": "2026-12-01T17:51:37.087Z",
+      "eventId": "message-center:MC1484013:2026-12-01T17:51:37.087Z",
+      "firstSeenAt": "2026-12-03T10:22:09.420Z"
+    },
+    {
+      "id": "MC1485056",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-01",
+      "title": "Upgraded call history in Teams Calls app",
+      "summary": "The Teams Calls app call history is upgraded to consolidate missed calls and voicemails into single entries and expand history from 100 to 3,000 records or 6 months. Rollout begins mid-November 2026, requiring no admin action but user communication is recommended.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1485056/",
+      "originalUrl": "https://mc.merill.net/message/MC1485056",
+      "body": "<p>Updated December 1, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and Why:</b></b></p><p>Call history in the Teams Calls app is being upgraded to make it easier to find and act on past call activity. Missed calls and associated voicemails will be consolidated into a single call history entry, reducing clutter and simplifying follow-up.</p><p>Call history will also expand from 100 records to up to 3,000 records or 6 months of history, whichever limit is reached first, giving users more context when they need it.</p><p>This message is associated with Microsoft 365 Roadmap ID 570843.</p><p><b><b>Rollout Schedule:</b></b></p><p>Targeted Release (Worldwide): We will begin rolling out in mid-November 2026 and expect to complete by mid-November 2026.</p><p>General Availability (Worldwide): We will begin rolling out in early November 2026 and expect to complete by late January 2027 (previously late November 2026).</p><p><b><b>Impact on Your Organization:</b></b></p><p><b>Who is affected:</b></p><ul><li>Users of the Microsoft Teams Calls app.</li></ul><p><b>Platforms/Services:</b></p><ul><li>Microsoft Teams</li><li>Teams Calls app</li></ul><p><b>What will happen:</b></p><ul><li>Missed calls and associated voicemails will be consolidated into a single call history entry.</li><li>Call history will expand from 100 records to up to 3,000 records or 6 months of history, whichever limit is reached first.</li><li>Users will have a more complete and easier-to-navigate call history experience.</li></ul><p><b><b>Action Required/Recommendations:</b></b></p><p>No admin action is required before rollout.</p><p>You may want to inform users about the upcoming changes and update internal support guidance as appropriate.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "User impact"
+      ],
+      "startDate": "2026-10-01T21:42:17Z",
+      "endDate": "2027-03-01T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-01T17:49:46.223Z",
+      "version": "2026-12-01T17:49:46.223Z",
+      "eventId": "message-center:MC1485056:2026-12-01T17:49:46.223Z",
+      "firstSeenAt": "2026-12-03T10:22:09.420Z"
+    },
+    {
+      "id": "MC1523090",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-01",
+      "title": "Microsoft Teams: Initiate side conversations within the meeting chat window",
+      "summary": "Microsoft Teams will allow users to start one-to-one or small-group side conversations within the meeting chat window, preserving chat history. Public preview begins early December 2026; general availability starts January 2027. No admin action is needed, and users can disable the feature if desired.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1523090/",
+      "originalUrl": "https://mc.merill.net/message/MC1523090",
+      "body": "<p>Updated December 1, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and Why:</b></b></p><p>Microsoft Teams will enable meeting participants to start and continue one-to-one or small-group conversations directly from the meeting chat experience. Users can create a side conversation without leaving the meeting context, helping them coordinate, ask questions, share information, and collaborate in parallel while keeping the main meeting discussion focused.</p><p><b><b>Rollout Schedule:</b></b></p><p>Public Preview: We will begin rolling out in early December 2026 and expect to complete in mid-December 2026.</p><p>General Availability (Worldwide, GCC, GCC High, DoD): We will begin rolling out in early January 2027 (previously early December 2026) and expect to complete in mid-February 2027 (previously mid-January).</p><p><b><b>Impact on Your Organization:</b></b></p><p>Users will be able to start or continue private 1:1 and group chats directly from the meeting chat experience, without leaving the meeting window. Existing chat history is preserved, so conversations remain part of the user’s regular Teams chat history.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>No admin action is required. This feature does not introduce a new chat surface, admin policy, or meeting option. Users can turn off the side-chat tab experience if they prefer not to use it.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "User impact"
+      ],
+      "startDate": "2026-10-23T23:10:27Z",
+      "endDate": "2027-03-22T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-01T17:36:14.427Z",
+      "version": "2026-12-01T17:36:14.427Z",
+      "eventId": "message-center:MC1523090:2026-12-01T17:36:14.427Z",
+      "firstSeenAt": "2026-12-03T10:22:09.420Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 6,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 1 new, 5 updated, and 0 removed Microsoft Teams documentation files across 2 documentation areas.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Microsoft Teams",
+        "summary": "The guidance explains how to enable or disable intelligent recap, configure it by meeting type, and set expiration for AI summaries when transcripts aren't saved. Policy changes apply to newly created meetings; existing saved-transcript recaps aren't affected. The page now documents using Microsoft Graph to check and install Teams apps in a user’s personal scope, including permissions, catalog IDs, authentication, and verification steps. The documentation now states that saved transcripts are required for intelligent recap in calls and events and for the full meeting experience. Scheduled meeting organizers with a Copilot license can generate AI summaries without saving a transcript. The doc",
+        "sourceFiles": [
+          "Teams/manage-intelligent-recap-meetings.md",
+          "Teams/install-teams-apps.md",
+          "Teams/intelligent-recap-calls-meetings.md",
+          "Teams/intelligent-recap-without-saving-transcripts.md",
+          "Teams/plan-meetings.md"
+        ]
+      },
+      {
+        "category": "Feature update",
+        "title": "Teams Rooms",
+        "summary": "The documentation now states that Facilitator is available on both Teams Rooms on Windows and Teams Rooms on Android.",
+        "sourceFiles": [
+          "Teams/rooms/facilitator-teams-rooms.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Microsoft Teams",
+        "detail": "The guidance explains how to enable or disable intelligent recap, configure it by meeting type, and set expiration for AI summaries when transcripts aren't saved. Policy changes apply to newly created meetings; existing saved-transcript recaps aren't affected. The page now documents using Microsoft Graph to check and install Teams apps in a user’s personal scope, including permissions, catalog IDs, authentication, and verification steps. The documentation now states that saved transcripts are required for intelligent recap in calls and events and for the full meeting experience. Scheduled meeting organizers with a Copilot license can generate AI summaries without saving a transcript. The doc"
+      },
+      {
+        "category": "Feature update",
+        "headline": "Teams Rooms",
+        "detail": "The documentation now states that Facilitator is available on both Teams Rooms on Windows and Teams Rooms on Android."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}

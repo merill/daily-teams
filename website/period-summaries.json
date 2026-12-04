@@ -933,19 +933,31 @@
       }
     },
     "2026-12-04": {
-      "headline": "Facilitator shifts task follow-up to manual meeting-note updates in December",
-      "overview": "Teams Facilitator will return text-based task responses in meeting chat while requiring users to create or update tasks manually in meeting notes. The certified USB devices table also adds a Lenovo Teams-certified headset.",
-      "adminImpact": "Update Facilitator training and user communications to explain the manual task step; proactive task capture in meeting notes remains unchanged. Device administrators can evaluate the newly listed Lenovo headset during standardization reviews.",
+      "headline": "Facilitator task responses move to chat while manual meeting-note updates remain required",
+      "overview": "Starting December 2026, Microsoft Teams Facilitator will provide text-based task responses in meeting chat, but users must still create or update tasks manually in meeting notes; proactive task capture remains unchanged. The other updates are targeted references covering a policy value, Education-tenant enrollment guidance, and a newly listed Teams-certified headset.",
+      "adminImpact": "Update meeting training to distinguish chat responses from task creation in notes. When configuring or auditing AttendeeIdentityMasking, review the reference value DisabledUserOverride. Education administrators needing voice or face enrollment should contact Microsoft Support through the Microsoft 365 admin center, while device standardization teams can review the newly listed Lenovo headset.",
       "keyChanges": [
         {
-          "title": "Facilitator task responses will require manual task handling",
-          "detail": "Starting in December 2026, Facilitator will provide text-based task responses in meeting chat, but users must manually create or update the corresponding tasks in meeting notes. Proactive task capture in notes remains unchanged; Microsoft advises informing users and updating training materials.",
+          "title": "Facilitator separates task responses from task creation",
+          "detail": "Starting December 2026, Facilitator will provide text-based task responses in meeting chat, while users must manually create or update tasks in meeting notes. Proactive task capture in notes remains unchanged; inform users and update training materials.",
           "product": "Teams",
           "sourceId": "MC1578587"
         },
         {
-          "title": "Certified USB device list adds Lenovo ThinkPad 8550 headset",
-          "detail": "The Certified USB devices table now carries a December 2026 date and lists the Lenovo ThinkPad Dual-Mode Wireless ANC Foldable Headset 8550 as certified for Microsoft Teams, dated 3/9/2026.",
+          "title": "AttendeeIdentityMasking reference now lists DisabledUserOverride",
+          "detail": "The Settings Policies Reference now shows AttendeeIdentityMasking as DisabledUserOverride instead of Enabled. The setting description is unchanged, so administrators should review this exact value when configuring or auditing the policy.",
+          "product": "Teams",
+          "sourceId": "doc-2026-12-04-settings-policies-reference-03"
+        },
+        {
+          "title": "Education-licensed tenants have restricted voice and face enrollment guidance",
+          "detail": "The updated Voice And Face Recognition guidance states that voice and face enrollment is disabled for all tenants with Education licenses. Institutions that need these features are directed to contact Microsoft Support through the Microsoft 365 admin center.",
+          "product": "Teams Rooms",
+          "sourceId": "doc-2026-12-04-voice-and-face-recognition-02"
+        },
+        {
+          "title": "Lenovo ThinkPad headset added to the Teams-certified device table",
+          "detail": "The Certified USB devices table adds the Lenovo ThinkPad Dual-Mode Wireless ANC Foldable Headset 8550 as certified for Microsoft Teams, dated 3/9/2026. The table date is December 2026, and administrators reviewing standard devices can consider the headset.",
           "product": "Devices",
           "sourceId": "doc-2026-12-04-certified-usb-devices-01"
         }
@@ -953,11 +965,11 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-04T08:40:06.530Z",
+      "generatedAt": "2026-12-04T22:03:43.716Z",
       "usage": {
-        "inputTokens": 1126,
-        "outputTokens": 794,
-        "costUsd": 0.001178
+        "inputTokens": 1341,
+        "outputTokens": 2027,
+        "costUsd": 0.002701
       }
     }
   },
@@ -1147,49 +1159,49 @@
       }
     },
     "2026-11-30": {
-      "headline": "Teams admins face an eCDN runner-key deadline as sharing and event controls expand",
-      "overview": "Security enforcement, external-chat file handling, and event reporting controls are the week's most consequential changes. Legacy eCDN Silent Test runners need tenant-specific keys by January 18, 2027; external chats are gaining default file attachment and drag-and-drop; and a new policy will separate Teams Events reporting from Teams Meetings reporting. Teams also added guidance for configuring intelligent recap and changed where new non-channel Loop meeting notes are stored.",
-      "adminImpact": "Prioritize eCDN runner-key migration before the January 18 deadline. Decide whether external-chat file sharing should remain enabled and use Teams PowerShell to disable it if needed. Review CsTeamsEventsPolicy when it becomes available, assess OneDrive governance and compliance for Loop notes, and use the documented Teams admin center or PowerShell controls for intelligent recap where applicable.",
+      "headline": "eCDN runner keys become mandatory January 18 as external chat sharing defaults change",
+      "overview": "The week’s clearest administrator deadline is the January 18, 2027 requirement for tenant-specific keys on legacy Microsoft eCDN Silent Test runners. Teams is also changing external-chat file handling, separating Teams Events reporting controls from meeting policies, and clarifying governance for intelligent recap and Loop meeting notes.",
+      "adminImpact": "Prioritize converting affected eCDN script-based and Direct Runner deployments through the Microsoft eCDN admin portal. Review whether external-chat attachments should remain enabled, audit the new CsTeamsEventsPolicy settings as they roll out, and update governance for recap controls and organizer-owned Loop notes.",
       "keyChanges": [
         {
-          "title": "eCDN Silent Test runners require tenant-specific keys by January 18, 2027",
-          "detail": "Legacy Microsoft eCDN Silent Test runners—including script-based and Direct Runner deployments on Windows and Mac—must use tenant-specific runner keys by January 18, 2027. Administrators should generate and configure the keys through the Microsoft eCDN admin portal to meet the security change.",
-          "product": "Teams",
+          "title": "Legacy eCDN Silent Test runners face a January 18 cutoff",
+          "detail": "Legacy script-based and Direct Runner deployments on Windows and Mac must use tenant-specific runner keys by January 18, 2027. Administrators should generate and configure the keys in the Microsoft eCDN admin portal before enforcement.",
+          "product": "Microsoft eCDN",
           "sourceId": "MC1575961"
         },
         {
-          "title": "External chats gain default file attachment and drag-and-drop",
-          "detail": "Teams is enabling Attach file and drag-and-drop by default in external chats. Files upload to the sender’s OneDrive with automatic permission assignment while respecting existing OneDrive and SharePoint policies. Administrators can disable the capability through Teams PowerShell; rollout dates have not yet been announced.",
-          "product": "Teams",
+          "title": "External chat attachments default to sender OneDrive",
+          "detail": "Attach file and drag-and-drop are being enabled by default in external chats. Uploaded files use the sender’s OneDrive with automatic permissions and remain subject to existing OneDrive and SharePoint policies; administrators can disable the experience through Teams PowerShell.",
+          "product": "Teams external chats",
           "sourceId": "MC1479514"
         },
         {
-          "title": "Teams Events reporting gets its own policy",
-          "detail": "The new CsTeamsEventsPolicy separates attendance and engagement report controls for Teams Events from Teams Meetings. Independent configuration is scheduled for public preview in mid-December 2026 and general availability in mid-January 2027, so administrators should review policies ahead of the split.",
-          "product": "Teams",
+          "title": "Teams Events reporting gets an independent policy",
+          "detail": "Attendance and engagement report controls for Teams Events will be separated from Teams Meetings and managed through CsTeamsEventsPolicy. The independent controls are scheduled for preview in mid-December 2026 and general availability in mid-January 2027.",
+          "product": "Teams Events",
           "sourceId": "MC1455014"
         },
         {
-          "title": "Admin guidance adds meeting-type and expiration controls for intelligent recap",
-          "detail": "A new Microsoft Learn page documents how to enable or disable intelligent recap, configure it by meeting type, and set expiration for AI summaries when transcripts are not saved. Settings are available through the Teams admin center or PowerShell; policy changes apply to newly created meetings, and meeting-type controls may not yet be available in every tenant.",
-          "product": "Meetings and events",
+          "title": "New guidance documents intelligent recap administration",
+          "detail": "Microsoft’s new management guidance covers enabling or disabling intelligent recap, configuring it by meeting type, and setting expiration for AI summaries when transcripts are not saved. The guidance says policy changes apply to newly created meetings, while existing saved-transcript recaps are unaffected; Teams admin center and PowerShell are supported.",
+          "product": "Teams intelligent recap",
           "sourceId": "doc-2026-12-03-manage-intelligent-recap-for-teams-meetings-microsoft-teams-01"
         },
         {
-          "title": "New non-channel Loop meeting notes are stored in the organizer’s OneDrive",
-          "detail": "For non-channel Teams meetings, Loop meeting notes are being stored in the meeting organizer’s OneDrive for Business to establish consistent ownership. Existing notes remain unchanged, but organizations should update governance and review compliance policies.",
-          "product": "Teams",
+          "title": "Loop notes are stored in the meeting organizer’s OneDrive",
+          "detail": "For non-channel Teams meetings, Loop meeting notes are stored in the meeting organizer’s OneDrive for Business, establishing consistent ownership. Existing notes are unchanged, but organizations should review governance and compliance policies for the new storage arrangement.",
+          "product": "Teams meeting notes",
           "sourceId": "MC1523076"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-04T08:40:06.530Z",
+      "generatedAt": "2026-12-04T22:03:43.716Z",
       "usage": {
-        "inputTokens": 4305,
-        "outputTokens": 3172,
-        "costUsd": 0.004667
+        "inputTokens": 4511,
+        "outputTokens": 2909,
+        "costUsd": 0.004393
       }
     }
   },
@@ -1241,54 +1253,54 @@
       }
     },
     "2026-12": {
-      "headline": "Microsoft eCDN runner-key enforcement on January 18 tops Teams’ December admin changes",
-      "overview": "The month’s clearest administrator deadline is January 18, 2027: legacy Microsoft eCDN Silent Test runners on Windows and Mac must use tenant-specific runner keys. Teams also shifted new non-channel Loop note ownership to meeting organizers’ OneDrive, documented intelligent recap controls, changed Facilitator’s task workflow, and announced broader Real-Time Alerting rule management for late February–early March 2027.",
-      "adminImpact": "Migrate affected eCDN script-based and Direct Runner deployments by generating and configuring tenant-specific keys in the Microsoft eCDN admin portal. Review OneDrive governance and compliance for new non-channel Loop notes; existing notes are unchanged. For intelligent recap, review enable/disable, meeting-type, and expiration controls in Teams admin center or PowerShell, noting that policy changes affect newly created meetings and meeting-type controls may not be available in every tenant. Update Facilitator training because chat task responses still require manual task creation or updates in meeting notes.",
+      "headline": "eCDN runner keys deadline leads Teams’ December administrator agenda",
+      "overview": "December’s clearest administrator deadline is January 18, 2027: legacy Microsoft eCDN Silent Test runners must move to tenant-specific runner keys. Alongside that security change, Microsoft published guidance for intelligent recap controls, changed where non-channel Loop meeting notes are stored, and clarified Facilitator task behavior. Teams Rooms on Android also completes general availability for organizer and presenter chat in eligible structured events.",
+      "adminImpact": "Prioritize eCDN conversion for affected script-based and Direct Runner deployments on Windows and Mac. Review intelligent-recap policy and expiration settings, update governance and compliance guidance for organizer-owned Loop notes, and brief users that Facilitator’s text responses do not create or update meeting-note tasks automatically. For Teams Rooms, verify Pro licensing and green-room-enabled events if organizer or presenter chat is needed.",
       "keyChanges": [
         {
-          "title": "eCDN Silent Test runners face January 18 key enforcement",
-          "detail": "Microsoft eCDN will require tenant-specific runner keys by January 18, 2027, for legacy Silent Test runners, including script-based and Direct Runner deployments on Windows and Mac. Administrators should generate and configure the keys through the Microsoft eCDN admin portal before enforcement.",
+          "title": "Legacy eCDN Silent Test runners need tenant-specific keys by January 18",
+          "detail": "Microsoft eCDN’s legacy Silent Test runners—including script-based and Direct Runner deployments on Windows and Mac—must use tenant-specific runner keys by January 18, 2027. Administrators need to generate and configure the keys in the Microsoft eCDN admin portal; the stated purpose is enhanced security.",
           "product": "Teams",
           "sourceId": "MC1575961"
         },
         {
-          "title": "Loop meeting-note ownership moves to the organizer’s OneDrive",
-          "detail": "Starting in mid-November 2026, new Loop meeting notes for non-channel Teams meetings are stored in the meeting organizer’s OneDrive for Business. Existing notes remain unchanged, and Microsoft says no configuration is needed; organizations should review governance and compliance policies.",
-          "product": "Teams",
-          "sourceId": "MC1523076"
-        },
-        {
-          "title": "Intelligent recap guidance documents policy and expiration controls",
-          "detail": "New guidance explains how to enable or disable intelligent recap, configure it by meeting type, and set expiration for AI summaries when transcripts are not saved. Policy changes apply to newly created meetings, existing saved-transcript recaps are unaffected, and meeting-type controls may not yet be available in every tenant.",
+          "title": "New guidance details intelligent recap controls and expiration",
+          "detail": "The new administrator guidance covers enabling or disabling intelligent recap, configuring it by meeting type, and setting expiration for AI summaries when transcripts are not saved. The policy changes apply to newly created meetings; existing recaps with saved transcripts are unaffected. Controls are available in the Teams admin center or PowerShell, although meeting-type controls may not yet be available in every tenant.",
           "product": "Meetings and events",
           "sourceId": "doc-2026-12-03-manage-intelligent-recap-for-teams-meetings-microsoft-teams-01"
         },
         {
-          "title": "Facilitator chat responses require manual task updates in notes",
-          "detail": "Beginning in December 2026, Facilitator can provide text-based task responses in meeting chat, but users must manually create or update tasks in meeting notes. Proactive task capture in notes remains unchanged, so Microsoft recommends updating user information and training materials.",
+          "title": "Loop notes for non-channel meetings move to organizer OneDrive",
+          "detail": "Starting mid-November 2026, Loop meeting notes for non-channel Teams meetings are stored in the meeting organizer’s OneDrive for Business, while existing notes remain unchanged. No configuration is required, but governance and compliance policies should account for the new ownership location.",
+          "product": "Teams",
+          "sourceId": "MC1523076"
+        },
+        {
+          "title": "Facilitator task replies require manual note updates",
+          "detail": "Beginning in December 2026, Facilitator can provide text-based task responses in meeting chat, but users must manually create or update tasks in meeting notes. Proactive task capture in notes remains unchanged, so user guidance and training materials should reflect the distinction.",
           "product": "Teams",
           "sourceId": "MC1578587"
         },
         {
-          "title": "Real-Time Alerting gains bulk rule-management tools in 2027",
-          "detail": "A worldwide rollout from late February to early March 2027 will add rule duplication, bulk user uploads, and direct rule deletion in the Teams admin center. The enhancements support monitoring up to 500 users for In-Progress Meetings and Calls.",
-          "product": "Teams",
-          "sourceId": "MC1470901"
+          "title": "Teams Rooms on Android completes GA for organizer and presenter chat",
+          "detail": "The private presenters’ chat, labeled Event group or Planning group, reaches general availability in Teams Rooms on Android with Pro licenses for green-room-enabled structured meetings or events when joined as organizers. Preview began in August 2025 and general availability completes in December 2026; no administrator action is required.",
+          "product": "Teams Rooms",
+          "sourceId": "MC1519857"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-04T08:40:06.530Z",
+      "generatedAt": "2026-12-04T22:03:43.716Z",
       "usage": {
-        "inputTokens": 3893,
-        "outputTokens": 7912,
-        "costUsd": 0.010273
+        "inputTokens": 4059,
+        "outputTokens": 3486,
+        "costUsd": 0.004995
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-04T08:40:06.530Z",
+  "generatedAt": "2026-12-04T22:03:43.716Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1421,22 +1433,22 @@
       "costUsd": 0.01544
     },
     "2026-12-04": {
-      "inputTokens": 9324,
-      "outputTokens": 11878,
-      "requests": 3,
-      "costUsd": 0.016118
+      "inputTokens": 19235,
+      "outputTokens": 20300,
+      "requests": 6,
+      "costUsd": 0.028207
     }
   },
   "lastRun": {
-    "inputTokens": 9324,
-    "outputTokens": 11878,
+    "inputTokens": 9911,
+    "outputTokens": 8422,
     "requests": 3,
-    "costUsd": 0.016118
+    "costUsd": 0.012089
   },
   "totalUsage": {
-    "inputTokens": 399813,
-    "outputTokens": 456184,
-    "requests": 99,
-    "costUsd": 0.627381
+    "inputTokens": 409724,
+    "outputTokens": 464606,
+    "requests": 102,
+    "costUsd": 0.63947
   }
 }

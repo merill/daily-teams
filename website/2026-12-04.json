@@ -26,6 +26,58 @@
         "generatedBy": "openai",
         "model": "gpt-5.6-luna"
       }
+    },
+    {
+      "filename": "Teams/rooms/voice-and-face-recognition.md",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 2,
+      "changes": 10,
+      "patch": "diff --git a/Teams/rooms/voice-and-face-recognition.md b/Teams/rooms/voice-and-face-recognition.md\nindex cc3296b..0b2aa33 100644\n--- a/Teams/rooms/voice-and-face-recognition.md\n+++ b/Teams/rooms/voice-and-face-recognition.md\n@@ -12,7 +12,7 @@ author: LanaChin8\n ms.author: v-lanchin\n manager: v-jesserowe\n ms.reviewer: elaineho\n-ms.date: 2026-11-04T00:00:00.0000000Z\n+ms.date: 2026-12-03T00:00:00.0000000Z\n ms.update-cycle: 180-days\n ms.topic: concept-article\n audience: admin\n@@ -138,7 +138,13 @@ The new policy includes three distinct settings which are enabled by default:\n | EnrollFace | Allows users to manually create and manage their face profiles via their Recognition settings for facial identification in meetings using supported cameras. |\r\n | PassiveVoiceEnrollment | Allows users to create their voice profiles via their voice data from Teams meetings for speaker identification, transcription, and voice isolation. |\r\n \r\n-Enterprise administrators can turn on or off use of voice and face recognition and voice and face enrollment for specific users or groups using the Teams AI Policy. By default, voice and face recognition is available and enrollment is enabled for all users in the organization. Enterprise administrators can change the states of these parameters using PowerShell. Organizations with any of the preceding parameters enabled means the corresponding functionality is made accessible for the user. **Even if the feature is available, users still need to opt in to enroll their voice and face and create their voice and face profile before they can start using voice and face recognition**. See [Set-CsTeamsAIPolicy](/en-us/powershell/module/microsoftteams/set-csteamsaipolicy) and [New-CsTeamsAIPolicy](/en-us/powershell/module/microsoftteams/new-csteamsaipolicy) for specific guidance on policy creation and assignment.\r\n+Enterprise administrators can turn on or off use of voice and face recognition and voice and face enrollment for specific users or groups using the Teams AI Policy. By default, voice and face recognition is available and enrollment is enabled for all users in the organization.\r\n+\r\n+Note\r\n+\r\n+Voice and face enrollment is disabled for all tenants with Education licenses. If your institution has questions about this or needs these features, contact Microsoft Support from the Microsoft 365 admin center. For steps, see [Get support for Microsoft 365 for business](/en-us/microsoft-365/admin/get-help-support).\r\n+\r\n+Enterprise administrators can change the states of these parameters using PowerShell. Organizations with any of the preceding parameters enabled means the corresponding functionality is made accessible for the user. **Even if the feature is available, users still need to opt in to enroll their voice and face and create their voice and face profile before they can start using voice and face recognition**. See [Set-CsTeamsAIPolicy](/en-us/powershell/module/microsoftteams/set-csteamsaipolicy) and [New-CsTeamsAIPolicy](/en-us/powershell/module/microsoftteams/new-csteamsaipolicy) for specific guidance on policy creation and assignment.\r\n \r\n To allow only active enrollment via manual submission of voice and face data from the Recognition settings for all users in your organization:\r\n \r\n",
+      "baseCommitSha": "f0a579608279b823d91e5d1b6e0b21ed2cca4a8d",
+      "commitSha": "433852fe18783ea1edf13eea73c83e780966e2d6",
+      "commitMessage": "Mirror Learn: 2 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-04 09:00:19 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/rooms/voice-and-face-recognition.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/rooms/voice-and-face-recognition",
+      "eventId": "teams-docs:433852fe18783ea1edf13eea73c83e780966e2d6:modified:Teams/rooms/voice-and-face-recognition.md",
+      "firstSeenAt": "2026-12-04T22:03:35.947Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Voice and face enrollment is disabled for Education tenants",
+        "summary": "The documentation now states that voice and face enrollment is disabled for all tenants with Education licenses. Institutions that need these features should contact Microsoft Support through the Microsoft 365 admin center.",
+        "adminImpact": "Education administrators should determine whether enrollment is needed and contact support if they require these features.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/settings-policies-reference.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4,
+      "patch": "diff --git a/Teams/settings-policies-reference.md b/Teams/settings-policies-reference.md\nindex b440ab9..53e4413 100644\n--- a/Teams/settings-policies-reference.md\n+++ b/Teams/settings-policies-reference.md\n@@ -12,7 +12,7 @@ author: mkbond007\n ms.author: mabond\n manager: pamgreen\n ms.reviewer: mabond\n-ms.date: 2026-11-26T00:00:00.0000000Z\n+ms.date: 2026-12-02T00:00:00.0000000Z\n ms.topic: reference\n ms.tgt.pltfrm: cloud\n ms.service: msteams\n@@ -479,7 +479,7 @@ Meeting policies are used to control what features are available in meetings org\n | StreamingAttendeeMode | Disabled | This setting enables view-only mode for meetings that exceed the capacity of the main meeting. Read more about [Teams view-only meeting experience](view-only-meeting-experience). |\r\n | LimitPresenterRolePermissions | False | Reduces presenter role permissions for your tenant. To learn more, see [Limit presenter role permissions for your org](presenter-role-reduction). |\r\n | FeedbackSurveyforAnonymousUsers | Enabled | Determines if anonymous participants receive surveys to provide feedback about their meeting experience. To learn more, see [Manage feedback surveys for anonymous participants in Microsoft Teams meetings](meeting-surveys-anonymous-participants). |\r\n-| AttendeeIdentityMasking | Enabled | This setting controls whether meeting organizers and organizers of events with up to 1,000 attendees can hide the names and photos of attendees from other attendees in the stage, roster, and chat. |\r\n+| AttendeeIdentityMasking | DisabledUserOverride | This setting controls whether meeting organizers and organizers of events with up to 1,000 attendees can hide the names and photos of attendees from other attendees in the stage, roster, and chat. |\r\n \r\n ##### Related articles for meeting engagement policies\r\n \r\n",
+      "baseCommitSha": "f0a579608279b823d91e5d1b6e0b21ed2cca4a8d",
+      "commitSha": "433852fe18783ea1edf13eea73c83e780966e2d6",
+      "commitMessage": "Mirror Learn: 2 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-04 09:00:19 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/settings-policies-reference.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/settings-policies-reference",
+      "eventId": "teams-docs:433852fe18783ea1edf13eea73c83e780966e2d6:modified:Teams/settings-policies-reference.md",
+      "firstSeenAt": "2026-12-04T22:03:35.964Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "AttendeeIdentityMasking policy value updated",
+        "summary": "The reference now lists AttendeeIdentityMasking as DisabledUserOverride instead of Enabled. The setting description is unchanged.",
+        "adminImpact": "Review this updated value when configuring or auditing the policy.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
     }
   ],
   "deletedFiles": [],
@@ -187,14 +239,14 @@
     }
   ],
   "summary": {
-    "totalCommits": 1,
-    "totalFiles": 1,
+    "totalCommits": 2,
+    "totalFiles": 3,
     "authors": [
       "github-actions[bot]"
     ]
   },
   "englishSummary": {
-    "overview": "Today's report includes 0 new, 1 updated, and 0 removed Microsoft Teams documentation files across 1 documentation area.",
+    "overview": "Today's report includes 0 new, 3 updated, and 0 removed Microsoft Teams documentation files across 3 documentation areas.",
     "groups": [
       {
         "category": "Doc update",
@@ -203,6 +255,22 @@
         "sourceFiles": [
           "Teams/devices/usb-devices.md"
         ]
+      },
+      {
+        "category": "Feature update",
+        "title": "Teams Rooms",
+        "summary": "The documentation now states that voice and face enrollment is disabled for all tenants with Education licenses. Institutions that need these features should contact Microsoft Support through the Microsoft 365 admin center.",
+        "sourceFiles": [
+          "Teams/rooms/voice-and-face-recognition.md"
+        ]
+      },
+      {
+        "category": "Feature update",
+        "title": "Microsoft Teams",
+        "summary": "The reference now lists AttendeeIdentityMasking as DisabledUserOverride instead of Enabled. The setting description is unchanged.",
+        "sourceFiles": [
+          "Teams/settings-policies-reference.md"
+        ]
       }
     ],
     "highlights": [
@@ -210,6 +278,16 @@
         "category": "Doc update",
         "headline": "Teams devices",
         "detail": "The table date changed to December 2026, and the Lenovo ThinkPad Dual-Mode Wireless ANC Foldable Headset 8550 was added as certified for Microsoft Teams, dated 3/9/2026."
+      },
+      {
+        "category": "Feature update",
+        "headline": "Teams Rooms",
+        "detail": "The documentation now states that voice and face enrollment is disabled for all tenants with Education licenses. Institutions that need these features should contact Microsoft Support through the Microsoft 365 admin center."
+      },
+      {
+        "category": "Feature update",
+        "headline": "Microsoft Teams",
+        "detail": "The reference now lists AttendeeIdentityMasking as DisabledUserOverride instead of Enabled. The setting description is unchanged."
       }
     ],
     "generatedBy": "fallback"

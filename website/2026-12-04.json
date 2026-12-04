@@ -1,0 +1,217 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Teams/devices/usb-devices.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1,
+      "changes": 3,
+      "patch": "diff --git a/Teams/devices/usb-devices.md b/Teams/devices/usb-devices.md\nindex 59bce21..f079f8f 100644\n--- a/Teams/devices/usb-devices.md\n+++ b/Teams/devices/usb-devices.md\n@@ -92,7 +92,7 @@ For more information about call control support with Teams, see [control calls u\n If you're a manufacturer and want to join the certification program, see [How to Join](certification-join) for requirements and available programs.\r\n \r\n # [Certified USB devices](#tab/usb)\r\n-*Table Updated November 2026*\r\n+*Table Updated December 2026*\r\n \r\n Note\r\n \r\n@@ -119,6 +119,7 @@ The date format is MM/DD/YYYY.\n | HP Poly | Focus 620/625 Headset | 4/20/2026 | Certified for Microsoft Teams |\r\n | HP Poly | Focus 620/625 Fold Headset | 4/20/2026 | Certified for Microsoft Teams |\r\n | HP Poly | Mission 810/820 Headset | 4/15/2026 | Certified for Microsoft Teams |\r\n+| Lenovo | ThinkPad Dual-Mode Wireless ANC Foldable Headset 8550 | 3/9/2026 | Certified for Microsoft Teams |\r\n | Dell | WB526 Webcam | 2/26/2026 | Certified for Microsoft Teams |\r\n | Dell | WB726 Webcam | 2/26/2026 | Certified for Microsoft Teams |\r\n | Yealink | UH44 Dual/Mono Headset | 2/20/2026 | Certified for Microsoft Teams |\r\n",
+      "baseCommitSha": "06b6186c35485046b5651ec1d8bb26c835cc95aa",
+      "commitSha": "f0a579608279b823d91e5d1b6e0b21ed2cca4a8d",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-03 12:48:52 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/devices/usb-devices.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/devices/usb-devices",
+      "eventId": "teams-docs:f0a579608279b823d91e5d1b6e0b21ed2cca4a8d:modified:Teams/devices/usb-devices.md",
+      "firstSeenAt": "2026-12-04T08:39:59.869Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "USB device compatibility table updated",
+        "summary": "The table date changed to December 2026, and the Lenovo ThinkPad Dual-Mode Wireless ANC Foldable Headset 8550 was added as certified for Microsoft Teams, dated 3/9/2026.",
+        "adminImpact": "Administrators can consider the newly listed Lenovo headset when reviewing or standardizing Teams devices.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1578587",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-04",
+      "title": "Microsoft Teams: Text-based task responses from Facilitator in meetings",
+      "summary": "Starting December 2026, Microsoft Teams Facilitator will provide text-based task responses in meeting chat but require manual task creation or updates in meeting notes. Proactive task capture in notes remains unchanged. Users should be informed and training materials updated accordingly. No compliance issues identified.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1578587/",
+      "originalUrl": "https://mc.merill.net/message/MC1578587",
+      "body": "<p><b><b>What and Why:</b></b></p><p>We're updating how Facilitator responds to task requests during Teams meetings. When users ask about tasks in a meeting, Facilitator will now provide a text-based response in meeting chat; for requests to create a new task or update existing tasks in meeting chat, users will be redirected to do so manually in meeting notes. Proactively captured tasks will continue to work as they do today, as an interactive task list element in meeting notes.</p><p></p><p><b><b>Rollout Schedule:</b></b></p><p>General Availability (Worldwide): We will begin rolling out early December 2026 and expect to complete by mid December 2026.</p><p></p><p><b><b>Impact on Your Organization:</b></b></p><ul><li>Users can ask Facilitator about tasks during a meeting and receive a text-based answer in meeting chat. For example: \"@Facilitator, what are my tasks?\"</li><li>For example, if users ask in meeting chat \"@Facilitator, create a task for John to send an follow up email\" or \"@Facilitator, update description of task A to X\", Facilitator will respond and request this to be manually done in meeting notes.</li><li>Tasks captured proactively as part of notes during the meeting will continue to work as they do today, as an interactive task list element in meeting notes.</li></ul><p></p><p>This update applies to responses when users explicitly ask about tasks during meetings. Proactive notetaking experiences are unchanged.</p><p></p><p><b><b>Action Required/Recommendations:</b></b></p><p>Let users know that asking Facilitator about tasks in a meeting will return a text-based response. Proactively captured tasks will continue to work as they do today, as an interactive task list element in meeting notes. Update any training or help content that describes the responses to explicit task requests.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "preventOrFixIssue",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Feature update",
+        "User impact"
+      ],
+      "startDate": "2026-12-04T00:40:10Z",
+      "endDate": "2027-01-13T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-04T00:40:17.34Z",
+      "version": "2026-12-04T00:40:17.34Z",
+      "eventId": "message-center:MC1578587:2026-12-04T00:40:17.34Z",
+      "firstSeenAt": "2026-12-04T08:40:06.385Z"
+    },
+    {
+      "id": "MC1470901",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-03",
+      "title": "Microsoft Teams: Enhanced real-time alerting rule management in the Teams admin center",
+      "summary": "Microsoft Teams is enhancing Real-Time Alerting rule management in the Teams admin center, enabling rule duplication, bulk user uploads, and direct rule deletion. These features support monitoring up to 500 users for In-Progress Meetings and Calls, rolling out worldwide from late February to early March 2027.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "reporting",
+        "name": "Reports, alerts and monitoring",
+        "icon": "/assets/topics/reporting.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1470901/",
+      "originalUrl": "https://mc.merill.net/message/MC1470901",
+      "body": "<p>Updated December 3, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and why</b></b></p><p>We're enhancing Real-Time Alerting rule management in the <i>Microsoft Teams admin center</i> to help administrators manage alerting rules more efficiently and at greater scale.</p><p>With this update, administrators will be able to:</p><ul><li>Duplicate existing rules to create similar alert configurations without manually recreating them.</li><li>Bulk upload users when creating or editing rules, reducing manual effort when monitoring larger groups of users.</li><li>Delete rules directly from the management experience to simplify rule maintenance and cleanup.</li></ul><p>These enhancements are designed to streamline administration of Real-Time Alerting rules and improve operational efficiency.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>General Availability (Worldwide): </b>Beginning <b>end of February 2027</b> (previously late September 2026) and expected to complete by <b>early March 2027</b> (previously late<b> </b>September 2026)</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Microsoft Teams administrators who configure and manage Real-Time Alerting rules in the <i>Teams admin center</i>.</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Teams</li><li>Teams admin center</li></ul><p><i>What will happen</i></p><p>The following capabilities will become available in the <i>Teams admin center</i> under <b><i>Notifications &amp; alerts &gt; Rules</i></b>:</p><ul><li>Administrators can duplicate existing Real-Time Alerting rules.</li><li>Administrators can bulk upload users while creating or editing supported rules.</li><li>Administrators can delete rules directly from the rule management experience.</li><li>Organizations can <b>monitor up to 500 users</b> across their Real-Time Alerting rules, enabling monitoring at larger scale.</li><li>These capabilities apply to <b>In-Progress Meetings</b> and <b>Calls</b> rule types.</li></ul><p></p><p>The feature is <b>enabled by default</b> when it becomes available in your tenant.</p><p><b><b>Action required and recommendations</b></b></p><p>No action is required.</p><p>We recommend that administrators:</p><ul><li>Review existing Real-Time Alerting management processes.</li><li>Evaluate whether rule duplication and bulk user upload capabilities can simplify current administrative workflows.</li></ul><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-09-12T00:43:36Z",
+      "endDate": "2027-04-12T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-03T16:58:47.48Z",
+      "version": "2026-12-03T16:58:47.48Z",
+      "eventId": "message-center:MC1470901:2026-12-03T16:58:47.48Z",
+      "firstSeenAt": "2026-12-04T08:40:06.385Z"
+    },
+    {
+      "id": "MC1577287",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-03",
+      "title": "Users in 100,000 person events can raise their hand",
+      "summary": "Users in events with up to 100,000 attendees can now raise their hand to ask questions live, with organizers enabling mic and camera access. Rollout begins early December 2026, completing by late December. Update internal documentation; no compliance issues identified.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1577287/",
+      "originalUrl": "https://mc.merill.net/message/MC1577287",
+      "body": "<p><b><b>What and Why:</b></b></p><p>With this new update, users who attend events of up to 100,000 people can raise their hand to ask their question live. Organizers can allow users who raise their hand to turn on their mic and camera to ask their question or speak during the event.</p><p><b><b>Rollout Schedule:</b></b></p><p>General Availability (Worldwide): We will begin rolling out on mid-December 2026 and expect to complete by late December 2026.</p><p><b><b>Impact on Your Organization:</b></b></p><p>Users in events of up to 100,000 users can now raise their hand in an event to speak.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>We recommend updating internal documentation reflecting this new change.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "New feature",
+        "User impact"
+      ],
+      "startDate": "2026-12-03T00:08:55Z",
+      "endDate": "2027-02-01T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-03T00:09:27.527Z",
+      "version": "2026-12-03T00:09:27.527Z",
+      "eventId": "message-center:MC1577287:2026-12-03T00:09:27.527Z",
+      "firstSeenAt": "2026-12-04T08:40:06.385Z"
+    },
+    {
+      "id": "MC1577158",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-02",
+      "title": "Microsoft Teams mobile: Take notes with Facilitator for in-person conversations, now with speaker attribution",
+      "summary": "Microsoft Teams mobile now includes Facilitator for in-person note-taking with speaker attribution, capturing discussions into notes, summaries, and follow-ups. Rolling out worldwide in mid-December 2026, it requires no admin action and is available to Microsoft 365 Copilot users, enhancing meeting documentation and review.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1577158/",
+      "originalUrl": "https://mc.merill.net/message/MC1577158",
+      "body": "<p><b><b>What and Why:</b></b></p><p>Take notes with Facilitator in Teams mobile to turn in-person conversations into notes, summaries, and follow-up actions.</p><p>Start note-taking from your phone to capture and transcribe the discussion. Speaker attribution helps distinguish who said what in the transcript.</p><p>After the session, get notes and follow-up actions from the conversation, so you can stay focused on the discussion and review the key points afterward.</p><p><b><b>Rollout Schedule:</b></b></p><p>General Availability (Worldwide): We will begin rolling out on mid-December 2026 and expect to complete by mid-December 2026.</p><p><b><b>Impact on Your Organization:</b></b></p><p>Users can capture in-person discussions from their phones without taking notes manually, helping them stay focused on the conversation. Generated notes, summaries, and follow-up actions make it easier to review key points and act on next steps. Speaker attribution helps distinguish contributions in the transcript.</p><p>For organizations, this provides a record of ad hoc discussions that might otherwise go undocumented, making it easier for teams to share context and follow through on decisions.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>No admin action or configuration changes are required.</p><p>The feature will be available automatically to all users with a Microsoft 365 Copilot license. You may wish to notify users and update internal guidance for in-person note-taking in Teams mobile.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "New feature",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-02T21:06:57Z",
+      "endDate": "2027-02-14T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-02T21:07:08.67Z",
+      "version": "2026-12-02T21:07:08.67Z",
+      "eventId": "message-center:MC1577158:2026-12-02T21:07:08.67Z",
+      "firstSeenAt": "2026-12-04T08:40:06.385Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 1,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 1 updated, and 0 removed Microsoft Teams documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Teams devices",
+        "summary": "The table date changed to December 2026, and the Lenovo ThinkPad Dual-Mode Wireless ANC Foldable Headset 8550 was added as certified for Microsoft Teams, dated 3/9/2026.",
+        "sourceFiles": [
+          "Teams/devices/usb-devices.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Teams devices",
+        "detail": "The table date changed to December 2026, and the Lenovo ThinkPad Dual-Mode Wireless ANC Foldable Headset 8550 was added as certified for Microsoft Teams, dated 3/9/2026."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}

@@ -977,6 +977,28 @@
         "outputTokens": 1613,
         "costUsd": 0.002229
       }
+    },
+    "2026-12-07": {
+      "headline": "Teams guidance now identifies weaponizable file protection as enabled by default",
+      "overview": "Updated Microsoft Teams security guidance states that weaponizable file protection is enabled by default for all users. Administrators can manage it in the Teams admin center or through PowerShell, while Microsoft maintains the default blocked-file-extension list.",
+      "adminImpact": "Review the protection setting and blocked-extension configuration against your organization’s messaging safety requirements. Custom blocked-extension lists stop automatic updates from Microsoft and can be reset to the default list; no mandatory change is stated.",
+      "keyChanges": [
+        {
+          "title": "Default protection and extension-list controls are now documented",
+          "detail": "The updated page states that protection applies by default to all users. It also explains that administrators can manage the setting in the Teams admin center or with PowerShell, use Microsoft’s maintained default blocked-extension list, or configure a custom list. Custom lists stop automatic updates but can be reset to the default.",
+          "product": "Security and compliance",
+          "sourceId": "doc-2026-12-07-weaponizable-file-protection-in-microsoft-teams-microsoft-teams-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-07T11:45:24.289Z",
+      "usage": {
+        "inputTokens": 1036,
+        "outputTokens": 576,
+        "costUsd": 0.000898
+      }
     }
   },
   "weeks": {
@@ -1209,6 +1231,28 @@
         "outputTokens": 3209,
         "costUsd": 0.004778
       }
+    },
+    "2026-12-07": {
+      "headline": "Teams documentation now says weaponizable file protection is enabled by default",
+      "overview": "An updated Microsoft Learn page states that weaponizable file protection is enabled by default for all users. It also documents management through the Teams admin center or PowerShell and clarifies that Microsoft maintains the default blocked-extension list.",
+      "adminImpact": "Review the protection setting and blocked-extension configuration against your organization’s messaging safety requirements. Custom blocked-extension lists stop automatic updates, but administrators can reset them to Microsoft’s default list; no mandatory change is stated.",
+      "keyChanges": [
+        {
+          "title": "Default protection and blocked-extension management are now explicit",
+          "detail": "The updated guidance says protection is enabled by default for all users, can be managed in the Teams admin center or with PowerShell, and uses a Microsoft-maintained default blocked-extension list. Choosing a custom list stops automatic updates until the list is reset to the default.",
+          "product": "Security and compliance",
+          "sourceId": "doc-2026-12-07-weaponizable-file-protection-in-microsoft-teams-microsoft-teams-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-07T11:45:24.289Z",
+      "usage": {
+        "inputTokens": 864,
+        "outputTokens": 563,
+        "costUsd": 0.000848
+      }
     }
   },
   "months": {
@@ -1259,54 +1303,54 @@
       }
     },
     "2026-12": {
-      "headline": "eCDN runner keys due January 18 as Teams details transcript-free recap controls",
-      "overview": "December’s clearest administrator deadline is January 18, 2027, when legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys. The requirement covers script-based and Direct Runner deployments on Windows and Mac. Teams also published specific controls for intelligent recap when recordings or transcripts are not saved, while new Loop notes for non-channel meetings are stored in the organizer’s OneDrive. Most other updates were no-action feature rollouts, with narrower administrator implications for PowerShell automation and app-consent governance.",
-      "adminImpact": "Generate and configure tenant-specific eCDN runner keys in the Microsoft eCDN admin portal before January 18, 2027. Review intelligent recap policies and meeting settings; changes apply to newly created meetings, and meeting-type controls may not yet be available in every tenant. Update governance and compliance expectations for organizer-owned Loop notes. Review scripts that consume Get-CsCallQueue output, and use Microsoft Graph PowerShell with the required permissions and initial Global Administrator connection when implementing RSC permission preapproval.",
+      "headline": "eCDN runner keys become mandatory January 18 as intelligent-recap controls take shape",
+      "overview": "The clearest administrator deadline is Microsoft eCDN’s requirement for tenant-specific runner keys on legacy Silent Test runners by January 18, 2027. Teams also changed where non-channel Loop meeting notes are stored, while new guidance details controls for intelligent recap without saved transcripts and clarifies default weaponizable-file protection settings.",
+      "adminImpact": "Generate and configure tenant-specific eCDN runner keys in the Microsoft eCDN admin portal before the enforcement date, including for script-based and Direct Runner deployments on Windows and Mac. Review OneDrive ownership and compliance governance for Loop meeting notes, and assess intelligent-recap and file-protection settings against organizational requirements. Administrators using RSC preapproval should prepare the required Microsoft Graph permissions; the first connection requires Global Administrator privileges.",
       "keyChanges": [
         {
-          "title": "Legacy eCDN Silent Test runners require tenant-specific keys",
-          "detail": "By January 18, 2027, script-based and Direct Runner Silent Test deployments on Windows and Mac must use tenant-specific runner keys. Administrators should generate and configure the keys through the Microsoft eCDN admin portal.",
-          "product": "Microsoft eCDN",
+          "title": "eCDN Silent Test runners face a January 18, 2027 enforcement date",
+          "detail": "Legacy script-based and Direct Runner Microsoft eCDN Silent Test deployments on Windows and Mac must use tenant-specific runner keys by January 18, 2027. Administrators should generate and configure the keys through the Microsoft eCDN admin portal to meet the security requirement.",
+          "product": "Teams",
           "sourceId": "MC1575961"
         },
         {
-          "title": "Intelligent recap guidance defines controls for unsaved transcripts",
-          "detail": "New management guidance explains how to enable or disable intelligent recap, configure it by meeting type, and set expiration for AI summaries when transcripts are not saved. Policy changes apply to newly created meetings, while existing saved-transcript recaps are unaffected; meeting-type controls may still be rolling out.",
-          "product": "Teams intelligent recap",
+          "title": "Intelligent recap gains controls for meetings without saved transcripts",
+          "detail": "New administrator guidance covers enabling or disabling intelligent recap, configuring it by meeting type, and setting expiration for AI summaries when transcripts are not saved. These policy changes apply to newly created meetings; existing recaps based on saved transcripts are unaffected, and meeting-type controls may not yet be available in every tenant.",
+          "product": "Meetings and events",
           "sourceId": "doc-2026-12-03-manage-intelligent-recap-for-teams-meetings-microsoft-teams-01"
         },
         {
-          "title": "Loop notes for non-channel meetings move to organizer OneDrive",
-          "detail": "Starting in mid-November 2026, Loop meeting notes for non-channel Teams meetings are stored in the meeting organizer’s OneDrive for Business. Existing notes remain unchanged, and no configuration change is required.",
-          "product": "Teams Loop meeting notes",
+          "title": "Loop notes move to organizers’ OneDrive for non-channel meetings",
+          "detail": "Loop meeting notes for non-channel Teams meetings are stored in the meeting organizer’s OneDrive for Business, establishing consistent ownership. Existing notes remain unchanged, but organizations should review governance and compliance policies for the new storage location.",
+          "product": "Teams",
           "sourceId": "MC1523076"
         },
         {
-          "title": "Get-CsCallQueue output drops the deprecated Statistics attribute",
-          "detail": "The November 2026 Teams PowerShell release notes record removal of the deprecated Statistics attribute from Get-CsCallQueue output, alongside more verbose sign-in troubleshooting details and FileTypeBlockList-related additions. Scripts that consume the output may need review.",
-          "product": "Teams PowerShell",
-          "sourceId": "doc-2026-12-01-teams-powershell-release-notes-02"
+          "title": "Weaponizable-file protection guidance specifies default blocked extensions",
+          "detail": "Updated guidance states that protection is enabled by default for all users and can be managed in the Teams admin center or with PowerShell. Microsoft maintains the default blocked-extension list; using a custom list stops automatic updates, although administrators can reset it to the Microsoft default.",
+          "product": "Security and compliance",
+          "sourceId": "doc-2026-12-07-weaponizable-file-protection-in-microsoft-teams-microsoft-teams-01"
         },
         {
-          "title": "RSC preapproval guidance adds a Graph PowerShell management workflow",
-          "detail": "The new guidance covers creating, managing, and deleting resource-specific consent preapproval policies. These policies define the maximum permissions an app can request and apply only when the app is allowed for installation; the first Graph PowerShell connection requires Global Administrator privileges and the listed Graph permissions.",
-          "product": "Teams apps",
+          "title": "RSC preapproval guidance defines a Graph PowerShell policy workflow",
+          "detail": "A new page documents how to create, manage, and delete resource-specific consent preapproval policies through Microsoft Graph PowerShell. Policies set the maximum permissions an app can request and apply only when the app is allowed for installation; the workflow requires the listed Graph permissions and Global Administrator privileges for the first connection.",
+          "product": "Apps",
           "sourceId": "doc-2026-12-02-preapproval-of-rsc-permissions-microsoft-teams-01"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-05T10:53:53.211Z",
+      "generatedAt": "2026-12-07T11:45:24.289Z",
       "usage": {
-        "inputTokens": 4195,
-        "outputTokens": 5868,
-        "costUsd": 0.007881
+        "inputTokens": 4471,
+        "outputTokens": 3258,
+        "costUsd": 0.004804
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-05T10:53:53.211Z",
+  "generatedAt": "2026-12-07T11:45:24.289Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1449,18 +1493,24 @@
       "outputTokens": 10690,
       "requests": 3,
       "costUsd": 0.014887
+    },
+    "2026-12-07": {
+      "inputTokens": 6371,
+      "outputTokens": 4397,
+      "requests": 3,
+      "costUsd": 0.006551
     }
   },
   "lastRun": {
-    "inputTokens": 10295,
-    "outputTokens": 10690,
+    "inputTokens": 6371,
+    "outputTokens": 4397,
     "requests": 3,
-    "costUsd": 0.014887
+    "costUsd": 0.006551
   },
   "totalUsage": {
-    "inputTokens": 420019,
-    "outputTokens": 475296,
-    "requests": 105,
-    "costUsd": 0.654357
+    "inputTokens": 426390,
+    "outputTokens": 479693,
+    "requests": 108,
+    "costUsd": 0.660908
   }
 }

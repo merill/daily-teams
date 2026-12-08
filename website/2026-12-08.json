@@ -1,0 +1,134 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1583201",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-07",
+      "title": "Microsoft Teams: Mixed multi-tenant organization (MTO) group chats will support messaging on desktop and the web",
+      "summary": "Microsoft Teams will enable messaging in mixed multi-tenant organization (MTO) group chats on desktop and web, aligning with mobile behavior. Chats with only MTO users remain blocked. Rollout starts December 2026 (preview) and January 2027 (general). No admin action needed; inform users accordingly.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Major update",
+      "url": "/message-center/MC1583201/",
+      "originalUrl": "https://mc.merill.net/message/MC1583201",
+      "body": "<p><b><b>What and why</b></b></p><p>We are updating the Microsoft Teams group chat experience for users in multi-tenant organizations (MTOs) to provide a more consistent experience across Teams clients. Currently, some group chats containing a mix of MTO and non-MTO users are blocked in Teams on desktop and the web, while those conversations can continue on mobile. With this change, users will be able to continue these mixed group chats on desktop and the web. Group chats containing only MTO users will continue to be blocked, and users can continue to use the <b><i>Switch chat</i></b> button to initiate a new chat in those scenarios.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>Public Preview:</b> Rollout began in early December 2026 and is expected to complete by mid-December 2026.</li><li><b>General Availability (Worldwide):</b> Rollout will begin in early January 2027 and is expected to complete by mid-January 2027.</li><li><b>General Availability (GCC High, DoD):</b> We are still finalizing a rollout schedule. Currently, rollout is tentatively planned to begin in February 2027. We will update this post with an updated rollout schedule once it has been finalized.</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Users who participate in group chats containing a mix of MTO and non-MTO users.</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Teams for desktop and web.</li></ul><p><i>What will happen</i></p><ul><li>Users may regain the ability to send messages in existing mixed MTO group chats that were previously read-only on Teams desktop and the web.</li><li>Users will continue to see guidance in these chats and can use the existing <b><i>Switch chat</i></b> option to move to another conversation with the same participants.</li><li>The compose box will remain available if users choose to continue the current conversation.</li><li>Group chats containing only MTO users will continue to be blocked.</li><li>This change will bring the desktop and web behavior more closely in line with the existing mobile experience.</li></ul><p><b><b>Action required and recommendations</b></b></p><p>No admin action is required. We recommend that you inform your help desk and users about this change, particularly that some existing group chats that were previously read-only on Teams desktop and the web may become available for messaging again.</p><p><b><b>Learn more</b></b></p><ul><li>(To be updated) <a href=\"https://learn.microsoft.com/microsoft-365/enterprise/multitenant-org-faq?view=o365-worldwide\" rel=\"noopener noreferrer\">Multitenant orgs FAQ - Microsoft 365 Enterprise | Microsoft Learn</a></li></ul><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Feature update",
+        "User impact"
+      ],
+      "startDate": "2026-12-07T23:01:32Z",
+      "endDate": "2027-03-05T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-07T23:02:06.403Z",
+      "version": "2026-12-07T23:02:06.403Z",
+      "eventId": "message-center:MC1583201:2026-12-07T23:02:06.403Z",
+      "firstSeenAt": "2026-12-08T20:35:04.191Z"
+    },
+    {
+      "id": "MC1583198",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-07",
+      "title": "External bot detection and activity reports in Admin Center",
+      "summary": "Microsoft Teams will introduce new admin reports and enhanced audit logs to monitor external meeting bots, providing visibility into bot detection, access outcomes, and activity trends. These tools support security, compliance, and governance by helping administrators investigate and manage external bot participation in meetings. Rollout begins January 2027.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "reporting",
+        "name": "Reports, alerts and monitoring",
+        "icon": "/assets/topics/reporting.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1583198/",
+      "originalUrl": "https://mc.merill.net/message/MC1583198",
+      "body": "<p><b><b>What and Why:</b></b></p><p>AI-powered meeting assistant bots, such as third-party transcription and note-taking services, are increasingly used in online meetings. While these tools can enhance productivity, organizations need visibility into their participation to help manage potential data security, privacy, and compliance risks.</p><p>Microsoft Teams already provides administrators with controls to detect external meeting bots and manage their access to meetings hosted in their organization.</p><p>To further strengthen organizational oversight, Microsoft Teams is introducing <b>new admin reporting and enhanced audit logs for external meeting bots</b>.</p><p>These capabilities will help administrators understand how frequently external bots attempt to join meetings, how detected bots are handled, and which bots are admitted into meetings. They will also provide additional information to support security investigations, compliance reviews, and meeting governance.</p><p><b><b>Rollout Schedule:</b></b></p><p>Targeted Release (Worldwide): We will begin rolling out late January 2027 and expect to complete by early February 2027.</p><p>General Availability (Worldwide): We will begin rolling out mid February 2027 and expect to complete by late February 2027.</p><p>General Availability (GCC): We will begin rolling out mid February 2027 and expect to complete by late February 2027.</p><p><b><b>Impact on Your Organization:</b></b></p><p><b>Who is affected</b></p><ul><li>Organizations using Microsoft Teams meetings.</li><li>Teams administrators responsible for meeting governance and security.</li><li>Security and compliance administrators who monitor and investigate meeting activity.</li></ul><p><b>What will happen</b></p><p>Microsoft Teams will introduce two enhancements to help organizations monitor and investigate external meeting bot activity.</p><p><b>1. New external bot activity reports in Teams admin center</b></p><p>A new reporting experience will be available in Teams admin center &gt; Analytics &amp; reports, providing visibility into external bots detected in meetings hosted by your organization.</p><p>Administrators will be able to:</p><ul><li>View bot detection activity: See the number of meetings where at least one external bot was detected attempting to join.</li><li>Monitor bot access outcomes: See how many detected bots were placed in the lobby, admitted into meetings, rejected from the lobby, or automatically blocked.</li><li>Analyze bot activity over time: Review trends to understand how external bot activity changes across the organization.</li><li>Filter and analyze reporting data: Review available information by dimensions such as meeting type, organizer, and bot identity, where available.</li><li>Export reporting data: Download report data for additional analysis and internal governance reviews.</li></ul><p>These reports will help administrators understand the prevalence of external bots in their meetings and assess how their organization's bot management policies are being applied.</p><p><b>2. Enhanced audit logs for external meeting bots</b></p><p>Microsoft Teams will also enhance meeting audit records available through Microsoft Purview portal to provide additional information about external bots identified during meetings.</p><p><i>MeetingParticipantDetail</i> in the <a href=\"https://learn.microsoft.com/purview/audit-log-activities#teams-activities\" rel=\"noopener noreferrer\">Teams meeting audit logs</a> will contain a new property indicating whether the participant was identified as a bot in the specific meeting.</p><p>The enhanced audit information will help administrators:</p><ul><li>Identify meeting participants that Teams recognized as external bots.</li><li>Distinguish registered external bots from other detected bots, where this information is available.</li><li>Review available bot identification details, including the registered bot name, where applicable.</li><li>Correlate bot participation with existing meeting audit information to support investigations.</li></ul><p>These enhancements will help security and compliance administrators investigate external bot participation and review meeting activity using their existing audit workflows.</p><p><b>Important considerations</b></p><ul><li>These enhancements provide visibility into external bots identified by Microsoft Teams. Some external bots may remain undetected.</li><li>The reporting and audit capabilities don't change how external bots are admitted to or blocked from meetings.</li><li>Existing meeting policies continue to determine how detected bots are handled.</li><li>Audit and reporting information is subject to applicable data availability, retention, and administrator permissions.</li></ul><p><b><b>Action Required/Recommendations:</b></b></p><p>No immediate action is required. The new reporting and audit capabilities will become available as part of the rollout. However, we recommend that Teams administrators:</p><ol><li>Review existing bot management policies in Teams admin center to understand how detected external bots are currently configured to be handled in meetings hosted by your organization.</li><li>Identify reporting and governance needs for external meeting bots, including monitoring bot admissions and reviewing unwanted bot activity.</li><li>Review administrator access to Teams admin center reporting and Microsoft Purview Audit.</li><li>Inform security and compliance teams about the upcoming reporting and audit enhancements.</li><li>Update internal governance and investigation procedures to incorporate the new bot activity information when it becomes available.</li></ol><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "New feature",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-07T22:59:01Z",
+      "endDate": "2027-04-11T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-07T22:59:19.79Z",
+      "version": "2026-12-07T22:59:19.79Z",
+      "eventId": "message-center:MC1583198:2026-12-07T22:59:19.79Z",
+      "firstSeenAt": "2026-12-08T20:35:04.191Z"
+    },
+    {
+      "id": "MC1519866",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-07",
+      "title": "Microsoft Teams: Phishing detection for messaging",
+      "summary": "Microsoft Teams' AI-powered phishing detection rollout, paused as of December 7, 2026, analyzes conversation context to identify phishing and deceptive behavior without retaining message content. No admin action is needed; warnings may appear after validation. Additional protections apply for Teams mobile users in China.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1519866/",
+      "originalUrl": "https://mc.merill.net/message/MC1519866",
+      "body": "<p>Updated December 7, 2026: We have paused rollout of this feature at this time. We will announce via Message center when we are ready to proceed. We apologize for any inconvenience.&nbsp;</p><p><b><b>What and why</b></b></p><p>Microsoft Teams is introducing AI-powered, context-aware phishing detection to help identify phishing, social engineering, impersonation attempts, and deceptive intent. The capability analyzes conversation context to identify suspicious behavior that may not include traditional indicators such as malicious links or files.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>Targeted Release:</b> Beginning in <b>early November 2026</b> and expected to complete by <b>mid-November 2026</b></li><li><b>General Availability (Worldwide):</b> We will announce via Message center when we are ready to proceed.</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>For most users, detection focuses on external first-contact chats.</li><li>Teams mobile users in China may also receive additional phishing and fraud protection for in-tenant conversations.</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Teams</li></ul><p><i>What will happen</i></p><ul><li>Teams will use AI-powered, context-aware detection to identify potential phishing and related suspicious behavior.</li><li>During initial quality validation, detection may run in the background without showing warnings to users.</li><li>After validation, users may see a warning when potential phishing is detected:&nbsp;</li></ul><p></p><ul><li>For Teams mobile users in China, additional protection may also apply to in-tenant conversations to address fraud patterns observed in the region.</li><li>This capability is used only for security protection and not for productivity, summarization, advertising, user monitoring, or other non-security purposes.</li><li>Customer message content is not retained by the detection system for model training or other secondary uses.</li><li>No new admin configuration is required.</li></ul><p><b><b>Action required and recommendations</b></b></p><p>No admin action is required to enable this protection.</p><p>We recommend that admins review organizational guidance for interacting with unfamiliar external contacts and remind users to report suspicious activity or incorrect detections through available Teams reporting experiences.</p><p><b>Learn more</b></p><ul><li><a href=\"https://support.microsoft.com/teams/chat/phishing-content-detection-microsoft-teams\" rel=\"noopener noreferrer\">Phishing content detection in Microsoft Teams | Microsoft Support</a></li></ul><p><b><b>Compliance considerations</b></b></p><table><tbody><tr><td>Question</td><td>Answer</td></tr><tr><td>Does the change alter how existing customer data is processed, stored, or accessed?</td><td>Yes. Teams analyzes conversation context to detect suspicious behavior. The request states that customer message content is not retained by the detection system for model training or other secondary uses.</td></tr><tr><td>Does the change introduce or significantly modify AI/ML capabilities that interact with customer data?</td><td>Yes. The change introduces AI-powered, context-aware detection that analyzes conversation context for phishing, social engineering, impersonation attempts, and deceptive intent.</td></tr></tbody></table>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-10-21T23:32:30Z",
+      "endDate": "2027-03-15T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-07T17:35:09.437Z",
+      "version": "2026-12-07T17:35:09.437Z",
+      "eventId": "message-center:MC1519866:2026-12-07T17:35:09.437Z",
+      "firstSeenAt": "2026-12-08T20:35:04.191Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 0,
+    "totalFiles": 0,
+    "authors": []
+  },
+  "englishSummary": {
+    "overview": "No substantive Microsoft Teams documentation changes were detected for this report.",
+    "groups": [],
+    "highlights": [],
+    "generatedBy": "fallback"
+  }
+}

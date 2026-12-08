@@ -979,13 +979,31 @@
       }
     },
     "2026-12-07": {
-      "headline": "Teams guidance now identifies weaponizable file protection as enabled by default",
-      "overview": "Updated Microsoft Teams security guidance states that weaponizable file protection is enabled by default for all users. Administrators can manage it in the Teams admin center or through PowerShell, while Microsoft maintains the default blocked-file-extension list.",
-      "adminImpact": "Review the protection setting and blocked-extension configuration against your organization’s messaging safety requirements. Custom blocked-extension lists stop automatic updates from Microsoft and can be reset to the default list; no mandatory change is stated.",
+      "headline": "Mixed-MTO chats expand as Teams plans external-bot reports and pauses phishing rollout",
+      "overview": "Teams will bring messaging to mixed multi-tenant organization group chats on desktop and the web, with preview availability in December 2026 and general availability in January 2027. Microsoft also announced January 2027 external-bot reporting and audit visibility, while its AI phishing-detection rollout is paused. Updated weaponizable-file protection guidance clarifies defaults and blocked-extension list controls.",
+      "adminImpact": "The mixed-MTO notice says no admin action is needed, but administrators should inform users about desktop and web messaging. The phishing-detection notice also requires no admin action and says warnings may appear only after validation. The external-bot announcement provides no specific administrative action. For weaponizable-file protection, review the Teams admin center or PowerShell setting and any custom blocked-extension list; no mandatory change is stated.",
       "keyChanges": [
         {
-          "title": "Default protection and extension-list controls are now documented",
-          "detail": "The updated page states that protection applies by default to all users. It also explains that administrators can manage the setting in the Teams admin center or with PowerShell, use Microsoft’s maintained default blocked-extension list, or configure a custom list. Custom lists stop automatic updates but can be reset to the default.",
+          "title": "Mixed-MTO group chats gain desktop and web messaging",
+          "detail": "Teams will enable messaging in mixed multi-tenant organization (MTO) group chats on desktop and the web, aligning with mobile behavior. Preview rollout starts in December 2026 and general rollout in January 2027. Chats containing only MTO users remain blocked.",
+          "product": "Teams",
+          "sourceId": "MC1583201"
+        },
+        {
+          "title": "Admin Center will add external bot reports and audit visibility",
+          "detail": "A January 2027 rollout will introduce admin reports and enhanced audit logs for external meeting bots, covering bot detection, access outcomes, and activity trends to support security, compliance, and governance.",
+          "product": "Teams",
+          "sourceId": "MC1583198"
+        },
+        {
+          "title": "AI phishing-detection rollout is paused pending validation",
+          "detail": "The Teams phishing-detection rollout was paused as of 7 December 2026. The capability analyzes conversation context for phishing and deceptive behavior without retaining message content; warnings may appear after validation, with additional protections for Teams mobile users in China.",
+          "product": "Teams",
+          "sourceId": "MC1519866"
+        },
+        {
+          "title": "Updated guidance specifies default weaponizable-file protection and list controls",
+          "detail": "The updated guidance states that protection is enabled by default for all users, can be managed in the Teams admin center or with PowerShell, and uses a Microsoft-maintained default blocked-extension list. Custom lists stop automatic updates but can be reset to the default.",
           "product": "Security and compliance",
           "sourceId": "doc-2026-12-07-weaponizable-file-protection-in-microsoft-teams-microsoft-teams-01"
         }
@@ -993,11 +1011,11 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-07T11:45:24.289Z",
+      "generatedAt": "2026-12-08T20:35:04.405Z",
       "usage": {
-        "inputTokens": 1036,
-        "outputTokens": 576,
-        "costUsd": 0.000898
+        "inputTokens": 1407,
+        "outputTokens": 2420,
+        "costUsd": 0.003185
       }
     }
   },
@@ -1233,13 +1251,31 @@
       }
     },
     "2026-12-07": {
-      "headline": "Teams documentation now says weaponizable file protection is enabled by default",
-      "overview": "An updated Microsoft Learn page states that weaponizable file protection is enabled by default for all users. It also documents management through the Teams admin center or PowerShell and clarifies that Microsoft maintains the default blocked-extension list.",
-      "adminImpact": "Review the protection setting and blocked-extension configuration against your organization’s messaging safety requirements. Custom blocked-extension lists stop automatic updates, but administrators can reset them to Microsoft’s default list; no mandatory change is stated.",
+      "headline": "Teams sets 2027 external-bot reporting and expands MTO desktop messaging",
+      "overview": "Teams will add external meeting-bot reports and enhanced audit logs beginning in January 2027, with visibility into detection, access outcomes, and activity trends. Mixed multi-tenant organization group chats will gain desktop and web messaging in preview during December 2026 and generally in January 2027, while phishing-detection rollout is paused as of December 7. Updated security guidance also clarifies default weaponizable-file protection settings.",
+      "adminImpact": "Prepare to use the forthcoming bot reports and audit logs for governance and investigations. Inform users about expanded MTO chat support; no admin action is required for that rollout or the paused phishing-detection update. Review weaponizable-file protection settings and blocked-extension configuration in the Teams admin center or through PowerShell.",
       "keyChanges": [
         {
-          "title": "Default protection and blocked-extension management are now explicit",
-          "detail": "The updated guidance says protection is enabled by default for all users, can be managed in the Teams admin center or with PowerShell, and uses a Microsoft-maintained default blocked-extension list. Choosing a custom list stops automatic updates until the list is reset to the default.",
+          "title": "External bot reports and audit logs are coming to the Teams admin center",
+          "detail": "Teams will introduce reports and enhanced audit logs for external meeting bots, showing bot detection, access outcomes, and activity trends. Rollout begins in January 2027, supporting security, compliance, and governance investigations.",
+          "product": "Teams",
+          "sourceId": "MC1583198"
+        },
+        {
+          "title": "Mixed MTO group chats will support desktop and web messaging",
+          "detail": "Messaging will extend to desktop and web for mixed multi-tenant organization group chats, aligning with mobile behavior. Chats containing only MTO users remain blocked. The rollout starts in December 2026 as a preview and reaches general availability in January 2027.",
+          "product": "Teams",
+          "sourceId": "MC1583201"
+        },
+        {
+          "title": "Teams pauses its AI-powered phishing-detection rollout",
+          "detail": "The messaging phishing-detection rollout was paused on December 7, 2026. The capability analyzes conversation context without retaining message content; warnings may appear after validation, with additional protections for Teams mobile users in China.",
+          "product": "Teams",
+          "sourceId": "MC1519866"
+        },
+        {
+          "title": "Weaponizable-file protection guidance specifies defaults and list management",
+          "detail": "Updated guidance states that protection is enabled by default for all users and can be managed in the Teams admin center or with PowerShell. Microsoft maintains the default blocked-extension list; custom lists stop automatic updates and can be reset to the default.",
           "product": "Security and compliance",
           "sourceId": "doc-2026-12-07-weaponizable-file-protection-in-microsoft-teams-microsoft-teams-01"
         }
@@ -1247,11 +1283,11 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-07T11:45:24.289Z",
+      "generatedAt": "2026-12-08T20:35:04.405Z",
       "usage": {
-        "inputTokens": 864,
-        "outputTokens": 563,
-        "costUsd": 0.000848
+        "inputTokens": 1235,
+        "outputTokens": 1536,
+        "costUsd": 0.00209
       }
     }
   },
@@ -1303,37 +1339,37 @@
       }
     },
     "2026-12": {
-      "headline": "eCDN runner keys become mandatory January 18 as intelligent-recap controls take shape",
-      "overview": "The clearest administrator deadline is Microsoft eCDN’s requirement for tenant-specific runner keys on legacy Silent Test runners by January 18, 2027. Teams also changed where non-channel Loop meeting notes are stored, while new guidance details controls for intelligent recap without saved transcripts and clarifies default weaponizable-file protection settings.",
-      "adminImpact": "Generate and configure tenant-specific eCDN runner keys in the Microsoft eCDN admin portal before the enforcement date, including for script-based and Direct Runner deployments on Windows and Mac. Review OneDrive ownership and compliance governance for Loop meeting notes, and assess intelligent-recap and file-protection settings against organizational requirements. Administrators using RSC preapproval should prepare the required Microsoft Graph permissions; the first connection requires Global Administrator privileges.",
+      "headline": "eCDN Runner Keys Become Mandatory January 18 as Teams Prepares Bot Reports",
+      "overview": "December’s clearest administrator deadline is the January 18, 2027 requirement for tenant-specific keys on legacy Microsoft eCDN Silent Test runners. Teams is also preparing external meeting-bot reports and enhanced audit logs for January, while desktop and web messaging expands to mixed multi-tenant organization group chats. New guidance documents policy controls for intelligent recap without saved transcripts and Graph PowerShell controls for preapproving app RSC permissions.",
+      "adminImpact": "Generate and configure runner keys in the Microsoft eCDN admin portal for affected Windows and Mac script-based or Direct Runner deployments before January 18. Plan to use the forthcoming bot reports and audit logs for external-participation investigations. If transcript-free recap is in scope, review the Teams admin center or PowerShell controls and account for policies applying only to newly created meetings. For RSC governance, verify the required Graph permissions and Global Administrator requirement for the first connection. Mixed MTO messaging requires user communications rather than an administrator change.",
       "keyChanges": [
         {
-          "title": "eCDN Silent Test runners face a January 18, 2027 enforcement date",
-          "detail": "Legacy script-based and Direct Runner Microsoft eCDN Silent Test deployments on Windows and Mac must use tenant-specific runner keys by January 18, 2027. Administrators should generate and configure the keys through the Microsoft eCDN admin portal to meet the security requirement.",
+          "title": "eCDN enforces tenant-specific runner keys for legacy Silent Test deployments",
+          "detail": "By January 18, 2027, legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys. The requirement covers script-based and Direct Runner deployments on Windows and Mac; administrators should generate and configure the keys in the Microsoft eCDN admin portal.",
           "product": "Teams",
           "sourceId": "MC1575961"
         },
         {
-          "title": "Intelligent recap gains controls for meetings without saved transcripts",
-          "detail": "New administrator guidance covers enabling or disabling intelligent recap, configuring it by meeting type, and setting expiration for AI summaries when transcripts are not saved. These policy changes apply to newly created meetings; existing recaps based on saved transcripts are unaffected, and meeting-type controls may not yet be available in every tenant.",
+          "title": "External meeting-bot reports add detection and audit visibility",
+          "detail": "Beginning in January 2027, Teams will introduce admin reports and enhanced audit logs showing external bot detection, access outcomes, and activity trends. The capability is intended to support security, compliance, governance, and investigations into external bot participation.",
+          "product": "Teams",
+          "sourceId": "MC1583198"
+        },
+        {
+          "title": "Mixed MTO group chats gain desktop and web messaging",
+          "detail": "Preview rollout starts in December 2026 and general availability follows in January 2027, bringing desktop and web messaging into line with mobile behavior for mixed multi-tenant organization group chats. Chats containing only MTO users remain blocked; Microsoft says no admin action is needed, though users should be informed.",
+          "product": "Teams",
+          "sourceId": "MC1583201"
+        },
+        {
+          "title": "Intelligent recap guidance defines transcript-free meeting controls",
+          "detail": "The new meeting guidance covers enabling or disabling intelligent recap, configuring it by meeting type, and setting expiration for AI summaries when transcripts are not saved. Policy changes affect newly created meetings; existing saved-transcript recaps are unaffected, and meeting-type controls may not yet be available in every tenant.",
           "product": "Meetings and events",
           "sourceId": "doc-2026-12-03-manage-intelligent-recap-for-teams-meetings-microsoft-teams-01"
         },
         {
-          "title": "Loop notes move to organizers’ OneDrive for non-channel meetings",
-          "detail": "Loop meeting notes for non-channel Teams meetings are stored in the meeting organizer’s OneDrive for Business, establishing consistent ownership. Existing notes remain unchanged, but organizations should review governance and compliance policies for the new storage location.",
-          "product": "Teams",
-          "sourceId": "MC1523076"
-        },
-        {
-          "title": "Weaponizable-file protection guidance specifies default blocked extensions",
-          "detail": "Updated guidance states that protection is enabled by default for all users and can be managed in the Teams admin center or with PowerShell. Microsoft maintains the default blocked-extension list; using a custom list stops automatic updates, although administrators can reset it to the Microsoft default.",
-          "product": "Security and compliance",
-          "sourceId": "doc-2026-12-07-weaponizable-file-protection-in-microsoft-teams-microsoft-teams-01"
-        },
-        {
-          "title": "RSC preapproval guidance defines a Graph PowerShell policy workflow",
-          "detail": "A new page documents how to create, manage, and delete resource-specific consent preapproval policies through Microsoft Graph PowerShell. Policies set the maximum permissions an app can request and apply only when the app is allowed for installation; the workflow requires the listed Graph permissions and Global Administrator privileges for the first connection.",
+          "title": "RSC preapproval guidance defines app permission ceilings",
+          "detail": "The new page describes creating, managing, and deleting preapproval policies through Microsoft Graph PowerShell. Policies define the maximum permissions apps can request and apply only when the app is allowed for installation; the first connection requires the listed Graph permissions and Global Administrator privileges.",
           "product": "Apps",
           "sourceId": "doc-2026-12-02-preapproval-of-rsc-permissions-microsoft-teams-01"
         }
@@ -1341,16 +1377,16 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-07T11:45:24.289Z",
+      "generatedAt": "2026-12-08T20:35:04.405Z",
       "usage": {
-        "inputTokens": 4471,
-        "outputTokens": 3258,
-        "costUsd": 0.004804
+        "inputTokens": 4898,
+        "outputTokens": 5727,
+        "costUsd": 0.007852
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-07T11:45:24.289Z",
+  "generatedAt": "2026-12-08T20:35:04.405Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1499,18 +1535,24 @@
       "outputTokens": 4397,
       "requests": 3,
       "costUsd": 0.006551
+    },
+    "2026-12-08": {
+      "inputTokens": 7540,
+      "outputTokens": 9683,
+      "requests": 3,
+      "costUsd": 0.013128
     }
   },
   "lastRun": {
-    "inputTokens": 6371,
-    "outputTokens": 4397,
+    "inputTokens": 7540,
+    "outputTokens": 9683,
     "requests": 3,
-    "costUsd": 0.006551
+    "costUsd": 0.013128
   },
   "totalUsage": {
-    "inputTokens": 426390,
-    "outputTokens": 479693,
-    "requests": 108,
-    "costUsd": 0.660908
+    "inputTokens": 433930,
+    "outputTokens": 489376,
+    "requests": 111,
+    "costUsd": 0.674036
   }
 }

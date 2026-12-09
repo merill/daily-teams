@@ -1,0 +1,410 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1530957",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-09",
+      "title": "Microsoft Teams: Threads will become the default layout for new channels created with Microsoft Graph",
+      "summary": "Starting late November to December 2026, new Microsoft Teams channels created via Microsoft Graph without a specified layoutType will default to the Threads layout (\"chat\"). Existing channels remain unchanged. To keep the Posts layout, specify \"layoutType\": \"post\" in channel creation requests. Notify developers accordingly.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "developer",
+        "name": "PowerShell and automation",
+        "icon": "/assets/topics/developer.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1530957/",
+      "originalUrl": "https://mc.merill.net/message/MC1530957",
+      "body": "<p>Updated December 8, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and why</b></b></p><p>We're updating the default message layout for new Microsoft Teams channels created through the Microsoft Graph v1.0 Create channel API (<code>POST /v1.0/teams/{team-id}/channels</code>). When a channel creation request doesn't specify the <code>layoutType</code> property, the new channel will use the Threads layout instead of the Posts layout.</p><p>This change applies only to newly created channels. Existing channels won't change.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>General Availability (Worldwide, GCC, GCC High, DoD):</b> Beginning in <b>late November 2026</b> and expected to complete by <b>late December 2026</b> (previously late November)</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Organizations with applications, scripts, or automated provisioning workflows that create Microsoft Teams channels through Microsoft Graph without specifying the <code>layoutType</code> property</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Teams and Microsoft Graph v1.0 Create channel API</li></ul><p><b>What will happen</b></p><ul><li>If <code>layoutType</code> is omitted, new channels will use the Threads layout instead of the Posts layout.</li><li>If <code>\"layoutType\": \"post\"</code> is specified, new channels will use the Posts layout.</li><li>If <code>\"layoutType\": \"chat\"</code> is specified, new channels will use the Threads layout.</li><li>The API value for the Threads layout is <code>\"chat\"</code>, not <code>\"threads\"</code>.</li><li>Existing channels won't change.</li><li>Channel creation requests that explicitly specify a supported layout aren't affected.</li></ul><p><b><b>Action required and recommendations</b></b></p><ul><li>Notify developers and owners of applications or automation that create Teams channels through Microsoft Graph.</li><li>If your organization requires new channels to continue using the Posts layout, update channel creation requests to explicitly include <code>\"layoutType\": \"post\"</code> before rollout begins.</li><li>For third-party solutions, contact the provider to confirm how the solution specifies the channel layout.</li><li>If Threads is your desired layout, no request changes are required to adopt the new default.</li><li>Review and test dependent workflows for compatibility with Threads.</li></ul><p><b>Learn more</b></p><ul><li><a href=\"https://learn.microsoft.com/graph/api/channel-post?view=graph-rest-1.0&amp;tabs=http#example-3-create-a-channel-with-chat-layout-type\" rel=\"noopener noreferrer\">Create channel - Microsoft Graph v1.0 | Microsoft Learn</a></li></ul><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-10-29T23:11:52Z",
+      "endDate": "2027-01-25T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-09T00:13:15.92Z",
+      "version": "2026-12-09T00:13:15.92Z",
+      "eventId": "message-center:MC1530957:2026-12-09T00:13:15.92Z",
+      "firstSeenAt": "2026-12-09T15:04:12.890Z"
+    },
+    {
+      "id": "MC1584671",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-08",
+      "title": "New inline experience to rewrite and adjust your messages with Copilot in Teams",
+      "summary": "Microsoft Teams introduces \"Write with Copilot,\" an inline feature allowing users to rewrite and adjust message tone and length directly in the compose box. Rolling out worldwide from mid-December to late December 2026 for Microsoft 365 Copilot license holders, no action or compliance concerns required.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1584671/",
+      "originalUrl": "https://mc.merill.net/message/MC1584671",
+      "body": "<p><b><b>What and Why:</b></b></p><p>We're introducing Write with Copilot, a new inline experience in Microsoft Teams chats and channels. Users can rewrite their messages and adjust tone and length with Copilot directly in the compose box. This new inline experience elevates natural language, so users can tell Copilot how they want to adjust their draft.</p><p><b><b>Rollout Schedule:</b></b></p><p>Public Preview (Worldwide): We will begin rolling out in mid-December and expect to complete by mid-December 2026.</p><p>General Availability (Worldwide): We will begin rolling out in mid-December 2026 and expect to complete by late-December 2026.</p><p><b><b>Impact on Your Organization:</b></b></p><p>Users with a Microsoft 365 Copilot license will see the new inline experience when they select Write with Copilot in the compose box. What happens next depends on how long the message is:</p><ul><li><b>More than 100 characters:</b> Copilot automatically rewrites the message. The new version appears in the compose box, where users can refine it further.</li><li><b>Fewer than 100 characters:</b> Users choose how they want to refine their message, such as making it sound casual or professional.</li></ul><p></p><p></p><p></p><p><b><b>Action Required/Recommendations:</b></b></p><p>No additional action needed.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "New feature",
+        "User impact"
+      ],
+      "startDate": "2026-12-08T23:34:10Z",
+      "endDate": "2027-02-07T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-08T23:35:09.72Z",
+      "version": "2026-12-08T23:35:09.72Z",
+      "eventId": "message-center:MC1584671:2026-12-08T23:35:09.72Z",
+      "firstSeenAt": "2026-12-09T15:04:12.890Z"
+    },
+    {
+      "id": "MC1584670",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-08",
+      "title": "Microsoft Teams: AI-based Voice Phishing Detection for external calls can alert you to potential scams",
+      "summary": "Microsoft Teams will introduce AI-based Voice Phishing Detection for inbound one-to-one external VoIP calls, alerting users to potential scams via visual or audio warnings. This feature, off by default, helps reduce social-engineering risks and requires admin activation starting December 2026 (targeted release).",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1584670/",
+      "originalUrl": "https://mc.merill.net/message/MC1584670",
+      "body": "<p><b>Introduction</b></p><p>Voice Phishing Detection can help users identify suspected social-engineering attempts by people outside their organization during inbound one-to-one Teams VoIP calls. When an admin enables the feature, AI checks the call transcript for signs that the caller may be trying to trick the recipient into sharing sensitive information. If a suspected attempt is detected, the recipient receives a warning that prompts them to assess whether it's safe to continue the call.</p><p></p><p><b>When this will happen:</b></p><p>General Availability (Worldwide): We will begin rolling out on early February 2027 and expect to complete by mid February 2027.</p><p>Targeted Release (Worldwide): We will begin rolling out on mid December 2026 and expect to complete by late December 2026.</p><p></p><p><b>How this will affect your organization:</b></p><p>This feature can help organizations reduce the risk of sensitive information being disclosed through social engineering during calls with external callers.</p><p><i>Who is affected</i></p><p>Users who receive one-to-one Teams VoIP calls from people outside their organization, when the feature has been enabled by an admin.</p><p><i>What will happen</i></p><ul><li>When a user in your organization receives a one-to-one VoIP call from someone outside your organization, AI evaluates the transcript from the beginning of the call.</li><li>The AI checks the transcript for signs of suspected social-engineering attempts.</li><li>If a suspected attempt is detected, the recipient receives a warning: a visual banner, an audio alert, or both, depending on how the admin has configured the setting.</li><li>The warning is informational only. It does not end or restrict the call. It gives the recipient relevant security information so they can decide whether to continue the conversation or end the call.</li></ul><p></p><p><b>What you need to do to prepare:</b></p><p>This feature is <b>off by default</b>. To enable it, configure the VoicePhishingDetection setting in the Teams admin center.</p><ul><li>You can choose whether recipients are warned with a visual banner, an audio alert, or both.</li><li>If the setting remains off, inbound one-to-one VoIP calls will not be evaluated for suspected social-engineering attempts.</li><li>Audit log note: Between November 9 and November 13, 2026, your audit records may show the VoicePhishingDetection setting changing from BannerAndAudio to None, even if no admin in your organization changed it. Microsoft made this change to prepare for the opt-in experience, and it is expected. No action is needed.</li></ul><p>If you enable this feature, we recommend that you:</p><ul><li>Tell users that they may receive warnings about suspected social-engineering attempts during calls from external callers.</li><li>Help users understand what the warning means and how to respond.</li></ul>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "New feature",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-08T23:33:02Z",
+      "endDate": "2027-03-17T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-08T23:33:24.72Z",
+      "version": "2026-12-08T23:33:24.72Z",
+      "eventId": "message-center:MC1584670:2026-12-08T23:33:24.72Z",
+      "firstSeenAt": "2026-12-09T15:04:12.890Z"
+    },
+    {
+      "id": "MC1584666",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-08",
+      "title": "Microsoft Teams: Interpreter Agent for events",
+      "summary": "Microsoft Teams introduces Interpreter Agent for Events, providing real-time AI audio interpretation in up to 10 languages for town halls and webinars. Rolling out from February to April 2027, it allows organizers to enable interpretation pre-event, with attendees selecting languages and audio balance during events. Admin controls exist, and no voice data is stored.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1584666/",
+      "originalUrl": "https://mc.merill.net/message/MC1584666",
+      "body": "<p><b><b>What and why</b></b></p><p>Interpreter Agent for Events brings real-time, AI-powered audio interpretation to Microsoft Teams town halls and webinars, helping global audiences follow events in their preferred language. Organizers can configure supported languages for an event, giving attendees a more natural multilingual experience beyond translated captions.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>Frontier: </b>Rollout will begin in <b>late February 2027</b> and is expected to complete by <b>late March 2027</b></li><li><b>General Availability (Worldwide):</b> Rollout will begin in <b>late March 2027</b> and is expected to complete by <b>late April 2027</b></li></ul><p><i>Note: These rollout schedules are subject to change. We will update this post with the latest rollout schedules if they change.</i></p><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Organizations that use Microsoft Teams town halls and webinars and have a Microsoft Copilot license</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Teams town halls and webinars</li></ul><p><i>What will happen</i></p><ul><li>Organizers can turn on Interpreter and select up to 10 languages in event options when scheduling or any time before the event starts.</li><li>Languages cannot be added or removed after the event starts.</li><li>Interpreter runs for the entire event, including for attendees who join late or rewind.</li><li>Attendees can turn on Interpreter during an event and select a language. The first time, Interpreter defaults to the user's preferred language in Teams. After that, it remembers the last language selected.</li><li>Each attendee can adjust the balance between original and interpreted audio.</li><li>Turning on Interpreter does not disrupt the event for other attendees.</li><li>In town halls, everyone in the event is notified only when a presenter or someone in the event group turns on Interpreter, or when an attendee using Interpreter is brought on stage.</li><li>In webinars and breakout rooms, everyone is notified whenever a participant turns on Interpreter, as they are in meetings today. If an attendee moves to a breakout room, their Interpreter setting moves with them.</li><li>Supported languages are Chinese (Mandarin), Chinese (Traditional), English, French, German, Italian, Japanese, Korean, Portuguese, and Spanish.</li><li>Voice options are <b><i>Simulate my voice</i></b>, which is the default, and <b><i>Automated voice</i></b>.</li><li>Voice samples and biometric data are never stored. Original audio is analyzed in real time and is not retained.</li><li>Interpretation is simultaneous and may introduce a short delay.</li><li>Events use the existing Interpreter admin controls. There is no new policy.</li><li>Interpreter is on by default. Admins can use PowerShell to control whether people in their organization can use Interpreter and to configure the default voice option.</li></ul><p><b><b>Action required and recommendations</b></b></p><p>Review your organization's Interpreter settings and prepare event organizers and support teams for this change:</p><ul><li>Confirm that Interpreter is configured as intended for your organization. It is enabled by default.</li><li>Review the preferred default voice option for your organization.</li><li>Inform event organizers and production teams that interpretation languages must be selected before an event starts.</li><li>Communicate this change to your helpdesk and support teams.</li><li>Update internal documentation, including event production runbooks, as appropriate.</li></ul><p><b><b>Learn more</b></b></p><ul><li><a href=\"https://learn.microsoft.com/microsoftteams/interpreter-agent-teams\" rel=\"noopener noreferrer\">Manage Interpreter agent for your organization - Microsoft Teams | Microsoft Learn</a></li></ul><p><b><b>Compliance considerations</b></b></p><table><tbody><tr><td>Question</td><td>Answer</td></tr><tr><td>Does the change alter how existing customer data is processed?</td><td>Yes. Original audio is analyzed in real time and is not retained. Voice samples and biometric data are never stored.</td></tr><tr><td>Does the change include an admin control?</td><td>Yes. The existing Interpreter admin controls can control availability and default voice behavior.</td></tr><tr><td>Does the change allow a user to enable and disable the feature themselves?</td><td>Yes. Attendees can turn Interpreter on during an event and select their language and audio balance.</td></tr></tbody></table>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "New feature",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-08T23:29:49Z",
+      "endDate": "2027-05-28T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-08T23:29:50.93Z",
+      "version": "2026-12-08T23:29:50.93Z",
+      "eventId": "message-center:MC1584666:2026-12-08T23:29:50.93Z",
+      "firstSeenAt": "2026-12-09T15:04:12.890Z"
+    },
+    {
+      "id": "MC1506734",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-08",
+      "title": "Microsoft Teams: Video sharing from OneDrive in Teams events",
+      "summary": "Microsoft Teams will enable organizers and producers to share videos directly from OneDrive during large-scale Teams events using \"Manage what attendees see,\" improving video quality and simplifying production. Rollout starts mid-November 2026, with no action required but recommendations to inform users and update event guidance.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Major update",
+      "url": "/message-center/MC1506734/",
+      "originalUrl": "https://mc.merill.net/message/MC1506734",
+      "body": "<p>Updated December 8, 2026: We have updated the timeline and content. If you are a tenant in a GCCH or DoD environment, you can safely ignore this message as you are not impacted. Thank you for your patience.&nbsp;</p><p><b><b>What and why</b></b></p><p>Microsoft Teams will soon support sharing video directly from OneDrive during Teams events that are optimized for scale (previously called town halls). Organizers and producers using <i>Manage what attendees see</i> can load videos from OneDrive and present them on stage without screen sharing a local media player or embedding videos in PowerPoint. This improvement provides smoother, higher-quality video playback for attendees and simplifies event production through built-in video playback controls.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>Targeted Release (Worldwide):</b> Rollout will begin in mid-November 2026 (previously early November) and end in early December 2026.</li><li><b>General Availability (Worldwide, GCC):</b> Rollout will begin in early December 2026 and is expected to complete by end December 2026 (previously early December).</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Teams event organizers and producers using events configured with <i>Manage what attendees see</i>.</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Teams</li><li>OneDrive</li><li>Teams events</li></ul><p><i>What will happen</i></p><ul><li>Organizers and producers will be able to select and share videos stored in OneDrive directly within Teams events configured with <i>Manage what attendees see and</i> will have access to built-in controls to start and pause video playback during events.</li><li>Videos can be presented on stage without screen sharing a local media player or embedding videos into a PowerPoint presentation.</li><li>Attendees will experience smoother and higher-quality video playback.</li></ul><p><b><b>Action required and recommendations</b></b></p><p>No action is required. We recommend that you:</p><ul><li>Inform Teams event organizers and producers that they can share videos directly from OneDrive in Teams events configured with <i>Manage what attendees see</i>.</li><li>Ensure that organizers and producers store videos in OneDrive with the appropriate permissions before using them in events.</li><li>Review and update internal event production guidance that recommends screen sharing locally played videos or embedding videos in PowerPoint.</li></ul><p><b><b>Learn more</b></b></p><p>We will update this post with new documentation.</p><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "Feature update",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-10-13T22:14:57Z",
+      "endDate": "2027-02-01T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-08T18:07:06.963Z",
+      "version": "2026-12-08T18:07:06.963Z",
+      "eventId": "message-center:MC1506734:2026-12-08T18:07:06.963Z",
+      "firstSeenAt": "2026-12-09T15:04:12.890Z"
+    },
+    {
+      "id": "MC1565967",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-08",
+      "title": "New VDI solution for Omnissa on Mac",
+      "summary": "A new VDI optimization for Omnissa on Mac, using a SlimCore-based media engine, will roll out globally from early February 2027. It improves Teams' quality, reliability, and performance. Upgrade Horizon Client (2609.1+) and Teams (26304.1207.5384.858+) to benefit. No compliance issues noted.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1565967/",
+      "originalUrl": "https://mc.merill.net/message/MC1565967",
+      "body": "<p>Updated December 8, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and Why:</b></b></p><p>New VDI optimization for Omnissa on Mac. This feature allows Mac endpoints to optimize Microsoft Teams in VDI environments with the new SlimCore-based media engine, providing an expanded feature set and multiple improvements in quality, reliability and performance.</p><p><b><b>Rollout Schedule:</b></b></p><p>Global: We will begin rolling out on early February 2027 (previously early December 2026) and expect to complete by early February 2027.</p><p><b><b>Impact on Your Organization:</b></b></p><p>With this release, a new media engine delivers a better user experience that is aligned with the rich feature set and performance native Mac Teams users have.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>Upgrade your Horizon Client for Mac to an upcoming release (2609.1 or higher). Upgrade Teams to 26304.1207.5384.858 or higher.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-11-23T22:46:30Z",
+      "endDate": "2027-03-10T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-08T18:03:03.28Z",
+      "version": "2026-12-08T18:03:03.28Z",
+      "eventId": "message-center:MC1565967:2026-12-08T18:03:03.28Z",
+      "firstSeenAt": "2026-12-09T15:04:12.890Z"
+    },
+    {
+      "id": "MC1532253",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-08",
+      "title": "Enhanced Copilot and AI controls for meetings",
+      "summary": "Microsoft Teams is replacing the Copilot meeting policy with two policies—MeetingAI and TranscriptionWithMeetingAI—for clearer control of AI and transcription in meetings. New meeting options offer granular management of AI use. Rollout begins December 2026; existing settings will be automatically mapped with no admin action required.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1532253/",
+      "originalUrl": "https://mc.merill.net/message/MC1532253",
+      "body": "<p>Updated November 19, 2026: We have updated the content. Thank you for your patience.&nbsp;</p><p><b>What and Why:</b></p><p>Microsoft Teams is updating how administrators and meeting organizers configure AI for Teams meetings. The existing Copilot meeting policy is being replaced by two more specific policies:</p><ul><li><b>MeetingAI</b> - controls whether Copilot, Facilitator, Intelligent Recap, and other AI features are available in meetings.</li><li><b>TranscriptionWithMeetingAI</b> - controls whether transcription starts automatically when meeting AI is turned on.</li></ul><p>This gives administrators clearer, more predictable control over whether AI is available and whether it requires (or works without) transcription, including the ability to enforce Copilot off. Organizers also gain more visibility into, and in some cases control over, these settings directly from the meeting options.</p><p>Meeting options are also being updated to make AI controls easier to understand and to provide more granular control over who can enable, manage, and use AI capabilities, including a new who can manage option that replaces the existing Allow Copilot and Facilitator meeting option:</p><ul><li><b>Who can manage AI</b> - replaces the existing Allow Copilot and Facilitator option and determines who can turn Copilot and other AI features on or off during a meeting. If an admin turns Meeting AI off, this option is set to No one.</li><li><b>Who can use AI</b> - provides more granular control over which meeting participants can use Copilot and other AI capabilities.</li><li><b>Start Transcription with AI</b> - lets organizers choose whether transcription starts with AI. Administrators can also control this option through Teams admin center.</li><li><b>Intelligent Recap controls</b> - lets organizers decide whether an Intelligent Recap is created when Copilot is turned on, including for meetings where a transcript is not created.</li></ul><p></p><p><b>Rollout Schedule:</b></p><p>Public Preview (Worldwide): We will begin rolling out in early December 2026 (previously mid-November) and expect to complete by mid-December 2026 (previously early December).</p><p>General Availability (Worldwide): We will begin rolling out in early January 2027 (previously late November 2026) and expect to complete by mid-January 2027 (previously early December 2026).</p><p></p><p><b>Impact on Your Organization:</b></p><p>Today, the Copilot policy combines whether AI is available in a meeting with whether a saved transcript is required. After this update, these behaviors are represented by two separate settings:</p><ul><li>Allow AI in meetings: On / Off, but organizers can change / Off, and organizers cannot change</li><li>Start transcription when AI is turned on: On, but organizers can change / On, and organizers cannot change / Off</li></ul><p>To keep the experience predictable and avoid invalid combinations: if MeetingAI is set to enforced off, transcription will also be turned off; if transcription is then turned back on, MeetingAI will no longer be enforced off.</p><p>In PowerShell, administrators will use <code>MeetingAI</code> and <code>TranscriptionWithMeetingAI</code> instead of the existing Copilot policy. Once the new controls are enabled, the Copilot policy can no longer be updated directly - attempts will return guidance to use the new policies.</p><p>What happens to existing configurations: Microsoft will perform a one-time update mapping each existing Copilot value to the corresponding <code>MeetingAI</code> and <code>TranscriptionWithMeetingAI</code> values, preserving the current effective behavior for your organization. Administrators do not need to recreate their policies. Examples include:</p><table><tbody><tr><td><b>Existing configuration</b></td><td><b>MeetingAI</b></td><td><b>TranscriptionWithMeetingAI</b></td></tr><tr><td>Copilot is on and uses a saved transcript by default</td><td>On</td><td>On, but organizers can change</td></tr><tr><td>Copilot is on and a saved transcript is required</td><td>On</td><td>On, and organizers cannot change</td></tr><tr><td>Copilot is available without transcription</td><td>On</td><td>Off</td></tr><tr><td>Copilot is off, but organizers can enable it</td><td>Off, but organizers can change</td><td>Based on the existing transcription configuration</td></tr><tr><td>Copilot is enforced off</td><td>Off, and organizers cannot change</td><td>Off</td></tr></tbody></table><p>The <code>Transcription</code> policy remains available and continues to control whether transcription is allowed. The new <code>TranscriptionWithMeetingAI</code> policy controls whether transcription starts when meeting AI is turned on.</p><p>The new settings will appear in the Teams admin center meeting policy under <b>Recording and transcription</b> and <b>Copilot and other AI:</b></p><p><i>Screenshot 1 - Teams Admin Center: Meeting Policies</i></p><p></p><p><i>Screenshot 2 - Meeting options: Recording &amp; Transcription&nbsp;</i></p><p></p><p><i>Screenshot 3 - Meeting options: Copilot and other AI</i></p><p></p><p><i>Screenshot 4 - Teams Admin Center: Meeting Templates</i></p><p></p><p>These screenshots show the new <b>Start transcription when AI is turned on</b> control and <b>Allow AI in all meetings</b> control, including the Teams Admin Center options administrators can use to set defaults or prevent organizers from changing the configured behavior.</p><p></p><p><b>Action Required/Recommendations:</b></p><p>No admin action is required to migrate existing configurations. Before rollout, we recommend admins:</p><ul><li>Review any automation or scripts that read or update the Copilot meeting policy, and update them to use MeetingAI and TranscriptionWithMeetingAI.</li><li>Review custom tooling, runbooks, or documentation referencing the Copilot policy.</li><li>Inform Teams administrators that existing behavior will now be represented by two settings in Teams admin center.</li><li>Confirm the mapped configuration reflects intended behavior once the new controls are available.</li></ul><p>If you do not use PowerShell or custom automation to manage Teams meeting policies, no action is required. Existing configurations will be mapped automatically.</p><p></p><p><b>Compliance considerations:</b></p><p>This change affects administrative controls over AI and transcription availability in meetings but does not alter how existing customer data is processed or stored. Review AI and transcription governance policies for your organization as appropriate.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "Feature update",
+        "Admin impact"
+      ],
+      "startDate": "2026-10-30T22:07:08Z",
+      "endDate": "2027-02-22T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-08T17:58:33.563Z",
+      "version": "2026-12-08T17:58:33.563Z",
+      "eventId": "message-center:MC1532253:2026-12-08T17:58:33.563Z",
+      "firstSeenAt": "2026-12-09T15:04:12.890Z"
+    },
+    {
+      "id": "MC1528014",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-08",
+      "title": "Microsoft Teams: Two presenters can share their screens or windows simultaneously in meetings",
+      "summary": "Starting February 2027, Microsoft Teams will allow two presenters to share screens simultaneously in meetings, enhancing collaboration. This feature is enabled by default, with admin controls and meeting options to manage sharing. No compliance issues identified; organizations should review policies and inform users accordingly.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1528014/",
+      "originalUrl": "https://mc.merill.net/message/MC1528014",
+      "body": "<p>Updated December 8, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and Why:</b></b></p><p>Two presenters can share a screen or window at the same time in a Teams meeting. Participants can see both shared content streams simultaneously, making it easier to compare and discuss content from different presenters. This message is associated with Microsoft 365 Roadmap ID 80239.</p><p><b><b>Rollout Schedule:</b></b></p><p>General Availability (Worldwide): We will begin rolling out in February 2027 (previously early December 2026) and expect to complete February 2027 (previously mid-December 2026).</p><p><b><b>Impact on Your Organization:</b></b></p><p>This capability will be enabled for all meetings by default, allowing a second presenter to start sharing without requiring the first presenter to stop.</p><p>When enabled, participants can see both shared content streams at the same time, creating a more seamless experience for scenarios such as comparing documents, presenting complementary information, or collaborating across multiple sources.</p><p>Meeting organizers will also have a meeting option to control whether multiple presenters can share simultaneously in an individual meeting.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>Organizations will have tenant-level admin control to determine whether simultaneous sharing is available to their users. Review your organization's sharing policies and inform users and support teams about the new experience.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-10-27T23:27:15Z",
+      "endDate": "2027-03-29T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-08T17:56:59.207Z",
+      "version": "2026-12-08T17:56:59.207Z",
+      "eventId": "message-center:MC1528014:2026-12-08T17:56:59.207Z",
+      "firstSeenAt": "2026-12-09T15:04:12.890Z"
+    },
+    {
+      "id": "MC1429018",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-08",
+      "title": "Microsoft Teams: Meeting memory file generation",
+      "summary": "Microsoft Teams will generate AI meeting memory files to capture key meeting insights, enhancing Microsoft 365 Copilot and Facilitator responses while ensuring privacy. Rollout starts February 2027 with admin controls available four weeks prior. Files are stored securely in SharePoint, governed by retention policies, and accessible only to meeting participants.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Major update",
+      "url": "/message-center/MC1429018/",
+      "originalUrl": "https://mc.merill.net/message/MC1429018",
+      "body": "<p>Updated December 8, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and Why</b></b></p><p>Microsoft Teams is introducing AI generated meeting memory files that capture key insights from meetings (formerly archive files). These files help Microsoft 365 Copilot and Facilitator deliver more accurate context aware responses while maintaining strong privacy controls by not storing raw meeting content. This capability supports enterprise ready AI by improving knowledge grounding while keeping data secure and manageable.</p><p>This message is associated with Microsoft 365 Roadmap ID <a href=\"https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=558933\" rel=\"noopener noreferrer\">558933</a>.</p><p><b><b>Rollout Schedule</b></b></p><ul><li><b>Public Preview:</b> Beginning<b> early February 2027 </b>(previously early January) and expected to complete<b> mid-February 2027 </b>(previously mid-January)</li><li><b>General Availability (Worldwide): </b>Beginning<b> mid-February 2027 </b>(previously mid-January) and expected to complete <b>late February 2027</b> (previously late January)</li></ul><p>Teams admin center controls for this feature will be available approximately four weeks before memory file generation begins. The dates above reflect when admin controls become available.</p><p><b><b>Impact on Your Organization:</b></b></p><p><i>Who is affected</i></p><ul><li>Microsoft Teams administrators</li><li>Users with Microsoft 365 Copilot or Facilitator capabilities enabled</li></ul><p><i>Platforms/Services</i></p><ul><li>Microsoft Teams</li><li>Microsoft 365 Copilot</li><li>SharePoint Embedded</li></ul><p><i>What will happen</i></p><ul><li>AI meeting memory files (.meeting files) will be generated for meetings where Intelligent Recap is turned on. The feature is enabled by default in your organization.</li><li>Memory files are stored in a tenant-owned SharePoint Embedded container, not in user storage. You can control the default expiration time for these files within your organization.</li><li>Users cannot directly view or access memory files.</li><li>When the feature is released, Facilitator will use the memory to answer questions about meetings and responses include citations linking to meeting recaps or invites. In the future, Copilot will also use the memory to answer questions about meetings.&nbsp;</li><li>Memory files cannot be modified, renamed, or moved.</li><li>All content in memory files is AI-generated. No raw transcript snippets are stored.</li><li>Memory generation requires all of the following:<ul><li>Meeting memory is enabled for your organization.</li><li>Intelligent Recap is enabled for the meeting.</li></ul></li><li>Memory files are not created for:<ul><li>Meetings with sensitivity labels that include encryption</li><li>End-to-end encrypted meetings</li><li>Meetings with restricted copying or forwarding</li></ul></li><li>Access and data protection:<ul><li>Only users with access to the meeting can receive responses grounded in its memory and AI tools do not surface insights to users who do not have meeting access.</li><li>Memory knowledge is only shared with users who are in the same tenant as the meeting organizer.</li></ul></li></ul><p><b><b>Action Required / Recommendations</b></b></p><p>No immediate action is required. However, administrators should review configuration settings and consider organizational policy alignment.</p><p>Admins can enable or disable this feature in the <i>Teams admin center</i>.</p><p>Recommended actions:</p><ul><li>Review the AI archive setting in Teams admin center before rollout. Setting path: <b><i>Meeting Policies &gt; Meeting Memory\"</i></b>.</li><li>Evaluate the default expiration period, which is set to five years (1,825 days), and adjust retention settings as needed to align with compliance policies.</li><li>Communicate this capability to helpdesk teams and compliance stakeholders.</li><li>Monitor availability of the memory setting in <i>Teams admin center</i> and review or update settings when they become available. Memory file generation will begin 4 weeks after the setting is released to your organization.</li></ul><p><b>Learn more: </b><a href=\"https://learn.microsoft.com/microsoftteams/ai-archive-teams-meetings?branch=main\" rel=\"noopener noreferrer\">AI Archives for Microsoft Teams Meetings | Microsoft Teams | Microsoft Learn</a><b>&nbsp;</b></p><p><b><b>Compliance considerations</b></b></p><table><tbody><tr><td>Question</td><td>Answer</td></tr><tr><td>Does the change store new customer data, and if so, where, and is the data cached or permanently stored?</td><td>Yes. The change introduces AI-generated meeting memory files that are stored in a tenant-owned SharePoint Embedded container and retained according to a configurable retention period.</td></tr><tr><td>Does the change alter how existing customer data is processed, stored, or accessed?</td><td>Yes. Meeting transcripts and metadata are processed into structured AI memory files that enable downstream AI systems such as Copilot and Facilitator to reason over meeting content.</td></tr><tr><td>Does the change introduce or significantly modify AI or machine learning capabilities that interact with or provide access to customer data?</td><td>Yes. Copilot and Facilitator use AI meeting memory files to generate context-aware responses grounded in prior meeting content.</td></tr><tr><td>Does the change provide users any new way of interacting with generative AI?</td><td>Yes. Users can interact with Copilot and Facilitator, which leverage meeting memory&nbsp;&nbsp;data to answer questions and provide insights about meetings.</td></tr><tr><td>Does the change modify retention policies, holds, or deletion workflows?</td><td>Yes. AI meeting memory files are governed by a default retention period of five years and are automatically deleted upon expiration.</td></tr><tr><td>Does the change include an admin control, and can it be controlled through Entra ID group membership?</td><td>Yes. Administrators can enable or disable AI meeting memory generation and configure retention settings in the Teams Admin Center.</td></tr></tbody></table>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-07-15T21:27:20Z",
+      "endDate": "2027-03-29T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-08T17:28:06.47Z",
+      "version": "2026-12-08T17:28:06.47Z",
+      "eventId": "message-center:MC1429018:2026-12-08T17:28:06.47Z",
+      "firstSeenAt": "2026-12-09T15:04:12.890Z"
+    },
+    {
+      "id": "MC1009930",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-08",
+      "title": "Microsoft Teams: Distinguish invites among Attendee, Presenter, and Co-organizer emails",
+      "summary": "Microsoft Teams will send separate event invites based on participant roles (Attendee, Presenter, Co-organizer). Organizers receive role-specific emails, enabling distinct invites for town hall attendees. Rollout begins February 2027 with no admin action needed; user notification and documentation updates are recommended.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1009930/",
+      "originalUrl": "https://mc.merill.net/message/MC1009930",
+      "body": "<p>Updated December 8, 2026: We have updated the timeline. Thank you for your patience.</p><p>Microsoft Teams Events invite emails will be separated based on the role of the participant. Event organizers will get an email explaining the specific roles of participants in the event. Similarly, each presenter will get a separate calendar invite, allowing the organizers of town halls to maintain separate invites for attendees.</p><p></p><p>This message is associated with Microsoft 365 Roadmap ID <a href=\"https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=476488\" rel=\"noopener noreferrer\">476488</a>.</p><p><b>When this will happen:</b></p><p>Public Preview: We will begin rolling out early February 2027 (previously early January) and expect to complete by mid-February 2027 (previously mid-January)</p><p>General Availability (Worldwide, GCC, GCC High): We will begin rolling out mid-February 2027 (previously mid-January) and expect to complete by late February 2027 (previously late January)</p><p><b>How this will affect your organization:</b></p><p>This feature update allows the organizers of town halls to maintain separate invites for attendees.</p><p><b>What you need to do to prepare:</b></p><p>This rollout will happen automatically with no admin action required. You may want to notify your users about this change and update any relevant documentation as appropriate.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "Feature update",
+        "User impact"
+      ],
+      "startDate": "2025-02-19T00:45:30Z",
+      "endDate": "2027-03-29T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-08T17:24:20.497Z",
+      "version": "2026-12-08T17:24:20.497Z",
+      "eventId": "message-center:MC1009930:2026-12-08T17:24:20.497Z",
+      "firstSeenAt": "2026-12-09T15:04:12.890Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 0,
+    "totalFiles": 0,
+    "authors": []
+  },
+  "englishSummary": {
+    "overview": "No substantive Microsoft Teams documentation changes were detected for this report.",
+    "groups": [],
+    "highlights": [],
+    "generatedBy": "fallback"
+  }
+}

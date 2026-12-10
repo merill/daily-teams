@@ -1019,25 +1019,37 @@
       }
     },
     "2026-12-09": {
-      "headline": "New Graph-created Teams channels will default to Threads without an explicit layout setting",
-      "overview": "Microsoft is changing the default layout for new Teams channels created through Microsoft Graph during late November–December 2026. Requests that omit layoutType will create Threads-layout channels (\"chat\"), while existing channels remain unchanged.",
-      "adminImpact": "Notify developers who create channels through Graph and review automation that expects Posts. To preserve the Posts layout, creation requests must explicitly set \"layoutType\": \"post\"; existing channels require no change.",
+      "headline": "Teams will split meeting AI controls while Graph channels default to Threads",
+      "overview": "Three Teams Message Center notices cover a policy redesign for meeting AI, a behavior change for Graph-created channels, and a PowerPoint Live presentation improvement. The AI policy and Graph default changes have the clearest administrator and developer implications.",
+      "adminImpact": "Review custom automation tied to the existing Copilot meeting policy before the mid-January 2027 rollout; Microsoft says settings will migrate automatically, with action needed only for custom automation. Developers creating channels through Microsoft Graph must specify \"layoutType\": \"post\" to retain the Posts layout. No administrator action is required for the PowerPoint Live refresh capability.",
       "keyChanges": [
         {
-          "title": "Graph channel creation adopts Threads by default",
-          "detail": "New Teams channels created via Microsoft Graph without a specified layoutType will use the Threads layout (\"chat\"). Developers can retain the Posts layout by adding \"layoutType\": \"post\" to channel-creation requests. The change affects new channels only; existing channels are unchanged.",
+          "title": "Meeting AI control moves to two policies",
+          "detail": "Teams will replace the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI, separating control of meeting AI features from transcription with meeting AI. Rollout begins in mid-January 2027, and existing settings will migrate automatically.",
+          "product": "Teams",
+          "sourceId": "MC1532253"
+        },
+        {
+          "title": "Graph-created channels will default to Threads",
+          "detail": "New Teams channels created through Microsoft Graph without a specified layoutType will use the Threads layout (\"chat\") starting in the late-November-to-December 2026 window. Existing channels are unchanged; requests must set \"layoutType\": \"post\" to preserve the Posts layout.",
           "product": "Teams",
           "sourceId": "MC1530957"
+        },
+        {
+          "title": "PowerPoint Live can refresh a shared deck in place",
+          "detail": "Presenters can now refresh a shared PowerPoint Live deck during a meeting to show saved changes without restarting the presentation or moving from the current slide. Rollout is scheduled from late December 2026 into early January 2027, with no administrator action required.",
+          "product": "Teams",
+          "sourceId": "MC1585921"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-09T15:04:13.044Z",
+      "generatedAt": "2026-12-10T08:53:48.786Z",
       "usage": {
-        "inputTokens": 1013,
-        "outputTokens": 606,
-        "costUsd": 0.00093
+        "inputTokens": 1255,
+        "outputTokens": 899,
+        "costUsd": 0.00133
       }
     }
   },
@@ -1273,49 +1285,49 @@
       }
     },
     "2026-12-07": {
-      "headline": "Teams splits meeting AI controls as bot reports and voice-phishing alerts roll out",
-      "overview": "The week’s clearest administrator changes are a policy redesign for meeting AI, new monitoring for external meeting bots, and an opt-in AI defense for external calls. Teams also changes the default layout for channels created through Microsoft Graph, while security guidance clarifies default weaponizable-file protection and custom blocked-extension behavior.",
-      "adminImpact": "No migration is required for the meeting AI policy split because existing settings will be mapped automatically. Organizations that want Voice Phishing Detection must activate it; it is off by default. Developers should set layoutType to post to preserve the Posts layout for new Graph-created channels. Administrators can verify the default-enabled file protection setting and whether custom extension lists are intended, since custom lists stop automatic Microsoft list updates.",
+      "headline": "Teams splits meeting AI controls as bot monitoring and voice-phishing alerts expand",
+      "overview": "Teams is moving meeting AI governance from one Copilot meeting policy to MeetingAI and TranscriptionWithMeetingAI, while new external-bot reports and enhanced audit logs add Admin Center visibility in January 2027. A targeted-release Voice Phishing Detection feature for inbound one-to-one external VoIP calls is off by default and requires admin activation. February’s AI meeting memory files will be stored in SharePoint under retention policies, and Microsoft Graph channel creation will default to Threads when layoutType is omitted. Separately, updated security guidance says weaponizable file protection is enabled by default for all users and explains how custom blocked-extension lists behave.",
+      "adminImpact": "Check custom automation that references the current Copilot meeting policy; Microsoft says existing settings migrate automatically, with action mainly needed where custom automation is involved. Decide whether to activate Voice Phishing Detection, and include meeting memory files in SharePoint retention and participant-access governance. Tell Graph developers to send layoutType:'post' wherever new channels must use Posts. For weaponizable file protection, confirm that the default or custom extension list matches organizational requirements; custom lists stop automatic updates until reset to the default. Use the forthcoming bot reports and audit logs for external meeting investigations.",
       "keyChanges": [
         {
-          "title": "Meeting AI control moves from one policy to two",
-          "detail": "Teams is replacing the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI. New meeting options provide more granular control of AI use; rollout begins in December 2026, and existing settings are automatically mapped, so no admin migration is required.",
-          "product": "Teams",
+          "title": "Meeting AI policy is replaced by two controls",
+          "detail": "Beginning mid-January 2027, Teams will replace the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI, providing separate control over meeting AI features and transcription. Existing settings migrate automatically; Microsoft identifies custom automation as the main reason administrators may need to act.",
+          "product": "Teams — Copilot and meeting AI",
           "sourceId": "MC1532253"
         },
         {
-          "title": "External meeting bots gain reports and enhanced audit trails",
-          "detail": "New admin reports and enhanced audit logs will show external bot detection, access outcomes, and activity trends, giving security and compliance teams visibility into bot participation in meetings. Rollout begins in January 2027.",
-          "product": "Teams",
+          "title": "External meeting-bot reports add detection and access evidence",
+          "detail": "New Teams admin reports and enhanced audit logs, rolling out in January 2027, will show external-bot detection results, access outcomes, and activity trends. The capability is intended to support security, compliance, and governance investigations.",
+          "product": "Teams — Admin Center reports and audit logs",
           "sourceId": "MC1583198"
         },
         {
-          "title": "Voice Phishing Detection is off by default for external calls",
-          "detail": "AI-based detection for inbound one-to-one external VoIP calls can trigger visual or audio warnings about potential scams. The capability is off by default and requires administrator activation beginning in December 2026 for targeted release.",
-          "product": "Teams",
+          "title": "Voice Phishing Detection requires administrator activation",
+          "detail": "For inbound one-to-one external VoIP calls, Teams will use AI to flag potential scams with visual or audio warnings. The targeted-release rollout starts in December 2026; the feature is off by default and requires admin activation.",
+          "product": "Teams — external calling",
           "sourceId": "MC1584670"
         },
         {
-          "title": "Graph-created channels default to the Threads layout",
-          "detail": "New channels created through Microsoft Graph without a specified layoutType will use Threads, identified as chat, instead of Posts. Existing channels are unchanged; developers must set layoutType to post to retain the Posts layout.",
-          "product": "Teams",
-          "sourceId": "MC1530957"
+          "title": "Meeting memory files add SharePoint-backed AI context",
+          "detail": "Starting in February 2027, Teams will generate AI meeting memory files to improve Microsoft 365 Copilot and Facilitator responses. Admin controls are available four weeks earlier; files are stored in SharePoint, governed by retention policies, and accessible only to meeting participants.",
+          "product": "Teams — meeting memory",
+          "sourceId": "MC1429018"
         },
         {
-          "title": "Weaponizable-file protection guidance clarifies defaults and custom lists",
-          "detail": "Updated Teams security guidance states that protection is enabled by default for all users, can be managed in the Teams admin center or with PowerShell, and uses a Microsoft-maintained default blocked-extension list. Custom lists stop automatic updates, but administrators can reset them to the default list.",
-          "product": "Security and compliance",
-          "sourceId": "doc-2026-12-07-weaponizable-file-protection-in-microsoft-teams-microsoft-teams-01"
+          "title": "Microsoft Graph channels switch their default layout to Threads",
+          "detail": "For new channels created through Microsoft Graph, omitting layoutType will default to Threads (\"chat\") during the late-November-to-December 2026 rollout. Existing channels are unchanged; requests that must create Posts need layoutType:'post'.",
+          "product": "Teams — Microsoft Graph channels",
+          "sourceId": "MC1530957"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-09T15:04:13.044Z",
+      "generatedAt": "2026-12-10T08:53:48.786Z",
       "usage": {
-        "inputTokens": 2453,
-        "outputTokens": 4352,
-        "costUsd": 0.005713
+        "inputTokens": 2576,
+        "outputTokens": 6891,
+        "costUsd": 0.008784
       }
     }
   },
@@ -1367,54 +1379,54 @@
       }
     },
     "2026-12": {
-      "headline": "Teams eCDN runner keys face January 18 deadline as meeting AI controls split",
-      "overview": "The month’s clearest administrator deadline is Microsoft eCDN’s requirement that legacy Silent Test runners use tenant-specific runner keys by January 18, 2027. Teams is also separating meeting AI and transcription controls, adding opt-in voice-phishing detection for external calls, expanding external-bot monitoring, and changing the default layout for new Graph-created channels.",
-      "adminImpact": "Generate and configure tenant-specific runner keys in the Microsoft eCDN admin portal for affected script-based and Direct Runner deployments on Windows and Mac before January 18, 2027. No migration is required for the meeting AI policy split because existing settings will be mapped automatically. Decide whether to activate Voice Phishing Detection, which is off by default, and update Graph channel-creation requests to specify layoutType: \"post\" where the Posts layout must remain. External-bot reports will provide additional monitoring visibility as they roll out in January 2027.",
+      "headline": "eCDN runner keys due January 18 as Teams separates meeting AI controls",
+      "overview": "December’s strongest administrator signal is a security deadline: legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys by January 18, 2027. Teams is also replacing its single Copilot meeting policy with separate AI and transcription controls, adding external meeting-bot reports, and changing the default layout for Graph-created channels. AI meeting memory files are scheduled for February, with SharePoint storage and retention implications.",
+      "adminImpact": "Generate and configure eCDN runner keys for affected Windows and Mac script-based or Direct Runner deployments before the deadline. Review custom automation that references the current Copilot meeting policy; Microsoft says existing settings migrate automatically. Tell developers to specify layoutType:'post' when new Graph-created channels must use Posts, and prepare retention and participant-access governance for meeting memory files.",
       "keyChanges": [
         {
-          "title": "Legacy eCDN Silent Test runners require tenant-specific keys",
-          "detail": "By January 18, 2027, legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys. The requirement covers script-based and Direct Runner deployments on Windows and Mac; administrators should generate and configure the keys through the Microsoft eCDN admin portal.",
-          "product": "Microsoft eCDN",
+          "title": "eCDN Silent Test runners require tenant-specific keys by January 18",
+          "detail": "Legacy Microsoft eCDN Silent Test runners using script-based or Direct Runner deployments on Windows and Mac must be updated to use tenant-specific runner keys by January 18, 2027. Administrators should generate and configure the keys in the Microsoft eCDN admin portal.",
+          "product": "Teams",
           "sourceId": "MC1575961"
         },
         {
-          "title": "Teams separates meeting AI and transcription policy controls",
-          "detail": "The existing Copilot meeting policy is being replaced by MeetingAI and TranscriptionWithMeetingAI policies, alongside more granular meeting options. Existing settings will be mapped automatically as rollout begins in December 2026.",
-          "product": "Teams Meetings and Copilot",
+          "title": "Meeting AI governance splits into two policies",
+          "detail": "Teams is replacing the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI, providing separate control over meeting AI features and transcription. Rollout begins in mid-January 2027; existing settings migrate automatically, but custom automation may need review.",
+          "product": "Teams",
           "sourceId": "MC1532253"
         },
         {
-          "title": "Voice Phishing Detection adds an opt-in defense for external calls",
-          "detail": "Teams will use AI to detect potential scams in inbound one-to-one external VoIP calls and provide visual or audio warnings. The capability is off by default and requires administrator activation beginning in December 2026 through targeted release.",
-          "product": "Teams Phone",
-          "sourceId": "MC1584670"
-        },
-        {
-          "title": "Teams Admin Center adds external meeting-bot reports",
-          "detail": "New reports and enhanced audit logs will show external meeting-bot detection, access outcomes, and activity trends, giving administrators visibility for security, compliance, and governance investigations. Rollout begins in January 2027.",
-          "product": "Teams Admin Center",
+          "title": "Admin Center gains external meeting-bot visibility",
+          "detail": "New Teams admin reports and enhanced audit logs will show external meeting-bot detection, access outcomes, and activity trends. The monitoring tools are scheduled to roll out in January 2027 to support security, compliance, and governance investigations.",
+          "product": "Teams",
           "sourceId": "MC1583198"
         },
         {
-          "title": "Graph-created channels default to the Threads layout",
-          "detail": "New Teams channels created through Microsoft Graph without a layoutType will use the Threads layout, represented as \"chat.\" Existing channels are unchanged; developers must specify \"layoutType\": \"post\" to preserve the Posts layout.",
-          "product": "Teams and Microsoft Graph",
+          "title": "Graph-created channels default to Threads when layoutType is omitted",
+          "detail": "For new Teams channels created through Microsoft Graph, omitting layoutType will produce the Threads layout, also identified as chat. Existing channels are unchanged; developers must specify layoutType:'post' to retain the Posts layout.",
+          "product": "Teams",
           "sourceId": "MC1530957"
+        },
+        {
+          "title": "AI meeting memory files are scheduled for SharePoint storage in February",
+          "detail": "Teams will generate AI meeting memory files to capture key insights and improve Microsoft 365 Copilot and Facilitator responses. Rollout starts in February 2027, with administrator controls available four weeks earlier; files will be stored in SharePoint, governed by retention policies, and limited to meeting participants.",
+          "product": "Teams",
+          "sourceId": "MC1429018"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-09T15:04:13.044Z",
+      "generatedAt": "2026-12-10T08:53:48.786Z",
       "usage": {
-        "inputTokens": 5996,
-        "outputTokens": 2144,
-        "costUsd": 0.003772
+        "inputTokens": 6101,
+        "outputTokens": 2138,
+        "costUsd": 0.003786
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-09T15:04:13.044Z",
+  "generatedAt": "2026-12-10T08:53:48.786Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1575,18 +1587,24 @@
       "outputTokens": 7102,
       "requests": 3,
       "costUsd": 0.010415
+    },
+    "2026-12-10": {
+      "inputTokens": 9932,
+      "outputTokens": 9928,
+      "requests": 3,
+      "costUsd": 0.0139
     }
   },
   "lastRun": {
-    "inputTokens": 9462,
-    "outputTokens": 7102,
+    "inputTokens": 9932,
+    "outputTokens": 9928,
     "requests": 3,
-    "costUsd": 0.010415
+    "costUsd": 0.0139
   },
   "totalUsage": {
-    "inputTokens": 443392,
-    "outputTokens": 496478,
-    "requests": 114,
-    "costUsd": 0.684451
+    "inputTokens": 453324,
+    "outputTokens": 506406,
+    "requests": 117,
+    "costUsd": 0.698351
   }
 }

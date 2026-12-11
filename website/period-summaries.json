@@ -1051,6 +1051,34 @@
         "outputTokens": 899,
         "costUsd": 0.00133
       }
+    },
+    "2026-12-10": {
+      "headline": "External-chat file sharing goes default as Teams registration capacity reaches 20,000",
+      "overview": "Teams announced two upcoming 2027 changes: external chats will gain default file-sharing actions, while town hall and webinar registration limits will scale with event capacity.",
+      "adminImpact": "Review existing OneDrive and SharePoint sharing policies before the January 2027 external-chat change, and use Teams PowerShell to disable the file-sharing experience if needed. No policy changes are required for the registration increase, but organizers need the appropriate Teams Enterprise or Attendee Capacity Pack licensing.",
+      "keyChanges": [
+        {
+          "title": "External chats get default Attach file and drag-and-drop sharing",
+          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Files are stored in the sender’s OneDrive, permissions are automatically assigned to chat participants, and existing OneDrive and SharePoint sharing policies continue to apply. Admins can disable the capability through Teams PowerShell.",
+          "product": "Teams",
+          "sourceId": "MC1479514"
+        },
+        {
+          "title": "Town hall and webinar registration capacity scales to 20,000",
+          "detail": "Starting in early 2027, registration capacity will scale with attendee capacity, up to 20,000 registrations per event. Teams Enterprise supports up to 3,000 registrations, while Attendee Capacity Packs enable capacity up to 20,000. No policy changes are required; organizers should have the appropriate licenses.",
+          "product": "Teams",
+          "sourceId": "MC1557760"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-11T07:11:14.678Z",
+      "usage": {
+        "inputTokens": 1134,
+        "outputTokens": 971,
+        "costUsd": 0.001392
+      }
     }
   },
   "weeks": {
@@ -1285,49 +1313,49 @@
       }
     },
     "2026-12-07": {
-      "headline": "Teams splits meeting AI controls as bot monitoring and voice-phishing alerts expand",
-      "overview": "Teams is moving meeting AI governance from one Copilot meeting policy to MeetingAI and TranscriptionWithMeetingAI, while new external-bot reports and enhanced audit logs add Admin Center visibility in January 2027. A targeted-release Voice Phishing Detection feature for inbound one-to-one external VoIP calls is off by default and requires admin activation. February’s AI meeting memory files will be stored in SharePoint under retention policies, and Microsoft Graph channel creation will default to Threads when layoutType is omitted. Separately, updated security guidance says weaponizable file protection is enabled by default for all users and explains how custom blocked-extension lists behave.",
-      "adminImpact": "Check custom automation that references the current Copilot meeting policy; Microsoft says existing settings migrate automatically, with action mainly needed where custom automation is involved. Decide whether to activate Voice Phishing Detection, and include meeting memory files in SharePoint retention and participant-access governance. Tell Graph developers to send layoutType:'post' wherever new channels must use Posts. For weaponizable file protection, confirm that the default or custom extension list matches organizational requirements; custom lists stop automatic updates until reset to the default. Use the forthcoming bot reports and audit logs for external meeting investigations.",
+      "headline": "Teams replaces one meeting AI policy with two as external file sharing becomes default",
+      "overview": "Two administrator-relevant changes lead the period: Teams will replace the Copilot meeting policy with separate MeetingAI and TranscriptionWithMeetingAI policies, while Attach file and drag-and-drop become default in external chats. Security controls also broaden: targeted-release Voice Phishing Detection is off by default, and new Admin Center reports plus enhanced audit logs will track external meeting bots. An updated weaponizable-file protection article now specifies the default protection state and how custom blocked-extension lists behave.",
+      "adminImpact": "Review any custom automation that reads or writes the Copilot meeting policy and update it for the two replacement policies; Microsoft says existing settings migrate automatically. Before the January external-chat rollout, check whether default Attach file and drag-and-drop fits your OneDrive and SharePoint sharing posture; Teams PowerShell can disable it. Voice Phishing Detection requires admin activation for targeted release. Use the new bot reports and audit logs to investigate detection, access outcomes, and activity trends. For the updated file-protection guidance, review the setting and extension-list configuration: custom lists stop automatic updates to Microsoft’s default blocked-extension list but can be reset to that default.",
       "keyChanges": [
         {
-          "title": "Meeting AI policy is replaced by two controls",
-          "detail": "Beginning mid-January 2027, Teams will replace the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI, providing separate control over meeting AI features and transcription. Existing settings migrate automatically; Microsoft identifies custom automation as the main reason administrators may need to act.",
-          "product": "Teams — Copilot and meeting AI",
+          "title": "Meeting AI control splits into two policies",
+          "detail": "Microsoft Teams will replace the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI, providing more granular control over meeting AI features and transcription. Rollout begins in mid-January 2027; existing settings migrate automatically, with custom automation the main administrator consideration.",
+          "product": "Teams",
           "sourceId": "MC1532253"
         },
         {
-          "title": "External meeting-bot reports add detection and access evidence",
-          "detail": "New Teams admin reports and enhanced audit logs, rolling out in January 2027, will show external-bot detection results, access outcomes, and activity trends. The capability is intended to support security, compliance, and governance investigations.",
-          "product": "Teams — Admin Center reports and audit logs",
-          "sourceId": "MC1583198"
+          "title": "External-chat attachments become enabled by default",
+          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Existing OneDrive and SharePoint sharing policies continue to apply; files are stored in the sender’s OneDrive with permissions assigned to chat participants. Admins can disable the capability through Teams PowerShell.",
+          "product": "Teams",
+          "sourceId": "MC1479514"
         },
         {
-          "title": "Voice Phishing Detection requires administrator activation",
-          "detail": "For inbound one-to-one external VoIP calls, Teams will use AI to flag potential scams with visual or audio warnings. The targeted-release rollout starts in December 2026; the feature is off by default and requires admin activation.",
-          "product": "Teams — external calling",
+          "title": "Voice Phishing Detection adds opt-in protection for external calls",
+          "detail": "Starting in December 2026 for targeted release, AI-based Voice Phishing Detection will analyze inbound one-to-one external VoIP calls and warn users with visual or audio alerts. The feature is off by default and requires administrator activation.",
+          "product": "Teams",
           "sourceId": "MC1584670"
         },
         {
-          "title": "Meeting memory files add SharePoint-backed AI context",
-          "detail": "Starting in February 2027, Teams will generate AI meeting memory files to improve Microsoft 365 Copilot and Facilitator responses. Admin controls are available four weeks earlier; files are stored in SharePoint, governed by retention policies, and accessible only to meeting participants.",
-          "product": "Teams — meeting memory",
-          "sourceId": "MC1429018"
+          "title": "Admin Center adds external meeting-bot visibility",
+          "detail": "New reports and enhanced audit logs arriving in January 2027 will show external meeting-bot detection, access outcomes, and activity trends, giving security, compliance, and governance teams more visibility into bot participation.",
+          "product": "Teams",
+          "sourceId": "MC1583198"
         },
         {
-          "title": "Microsoft Graph channels switch their default layout to Threads",
-          "detail": "For new channels created through Microsoft Graph, omitting layoutType will default to Threads (\"chat\") during the late-November-to-December 2026 rollout. Existing channels are unchanged; requests that must create Posts need layoutType:'post'.",
-          "product": "Teams — Microsoft Graph channels",
-          "sourceId": "MC1530957"
+          "title": "Weaponizable-file protection guidance specifies defaults and list behavior",
+          "detail": "The updated article states that protection is enabled by default for all users and can be managed in the Teams admin center or with PowerShell. It also specifies that the blocked-extension list is maintained by Microsoft; custom lists stop automatic updates and can be reset to the default list.",
+          "product": "Security and compliance",
+          "sourceId": "doc-2026-12-07-weaponizable-file-protection-in-microsoft-teams-microsoft-teams-01"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-10T08:53:48.786Z",
+      "generatedAt": "2026-12-11T07:11:14.678Z",
       "usage": {
-        "inputTokens": 2576,
-        "outputTokens": 6891,
-        "costUsd": 0.008784
+        "inputTokens": 2822,
+        "outputTokens": 6364,
+        "costUsd": 0.008201
       }
     }
   },
@@ -1379,54 +1407,54 @@
       }
     },
     "2026-12": {
-      "headline": "eCDN runner keys due January 18 as Teams separates meeting AI controls",
-      "overview": "December’s strongest administrator signal is a security deadline: legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys by January 18, 2027. Teams is also replacing its single Copilot meeting policy with separate AI and transcription controls, adding external meeting-bot reports, and changing the default layout for Graph-created channels. AI meeting memory files are scheduled for February, with SharePoint storage and retention implications.",
-      "adminImpact": "Generate and configure eCDN runner keys for affected Windows and Mac script-based or Direct Runner deployments before the deadline. Review custom automation that references the current Copilot meeting policy; Microsoft says existing settings migrate automatically. Tell developers to specify layoutType:'post' when new Graph-created channels must use Posts, and prepare retention and participant-access governance for meeting memory files.",
+      "headline": "Teams sets an eCDN runner-key deadline as meeting AI controls split",
+      "overview": "December’s most consequential administrator work is a security deadline: legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys by January 18, 2027. Teams is also replacing the Copilot meeting policy with separate MeetingAI and TranscriptionWithMeetingAI policies, while Attach file and drag-and-drop become defaults in external chats in January. Non-channel Loop meeting notes now reside in the meeting organizer’s OneDrive, adding a governance review point; updated weaponizable-file guidance specifies the default protection state and how custom blocked-extension lists behave.",
+      "adminImpact": "Generate and configure tenant-specific runner keys in the Microsoft eCDN admin portal for affected script-based and Direct Runner deployments on Windows and Mac before January 18. Review custom automation that reads or writes the Copilot meeting policy; Microsoft says existing settings migrate automatically, but custom automation may need updating. Before January’s external-chat rollout, check whether default file sharing fits the organization’s OneDrive and SharePoint posture and disable it through Teams PowerShell if necessary. Review organizer-owned Loop-note governance and confirm weaponizable-file protection and blocked-extension settings match messaging-safety requirements.",
       "keyChanges": [
         {
-          "title": "eCDN Silent Test runners require tenant-specific keys by January 18",
-          "detail": "Legacy Microsoft eCDN Silent Test runners using script-based or Direct Runner deployments on Windows and Mac must be updated to use tenant-specific runner keys by January 18, 2027. Administrators should generate and configure the keys in the Microsoft eCDN admin portal.",
-          "product": "Teams",
+          "title": "Legacy eCDN Silent Test runners face a January 18 key deadline",
+          "detail": "Tenant-specific runner keys become mandatory by January 18, 2027, for script-based and Direct Runner deployments on Windows and Mac. Administrators should generate and configure the keys in the Microsoft eCDN admin portal; the stated purpose is enhanced security.",
+          "product": "Teams / Microsoft eCDN",
           "sourceId": "MC1575961"
         },
         {
-          "title": "Meeting AI governance splits into two policies",
-          "detail": "Teams is replacing the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI, providing separate control over meeting AI features and transcription. Rollout begins in mid-January 2027; existing settings migrate automatically, but custom automation may need review.",
+          "title": "Teams splits the Copilot meeting policy into two controls",
+          "detail": "From mid-January 2027, MeetingAI and TranscriptionWithMeetingAI replace the Copilot meeting policy, separating AI and transcription control. Existing settings migrate automatically; custom automation that depends on the old policy is the exception requiring review.",
           "product": "Teams",
           "sourceId": "MC1532253"
         },
         {
-          "title": "Admin Center gains external meeting-bot visibility",
-          "detail": "New Teams admin reports and enhanced audit logs will show external meeting-bot detection, access outcomes, and activity trends. The monitoring tools are scheduled to roll out in January 2027 to support security, compliance, and governance investigations.",
+          "title": "External chats will enable file attachments and drag-and-drop by default",
+          "detail": "Starting January 2027, Attach file and drag-and-drop turn on by default in external chats. Existing OneDrive and SharePoint sharing policies still govern the exchange; files are stored in the sender’s OneDrive, with permissions automatically assigned to chat participants. Teams PowerShell can disable the capability.",
           "product": "Teams",
-          "sourceId": "MC1583198"
+          "sourceId": "MC1479514"
         },
         {
-          "title": "Graph-created channels default to Threads when layoutType is omitted",
-          "detail": "For new Teams channels created through Microsoft Graph, omitting layoutType will produce the Threads layout, also identified as chat. Existing channels are unchanged; developers must specify layoutType:'post' to retain the Posts layout.",
+          "title": "Non-channel Loop meeting notes move to the organizer’s OneDrive",
+          "detail": "For non-channel Teams meetings, Loop meeting notes are stored in the meeting organizer’s OneDrive for Business, a change that started mid-November 2026. Existing notes remain unchanged; Microsoft recommends updating governance and reviewing compliance policies.",
           "product": "Teams",
-          "sourceId": "MC1530957"
+          "sourceId": "MC1523076"
         },
         {
-          "title": "AI meeting memory files are scheduled for SharePoint storage in February",
-          "detail": "Teams will generate AI meeting memory files to capture key insights and improve Microsoft 365 Copilot and Facilitator responses. Rollout starts in February 2027, with administrator controls available four weeks earlier; files will be stored in SharePoint, governed by retention policies, and limited to meeting participants.",
-          "product": "Teams",
-          "sourceId": "MC1429018"
+          "title": "Weaponizable-file guidance specifies defaults and custom-list behavior",
+          "detail": "Updated Teams security guidance says protection is enabled by default for all users and can be managed in the Teams admin center or PowerShell. Microsoft maintains the default blocked-extension list; a custom list stops automatic updates, but administrators can reset it to the default.",
+          "product": "Security and compliance",
+          "sourceId": "doc-2026-12-07-weaponizable-file-protection-in-microsoft-teams-microsoft-teams-01"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-10T08:53:48.786Z",
+      "generatedAt": "2026-12-11T07:11:14.678Z",
       "usage": {
-        "inputTokens": 6101,
-        "outputTokens": 2138,
-        "costUsd": 0.003786
+        "inputTokens": 6118,
+        "outputTokens": 5864,
+        "costUsd": 0.00826
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-10T08:53:48.786Z",
+  "generatedAt": "2026-12-11T07:11:14.678Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1593,18 +1621,24 @@
       "outputTokens": 9928,
       "requests": 3,
       "costUsd": 0.0139
+    },
+    "2026-12-11": {
+      "inputTokens": 10074,
+      "outputTokens": 13199,
+      "requests": 3,
+      "costUsd": 0.017854
     }
   },
   "lastRun": {
-    "inputTokens": 9932,
-    "outputTokens": 9928,
+    "inputTokens": 10074,
+    "outputTokens": 13199,
     "requests": 3,
-    "costUsd": 0.0139
+    "costUsd": 0.017854
   },
   "totalUsage": {
-    "inputTokens": 453324,
-    "outputTokens": 506406,
-    "requests": 117,
-    "costUsd": 0.698351
+    "inputTokens": 463398,
+    "outputTokens": 519605,
+    "requests": 120,
+    "costUsd": 0.716205
   }
 }

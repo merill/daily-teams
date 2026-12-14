@@ -1101,6 +1101,34 @@
         "outputTokens": 643,
         "costUsd": 0.000974
       }
+    },
+    "2026-12-14": {
+      "headline": "Teams will preview cross-account chats and centralize resources under chat and channel headers",
+      "overview": "Two Teams Message Center notices describe user-facing experience changes. The updated Activity in Other Accounts and Orgs panel is rolling out from preview in mid-November 2026 to general availability in February 2027, while centralized resource management is replacing the existing resource panes in chats and channels.",
+      "adminImpact": "The cross-account panel notice describes no security or compliance changes. The centralized resource experience requires no admin action; administrators should nevertheless account for the stated rollout timing when preparing user communications.",
+      "keyChanges": [
+        {
+          "title": "Cross-account activity panel removes tenant switching for chat and channel access",
+          "detail": "The updated “Activity in Other Accounts and Orgs” panel lets users preview and access chats and channels across multiple accounts without switching tenants. Rollout runs from mid-November 2026 preview through February 2027 general availability, with no security or compliance changes described.",
+          "product": "Teams",
+          "sourceId": "MC1532248"
+        },
+        {
+          "title": "Centralized resource management replaces the existing chat and channel panes",
+          "detail": "Users can pin and organize resources below chat and channel headers and access them on mobile. The “In this chat” and “In this channel” panes will be removed; rollout began in late September 2026, and Microsoft says no admin action is required.",
+          "product": "Teams",
+          "sourceId": "MC1473153"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-14T20:29:03.823Z",
+      "usage": {
+        "inputTokens": 1131,
+        "outputTokens": 1329,
+        "costUsd": 0.001821
+      }
     }
   },
   "weeks": {
@@ -1379,6 +1407,34 @@
         "outputTokens": 2675,
         "costUsd": 0.003774
       }
+    },
+    "2026-12-14": {
+      "headline": "Teams expands cross-account activity access and centralizes chat resources",
+      "overview": "Two Teams Message Center notices describe user-facing collaboration changes. The Activity in Other Accounts and Orgs panel will let users preview and open chats and channels across accounts without switching tenants, while a new centralized resource experience will replace the existing resource panes in chats and channels.",
+      "adminImpact": "No administrator action is specified. The cross-account panel change includes no security or compliance changes; the resource-management update changes where users find organized resources and removes the “In this chat” and “In this channel” panes.",
+      "keyChanges": [
+        {
+          "title": "Cross-account activity panel avoids tenant switching",
+          "detail": "The updated Activity in Other Accounts and Orgs panel lets users preview and access chats and channels across multiple accounts without tenant switching. Preview rollout began in mid-November 2026, with general availability planned for February 2027; Microsoft states there are no security or compliance changes.",
+          "product": "Teams",
+          "sourceId": "MC1532248"
+        },
+        {
+          "title": "Centralized resource experience replaces existing chat and channel panes",
+          "detail": "Teams is introducing a centralized way to pin and organize resources below chat and channel headers, with access on mobile. The “In this chat” and “In this channel” panes will be removed. Rollout begins in late September 2026, and no admin action is required.",
+          "product": "Teams",
+          "sourceId": "MC1473153"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-14T20:29:03.823Z",
+      "usage": {
+        "inputTokens": 948,
+        "outputTokens": 811,
+        "costUsd": 0.001163
+      }
     }
   },
   "months": {
@@ -1429,65 +1485,59 @@
       }
     },
     "2026-12": {
-      "headline": "eCDN runner keys become mandatory January 18 as Teams separates meeting AI controls",
-      "overview": "December’s most consequential administrator work is concentrated in a January security deadline and policy changes arriving in early 2027. Legacy Microsoft eCDN Silent Test deployments need tenant-specific runner keys, while Teams is splitting meeting AI and transcription controls. External-chat file sharing will also become more permissive by default, with new governance considerations for AI-generated meeting memory files.",
-      "adminImpact": "Generate and configure tenant-specific eCDN runner keys before January 18, 2027, including for script-based and Direct Runner deployments on Windows and Mac. Update automation that references the existing Copilot meeting policy before the January rollout, and decide whether default file attachments in external chats fit organizational policy. Voice-phishing detection remains optional and off by default; meeting memory files will be stored in SharePoint under retention policies, with administrator controls expected before the February rollout.",
+      "headline": "January eCDN deadline and split meeting-AI controls top Teams admin agenda",
+      "overview": "December’s highest-consequence changes are operational: legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys by January 18, while Teams is replacing one Copilot meeting policy with separate AI and transcription controls in January. External-chat file attachments become enabled by default, and new external-bot reporting expands security visibility. Updated security guidance also says weaponizable file protection is enabled by default and explains how custom extension lists affect Microsoft-maintained updates.",
+      "adminImpact": "Generate and configure runner keys for affected script-based and Direct Runner deployments on Windows and Mac before January 18, 2027. Inventory automation that references the Copilot meeting policy and update it for MeetingAI and TranscriptionWithMeetingAI; existing settings will be auto-mapped and data processing is unchanged. Decide whether default external-chat file sharing fits organizational policy and disable it through Teams PowerShell if necessary. Review weaponizable-file protection settings, especially whether a custom blocked-extension list prevents Microsoft’s default list from updating.",
       "keyChanges": [
         {
-          "title": "Legacy eCDN Silent Test runners require tenant-specific keys",
-          "detail": "By January 18, 2027, legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys. The requirement covers script-based and Direct Runner deployments on Windows and Mac; administrators should generate and configure keys through the Microsoft eCDN admin portal.",
-          "product": "Teams",
+          "title": "eCDN runner keys face a January 18 enforcement deadline",
+          "detail": "Legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys by January 18, 2027. The requirement affects script-based and Direct Runner deployments on Windows and Mac; administrators generate and configure the keys through the Microsoft eCDN admin portal.",
+          "product": "Teams / Microsoft eCDN",
           "sourceId": "MC1575961"
         },
         {
-          "title": "Teams replaces one Copilot meeting policy with two controls",
-          "detail": "Beginning in January 2027, the existing Copilot meeting policy will be replaced by MeetingAI and TranscriptionWithMeetingAI policies. Existing settings will be automatically mapped, but scripts and policy references need updating; Microsoft says data processing will not change.",
+          "title": "The Copilot meeting policy is being replaced by two controls",
+          "detail": "Teams will replace the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI policies beginning in January 2027. Existing settings will be mapped automatically, but scripts and policy references should be updated; Microsoft says data processing will not change.",
           "product": "Teams",
           "sourceId": "MC1532253"
         },
         {
           "title": "External-chat file attachments become enabled by default",
-          "detail": "Starting January 2027, users will get Attach file and drag-and-drop in external chats by default. Files are stored in the sender’s OneDrive and permissions are assigned to chat participants, while existing OneDrive and SharePoint sharing policies continue to apply. Administrators can disable the capability through Teams PowerShell.",
+          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Existing OneDrive and SharePoint sharing policies still apply; files are stored in the sender’s OneDrive with permissions automatically assigned to chat participants. Administrators can disable the capability through Teams PowerShell.",
           "product": "Teams",
           "sourceId": "MC1479514"
         },
         {
-          "title": "Teams will create SharePoint-based AI meeting memory files",
-          "detail": "Meeting memory files will capture key insights for Microsoft 365 Copilot and Facilitator responses from February 2027. Files will be stored in SharePoint, governed by retention policies, and limited to meeting participants; administrator controls are scheduled to become available four weeks before rollout.",
+          "title": "External-bot reports add detection and activity visibility",
+          "detail": "New Teams admin reports and enhanced audit logs will show external meeting-bot detection, access outcomes, and activity trends. The reporting tools begin rolling out in January 2027 and support security, compliance, and governance investigations.",
           "product": "Teams",
-          "sourceId": "MC1429018"
+          "sourceId": "MC1583198"
         },
         {
-          "title": "Voice-phishing detection adds optional protection for external calls",
-          "detail": "Teams will use AI to detect potential scams in inbound one-to-one external VoIP calls and provide visual or audio warnings. The capability is off by default, with administrator activation beginning in December 2026 through targeted release.",
-          "product": "Teams",
-          "sourceId": "MC1584670"
+          "title": "Security guidance details default weaponizable-file protection behavior",
+          "detail": "Updated Teams guidance states that weaponizable file protection is enabled by default for all users and can be managed in the Teams admin center or with PowerShell. Microsoft maintains the default blocked-extension list; using a custom list stops its automatic updates, though the default can be restored.",
+          "product": "Security and compliance",
+          "sourceId": "doc-2026-12-07-weaponizable-file-protection-in-microsoft-teams-microsoft-teams-01"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-12T17:00:30.151Z",
+      "generatedAt": "2026-12-14T20:29:03.823Z",
       "usage": {
-        "inputTokens": 6066,
-        "outputTokens": 2154,
-        "costUsd": 0.003798
+        "inputTokens": 6218,
+        "outputTokens": 3243,
+        "costUsd": 0.005135
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-12T17:00:30.151Z",
+  "generatedAt": "2026-12-14T20:29:03.823Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
   },
   "usageByDay": {
-    "2026-11-07": {
-      "inputTokens": 18775,
-      "outputTokens": 30078,
-      "requests": 8,
-      "costUsd": 0.039848
-    },
     "2026-11-09": {
       "inputTokens": 5180,
       "outputTokens": 4542,
@@ -1655,18 +1705,24 @@
       "outputTokens": 5472,
       "requests": 3,
       "costUsd": 0.008546
+    },
+    "2026-12-14": {
+      "inputTokens": 8297,
+      "outputTokens": 5383,
+      "requests": 3,
+      "costUsd": 0.008119
     }
   },
   "lastRun": {
-    "inputTokens": 9900,
-    "outputTokens": 5472,
+    "inputTokens": 8297,
+    "outputTokens": 5383,
     "requests": 3,
-    "costUsd": 0.008546
+    "costUsd": 0.008119
   },
   "totalUsage": {
-    "inputTokens": 473298,
-    "outputTokens": 525077,
-    "requests": 123,
-    "costUsd": 0.724751
+    "inputTokens": 481595,
+    "outputTokens": 530460,
+    "requests": 126,
+    "costUsd": 0.73287
   }
 }

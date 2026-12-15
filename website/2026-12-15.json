@@ -23027,6 +23027,45 @@
       "version": "2026-12-15T04:18:10.023Z",
       "eventId": "message-center:MC1593027:2026-12-15T04:18:10.023Z",
       "firstSeenAt": "2026-12-15T08:35:06.621Z"
+    },
+    {
+      "id": "MC1574658",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-15",
+      "title": "Reactions support for 100,000 person Events",
+      "summary": "Users in Microsoft 365 events with up to 100,000 participants can now send and see reactions. This feature will roll out worldwide from mid to late January 2027. No action is required, but updating internal documentation is recommended. No compliance issues identified.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1574658/",
+      "originalUrl": "https://mc.merill.net/message/MC1574658",
+      "body": "<p>Updated December 15, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and Why:</b></b></p><p>With this new update, users in events that scale to 100,000 users can send reactions, and see reactions that are sent by others in the Event. This message is associated with Microsoft 365 Roadmap ID 581719.</p><p><b><b>Rollout Schedule:</b></b></p><p>General Availability (Worldwide): We will begin rolling out mid-January 2027 and expect to complete by late January 2027.</p><p><b><b>Impact on Your Organization:</b></b></p><p>Users in events of up to 100,000 users can now send and see reactions in events optimized for a large audience.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>We recommend updating your internal documentation to reflect this new change. No action is required to adopt this feature.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "User impact"
+      ],
+      "startDate": "2026-12-01T01:05:09Z",
+      "endDate": "2027-03-01T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-15T17:11:16.93Z",
+      "version": "2026-12-15T17:11:16.93Z",
+      "eventId": "message-center:MC1574658:2026-12-15T17:11:16.93Z",
+      "firstSeenAt": "2026-12-15T20:31:49.268Z"
     }
   ],
   "summary": {

@@ -1131,49 +1131,49 @@
       }
     },
     "2026-12-15": {
-      "headline": "Teams schedules PSTN Copilot consent, in-app Loop pages, and Rooms timers",
-      "overview": "Three Message Center notices announce Teams changes rolling out from mid-January through early February 2027: combined Copilot consent for PSTN participants, Teams as the default home for shared Loop Pages, and a Pro-licensed meeting timer for Teams Rooms on Windows. The remaining evidence is dominated by documentation maintenance, with the most meaningful administrator guidance covering Teams Rooms deployment dependencies and a mandatory public-cloud device-management app update.",
-      "adminImpact": "Teams Rooms deployments should account for the Pro requirement for meeting timers, AOSP Device Management and Conditional Access planning for Android devices and panels, and the absence of Intune licensing in Teams Rooms Basic. Public-cloud administrators using PMP device management must accommodate Admin Agent 903. The PSTN consent and Loop Page notices specify user-facing behavior but no tenant configuration step in the supplied evidence.",
+      "headline": "PSTN Copilot consent expands as Teams schedules Loop and Rooms rollouts",
+      "overview": "With 875 updates and one removal among 885 records, the period was overwhelmingly documentation maintenance. The meaningful changes are four scheduled Teams capability rollouts in January and February 2027, plus more detailed Teams Rooms deployment guidance covering AOSP management, Conditional Access, testing, and licensing.",
+      "adminImpact": "Validate Teams Rooms Pro licensing for the upcoming timer feature and incorporate the updated Teams Rooms deployment checkpoints into Android pilots. The PSTN consent and Loop changes describe new user-facing behavior without specifying an administrator setting; the events reaction update requires no action, although Microsoft recommends updating internal documentation.",
       "keyChanges": [
         {
-          "title": "PSTN participants get one combined Copilot consent prompt",
-          "detail": "Teams will extend Explicit Consent for Copilot to PSTN participants in meetings and 1:1 calls. The single prompt combines consent for recording, transcription, and Copilot; rollout begins in mid-January 2027. Participants press 1 to consent or 2 to decline and remain muted until they consent.",
+          "title": "PSTN participants will receive a combined Copilot consent prompt",
+          "detail": "Teams will extend Explicit Consent for Copilot to PSTN participants in meetings and 1:1 calls. One prompt will combine consent for recording, transcription, and Copilot; participants press 1 to consent or 2 to decline and remain muted until consenting. Rollout begins in mid-January 2027.",
           "product": "Teams",
           "sourceId": "MC1593027"
         },
         {
-          "title": "Shared Loop Pages will open inside Teams by default",
-          "detail": "Pages (Loop) shared in chats and channels will open in Teams by default, where users can edit and discuss them in the main or a separate Teams window. Rollout begins in mid-January 2027, with general availability by early February; users can still choose to open Pages in a browser.",
+          "title": "Loop Pages shared in Teams will open there by default",
+          "detail": "Pages shared in Teams chats and channels will open by default inside Teams, where users can edit and discuss them in the main Teams window or a separate window. Users can still choose a browser. Rollout begins in mid-January 2027, with general availability by early February.",
           "product": "Teams",
           "sourceId": "MC1593036"
         },
         {
-          "title": "Teams Rooms on Windows adds a Pro-only shared meeting timer",
-          "detail": "A globally rolling-out countdown timer will be controllable from the room touch console and visible to all participants. It also integrates with Copilot-created agendas. The rollout is scheduled from mid-January to early February 2027 and requires a Teams Rooms Pro license.",
+          "title": "Teams Rooms on Windows will add a shared meeting countdown timer",
+          "detail": "A timer visible to all meeting participants will be controllable from the room touch console and integrated with Copilot-created agendas. The feature requires a Teams Rooms Pro license and will roll out globally from mid-January through early February 2027.",
           "product": "Teams Rooms",
           "sourceId": "MC1593034"
         },
         {
-          "title": "Teams Rooms deployment guidance adds AOSP and licensing checkpoints",
-          "detail": "The updated deployment overview adds rollout gates, Conditional Access planning, platform-specific setup checkpoints, and testing guidance. It states that Teams Rooms on Android and Teams panels use AOSP Device Management when Intune enrollment applies, and that Teams Rooms Basic does not include Intune licensing.",
-          "product": "Teams Rooms",
-          "sourceId": "doc-2026-12-15-microsoft-teams-rooms-deployment-overview-microsoft-teams-606"
+          "title": "Events will support reactions for audiences up to 100,000",
+          "detail": "Users in Microsoft 365 events with as many as 100,000 participants will be able to send and see reactions. Worldwide rollout is scheduled for mid- to late January 2027; Microsoft says no action is required but recommends updating internal documentation.",
+          "product": "Teams",
+          "sourceId": "MC1574658"
         },
         {
-          "title": "Admin Agent 903 is mandatory for public-cloud PMP management",
-          "detail": "Updated release notes document Admin Agent 903 with protected Teams communication, duplicate-message filtering, enrollment and authentication resiliency fixes, and command and diagnostics reliability improvements. The update is available only in the Public cloud and is mandatory for PMP device management; it is not released to GCC, GCC-H, or DoD clouds.",
-          "product": "Devices",
-          "sourceId": "doc-2026-12-15-release-notes-for-teams-android-devices-management-apps-microsoft-teams-214"
+          "title": "Teams Rooms deployment guidance adds AOSP and rollout checkpoints",
+          "detail": "The deployment overview now covers rollout gates, Conditional Access planning, platform-specific setup checkpoints, production-equivalent testing, and rollback planning. It documents that Teams Rooms on Android and Teams panels use AOSP Device Management when Intune enrollment applies, and that Teams Rooms Basic does not include Intune licensing.",
+          "product": "Teams Rooms",
+          "sourceId": "doc-2026-12-15-microsoft-teams-rooms-deployment-overview-microsoft-teams-606"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-15T08:35:06.946Z",
+      "generatedAt": "2026-12-15T20:31:49.716Z",
       "usage": {
-        "inputTokens": 6086,
-        "outputTokens": 3261,
-        "costUsd": 0.00513
+        "inputTokens": 6069,
+        "outputTokens": 3178,
+        "costUsd": 0.005027
       }
     }
   },
@@ -1455,49 +1455,49 @@
       }
     },
     "2026-12-14": {
-      "headline": "PSTN Copilot consent and Rooms timers headline Teams’ January rollout",
-      "overview": "The period’s clearest product changes are a new consent flow for PSTN participants when Copilot is used, a Pro-gated shared timer for Teams Rooms on Windows, and a default-in-Teams experience for Loop Pages. Admin-facing guidance also adds concrete Teams Rooms deployment checkpoints and records Admin Agent 903 as mandatory for Public-cloud PMP management. Most other supplied updates are mechanical Learn maintenance involving metadata, headings, schema, links, or formatting.",
-      "adminImpact": "The concrete administrator concerns are licensing and device management: the Rooms timer requires Teams Rooms Pro; the deployment guidance calls for AOSP enrollment profiles and applicable compliance policies for Android devices and Teams panels when Intune enrollment applies, while Teams Rooms Basic does not include Intune licensing. Public-cloud administrators using PMP must accommodate Admin Agent 903. The Copilot and Loop notices describe user-facing behavior and rollout dates but specify no administrator setting or action.",
+      "headline": "PSTN Copilot consent expands as Teams Rooms timers arrive in January",
+      "overview": "This was largely a documentation-heavy week: 875 of 887 records were updates, and the representative Learn changes mostly involved metadata, titles, schemas, and formatting. The meaningful exceptions include a new PSTN consent flow for Copilot, a Pro-gated Teams Rooms timer, a Teams-first default for Loop Pages, and concrete Teams Rooms and device-management deployment requirements.",
+      "adminImpact": "Teams Rooms Pro is required for the new timer. The updated Rooms deployment guidance calls for AOSP enrollment profiles, applicable compliance policies, platform-specific validation, and licensing checks; it also states that Teams Rooms Basic does not include Intune licensing. Public-cloud administrators must accommodate the mandatory Admin Agent 903 update for PMP device management, while GCC, GCC-H, and DoD are excluded. The consent and Loop changes alter participant and user experiences, but the supplied announcements specify no separate administrator action for them.",
       "keyChanges": [
         {
-          "title": "PSTN participants get a single Copilot consent prompt",
-          "detail": "Beginning in mid-January 2027, Teams will extend Explicit Consent for Copilot to PSTN participants in meetings and 1:1 calls. One prompt covers recording, transcription, and Copilot; participants press 1 to consent or 2 to decline, and remain muted until they consent.",
+          "title": "Combined Copilot consent will cover PSTN participants",
+          "detail": "Beginning in mid-January 2027, Explicit Consent will extend to PSTN participants in Teams meetings and 1:1 calls. One prompt will cover recording, transcription, and Copilot; participants press 1 to consent or 2 to decline and remain muted until they consent.",
           "product": "Teams",
           "sourceId": "MC1593027"
         },
         {
-          "title": "Teams Rooms on Windows adds a Pro-gated shared meeting timer",
-          "detail": "A shared countdown timer will be controllable from the room touch console, visible to all participants, and integrated with Copilot-created agendas. Global rollout runs from mid-January to early February 2027 and requires a Teams Rooms Pro license.",
+          "title": "Teams Rooms on Windows adds a Pro-gated meeting timer",
+          "detail": "A shared countdown timer will be controlled from the room touch console, visible to all participants, and integrated with Copilot-created agendas. The feature requires a Teams Rooms Pro license and rolls out globally from mid-January to early February 2027.",
           "product": "Teams Rooms",
           "sourceId": "MC1593034"
         },
         {
-          "title": "Teams Rooms guidance adds AOSP, Conditional Access, and licensing checkpoints",
-          "detail": "The deployment overview adds rollout gates, Conditional Access planning, and platform-specific setup checkpoints. It says Teams Rooms on Android and Teams panels use AOSP Device Management when Intune enrollment applies, and states that Teams Rooms Basic does not include Intune licensing.",
+          "title": "Teams Rooms deployment guidance adds AOSP and licensing checkpoints",
+          "detail": "The deployment overview now covers rollout gates, Conditional Access planning, platform-specific setup checkpoints, and the use of AOSP Device Management for Teams Rooms on Android and Teams panels when Intune enrollment applies. It also states that Teams Rooms Basic does not include Intune licensing.",
           "product": "Teams Rooms",
           "sourceId": "doc-2026-12-15-microsoft-teams-rooms-deployment-overview-microsoft-teams-606"
         },
         {
-          "title": "Release notes mark Admin Agent 903 mandatory for Public-cloud PMP",
-          "detail": "The updated release notes describe protected Teams communication, duplicate-message filtering, enrollment and authentication resiliency, and command and diagnostics reliability improvements. They say Admin Agent 903 is mandatory for PMP device management in the Public cloud and is not released to GCC, GCC-H, or DoD clouds.",
-          "product": "Devices",
-          "sourceId": "doc-2026-12-15-release-notes-for-teams-android-devices-management-apps-microsoft-teams-214"
-        },
-        {
           "title": "Loop Pages will open in Teams by default",
-          "detail": "Starting in mid-January 2027, Pages (Loop) shared in chats and channels will open in Teams, where users can edit and discuss them in the main or a separate Teams window. General availability is planned by early February, while users can still choose to open Pages in a browser.",
+          "detail": "Beginning in mid-January 2027, Pages shared in Teams chats and channels will open in Teams by default, where users can edit and discuss them in the main or a separate Teams window. General availability is expected by early February, while users can still choose to open Pages in a browser.",
           "product": "Teams",
           "sourceId": "MC1593036"
+        },
+        {
+          "title": "Admin Agent 903 gets a public-cloud PMP requirement",
+          "detail": "Updated device release notes describe protected Teams communication, duplicate-message filtering, enrollment and authentication resiliency fixes, and command and diagnostics reliability improvements. The update is available only in the Public cloud and is mandatory for PMP device management; it is not released to GCC, GCC-H, or DoD clouds.",
+          "product": "Devices",
+          "sourceId": "doc-2026-12-15-release-notes-for-teams-android-devices-management-apps-microsoft-teams-214"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-15T08:35:06.946Z",
+      "generatedAt": "2026-12-15T20:31:49.716Z",
       "usage": {
-        "inputTokens": 10215,
-        "outputTokens": 6371,
-        "costUsd": 0.009688
+        "inputTokens": 10208,
+        "outputTokens": 6881,
+        "costUsd": 0.010299
       }
     }
   },
@@ -1549,54 +1549,54 @@
       }
     },
     "2026-12": {
-      "headline": "eCDN runner keys and new Teams AI policies set January admin deadlines",
-      "overview": "December’s highest-impact Teams changes center on January readiness: legacy Microsoft eCDN Silent Test runners must adopt tenant-specific runner keys by January 18, while the Copilot meeting policy is being replaced by MeetingAI and TranscriptionWithMeetingAI. External-chat file sharing is also becoming enabled by default, and PSTN Copilot consent adds a new participant gate. Among the supplied Learn updates, most are metadata or formatting maintenance; the substantive security exception clarifies weaponizable-file protection defaults and blocked-extension list behavior.",
-      "adminImpact": "Generate and configure tenant-specific eCDN runner keys before January 18, 2027, and update automation that references the Copilot meeting policy before the January rollout. For external chats, administrators retain a Teams PowerShell option to disable Attach file and drag-and-drop, while existing OneDrive and SharePoint sharing policies continue to apply. Review the weaponizable-file protection setting and blocked-extension configuration against organizational requirements; no mandatory change is stated. The PSTN consent notice specifies participant behavior but does not identify an administrator setting or action.",
+      "headline": "eCDN runner keys and Teams AI policy split drive January administrator work",
+      "overview": "December was dominated by maintenance-heavy documentation work: 888 of 930 records were updates, and many representative Learn edits changed metadata, titles, schemas, or formatting. The consequential changes are operational: Microsoft eCDN runner keys become mandatory by January 18, Teams replaces its Copilot meeting policy with two policies in January, and external-chat file sharing becomes enabled by default. Consent and fraud-protection changes also affect Teams meetings and calls, while security guidance clarifies weaponizable-file protection defaults.",
+      "adminImpact": "Generate and configure tenant-specific eCDN runner keys by January 18, 2027, for affected Silent Test deployments. Inventory and update automation that references the Copilot meeting policy before the MeetingAI and TranscriptionWithMeetingAI rollout. Decide whether default file sharing in external chats fits organizational policy; Teams PowerShell can disable it. Voice-phishing detection is off by default and requires administrator activation. For weaponizable-file protection, verify whether the Microsoft-maintained blocked-extension list or a custom list matches policy; custom lists stop automatic updates. No separate administrator action is specified for the PSTN consent change.",
       "keyChanges": [
         {
-          "title": "eCDN Silent Test runners require tenant-specific keys by January 18",
-          "detail": "Legacy Microsoft eCDN Silent Test runners—including script-based and Direct Runner deployments on Windows and Mac—must use tenant-specific runner keys by January 18, 2027. Administrators should generate and configure the keys through the Microsoft eCDN admin portal before enforcement.",
+          "title": "Legacy eCDN Silent Test runners face a January 18 runner-key deadline",
+          "detail": "Script-based and Direct Runner deployments on Windows and Mac must use tenant-specific runner keys by January 18, 2027. Administrators should generate and configure the keys through the Microsoft eCDN admin portal before enforcement.",
           "product": "Microsoft eCDN",
           "sourceId": "MC1575961"
         },
         {
-          "title": "Teams replaces the Copilot meeting policy with two AI controls",
-          "detail": "Beginning in January 2027, MeetingAI and TranscriptionWithMeetingAI will replace the Copilot meeting policy. Existing settings will be mapped automatically and data processing will not change, but scripts and policy references need to be updated.",
-          "product": "Teams Meetings",
+          "title": "Teams splits Copilot meeting controls into two new policies",
+          "detail": "Beginning in January 2027, the Copilot meeting policy will be replaced by MeetingAI and TranscriptionWithMeetingAI. Existing settings will be mapped automatically, but scripts and policy references need updating; Microsoft says data processing does not change.",
+          "product": "Microsoft Teams meetings and Copilot",
           "sourceId": "MC1532253"
         },
         {
-          "title": "External-chat file sharing becomes enabled by default",
-          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Files remain stored in the sender’s OneDrive with permissions assigned to chat participants, subject to existing OneDrive and SharePoint sharing policies; administrators can disable the experience through Teams PowerShell.",
-          "product": "Teams chat",
+          "title": "Attach file and drag-and-drop become default in external chats",
+          "detail": "Starting in January 2027, users will be able to attach files or drag them into external chats by default. Files remain in the sender’s OneDrive, with permissions automatically assigned to chat participants and existing OneDrive and SharePoint sharing policies respected. Administrators can disable the capability through Teams PowerShell.",
+          "product": "Microsoft Teams external chats",
           "sourceId": "MC1479514"
         },
         {
-          "title": "PSTN Copilot consent adds a single recording and AI consent prompt",
-          "detail": "For Teams meetings and one-to-one calls, the mid-January rollout will combine consent for recording, transcription, and Copilot into one prompt for PSTN participants. Pressing 1 grants consent, pressing 2 declines it, and participants remain muted until they consent.",
-          "product": "Teams Meetings and calls",
+          "title": "PSTN participants get one consent prompt for recording, transcription, and Copilot",
+          "detail": "From mid-January 2027, Explicit Consent for Copilot will extend to PSTN participants in meetings and one-to-one calls. Participants press 1 to consent or 2 to decline, and remain muted until they consent.",
+          "product": "Microsoft Teams meetings and calls",
           "sourceId": "MC1593027"
         },
         {
-          "title": "Weaponizable-file protection guidance specifies defaults and list updates",
-          "detail": "Updated Learn guidance states that protection is enabled by default for all users, is manageable in the Teams admin center or with PowerShell, and uses a Microsoft-maintained default blocked-extension list. A custom list stops automatic updates; administrators can reset it to the default list.",
-          "product": "Security and compliance",
-          "sourceId": "doc-2026-12-07-weaponizable-file-protection-in-microsoft-teams-microsoft-teams-01"
+          "title": "AI voice-phishing detection arrives off by default for external calls",
+          "detail": "Targeted release begins in December 2026 for AI-based detection on inbound one-to-one external VoIP calls, with visual or audio warnings about potential scams. The capability is off by default and requires administrator activation.",
+          "product": "Microsoft Teams calling",
+          "sourceId": "MC1584670"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-15T08:35:06.946Z",
+      "generatedAt": "2026-12-15T20:31:49.716Z",
       "usage": {
-        "inputTokens": 6345,
-        "outputTokens": 4746,
-        "costUsd": 0.006964
+        "inputTokens": 6342,
+        "outputTokens": 5140,
+        "costUsd": 0.007436
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-15T08:35:06.946Z",
+  "generatedAt": "2026-12-15T20:31:49.716Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1771,22 +1771,22 @@
       "costUsd": 0.008119
     },
     "2026-12-15": {
-      "inputTokens": 45298,
-      "outputTokens": 26870,
-      "requests": 6,
-      "costUsd": 0.041304
+      "inputTokens": 67917,
+      "outputTokens": 42069,
+      "requests": 9,
+      "costUsd": 0.064067
     }
   },
   "lastRun": {
-    "inputTokens": 22646,
-    "outputTokens": 14378,
+    "inputTokens": 22619,
+    "outputTokens": 15199,
     "requests": 3,
-    "costUsd": 0.021783
+    "costUsd": 0.022763
   },
   "totalUsage": {
-    "inputTokens": 526893,
-    "outputTokens": 557330,
-    "requests": 132,
-    "costUsd": 0.774174
+    "inputTokens": 549512,
+    "outputTokens": 572529,
+    "requests": 135,
+    "costUsd": 0.796937
   }
 }

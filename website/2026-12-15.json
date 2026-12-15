@@ -22855,19 +22855,189 @@
         "generatedBy": "openai",
         "model": "gpt-5.6-luna"
       }
+    },
+    {
+      "filename": "Teams/trust-indicators.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "patch": "diff --git a/Teams/trust-indicators.md b/Teams/trust-indicators.md\nindex 17ab2b2..f33d9cc 100644\n--- a/Teams/trust-indicators.md\n+++ b/Teams/trust-indicators.md\n@@ -67,7 +67,7 @@ Whenever you interact with someone from outside your organization, Teams display\n \r\n | Appears when the user is | Tooltip shown on hover or profile card |\r\n | --- | --- |\r\n-| Part of an external organization that your organization trusts. [Learn more about specifying trusted Microsoft 365 organizations.](/en-us/microsoftteams/trusted-organizations-external-meetings-chat?tabs=organization-settings)**Note:** For cross-cloud tenants, this label appears only if you have a cross-cloud trust arrangement with that tenant. | \"[Name] is part of a trusted organization.\" |\r\n+| Part of an external organization that your organization trusts. Learn more about specifying trusted Microsoft 365 organizations in the [Microsoft Teams admin center](/en-us/microsoftteams/trusted-organizations-external-meetings-chat?tabs=organization-settings) or the [Microsoft Entra admin center](/en-us/entra/external-id/cross-tenant-access-settings-b2b-collaboration#add-an-organization)**Note:** For cross-cloud tenants, this label appears only if you have a cross-cloud trust arrangement with that tenant. | \"[Name] is part of a trusted organization.\" |\r\n | Member of a shared channel with your organization. [Learn more about shared channels.](/en-us/microsoftteams/shared-channels)**Note 1:** For cross-cloud tenants, this label appears only if you have a cross-cloud trust arrangement with that tenant. **Note 2:** If you have B2B direct connect with an organization for Shared Channels but they're not part of your organization's allow list, you will see them as External-Unfamiliar outside of Shared Channels. | \"[Name] is part of a trusted organization.\" |\r\n | From an organization, with a cross-cloud trust arrangement with yours. [Learn more about cross-cloud meetings.](/en-us/microsoftteams/cross-cloud-meetings) | \"[Name] is part of a trusted organization.\" |\r\n | A phone number you added as a contact | \"[Name] is not part of your organization but is someone you’ve added as a contact.\" |\r\n",
+      "baseCommitSha": "fa856040989e39f538d4f43228acb821d87baa00",
+      "commitSha": "b784a75f8be1aad11781edf73b0ee11cf406218c",
+      "commitMessage": "Mirror Learn: 1 changed, 1 removed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-15 04:44:32 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/trust-indicators.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/trust-indicators",
+      "eventId": "teams-docs:b784a75f8be1aad11781edf73b0ee11cf406218c:modified:Teams/trust-indicators.md",
+      "firstSeenAt": "2026-12-15T08:35:00.397Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Trusted organization guidance updated",
+        "summary": "The trust indicators documentation now links to trusted Microsoft 365 organization settings in both the Microsoft Teams admin center and Microsoft Entra admin center.",
+        "adminImpact": "No administrator action is required; the documentation provides updated navigation links.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
     }
   ],
-  "deletedFiles": [],
-  "messageCenterItems": [],
+  "deletedFiles": [
+    {
+      "filename": "Teams/teams-client-uninstall-script.md",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 74,
+      "changes": 74,
+      "patch": "diff --git a/Teams/teams-client-uninstall-script.md b/Teams/teams-client-uninstall-script.md\ndeleted file mode 100644\nindex 81b9026..0000000\n--- a/Teams/teams-client-uninstall-script.md\n+++ /dev/null\n@@ -1,76 +0,0 @@\n----\n-title: Uninstallation script for the classic Teams client - Microsoft Teams | Microsoft Learn\n-description: Documenting for a downloadable uninstall script for the classic Teams client which allows you to manually shut off and remove the classic Teams client after moving to the new Teams client on non-VDI devices.\n-canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-client-uninstall-script\n-platformId: 9d6273e4-adcd-9d1e-3c57-a3ea2b947467\n-locale: en-us\n-uhfHeaderId: MSDocsHeader-MicrosoftTeams\n-page_type: conceptual\n-breadcrumb_path: /microsoftteams/breadcrumb/toc.json\n-ms.suite: office\n-feedback_system: Standard\n-feedback_product_url: https://aka.ms/TeamsFeedback\n-recommendations: true\n-author: DivySri-RK\n-ms.author: divyasrirk\n-manager: jtremper\n-ms.topic: install-set-up-deploy\n-ms.date: 2026-02-23T00:00:00Z\n-ms.service: msteams\n-ms.subservice: msteams-admin\n-audience: admin\n-ms.collection:\n-- M365-collaboration\n-- m365initiative-deployteams\n-ms.reviewer: asgupta\n-search.appverid: MET150\n-f1.keywords: NOCSH\n-ms.localizationpriority: medium\n-document_id: f53c813a-c32a-a31f-c318-ef26fc0319c4\n-document_version_independent_id: f53c813a-c32a-a31f-c318-ef26fc0319c4\n-original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-client-uninstall-script.md\n-site_name: Docs\n-depot_name: office.OfficeDocs-MicrosoftTeams\n-schema: Conceptual\n-toc_rel: toc.json\n-pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}\n-feedback_help_link_type: ''\n-feedback_help_link_url: ''\n-asset_id: teams-client-uninstall-script\n-moniker_range_name: ''\n-source_path: Teams/teams-client-uninstall-script.md\n-github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-client-uninstall-script.md\n----\n-\n-# Uninstallation script for the classic Teams client - Microsoft Teams\n-\n-Microsoft has an [uninstallation script](https://aka.ms/uninstallclassicteamsscript) designed to uninstall the classic Teams client from all user profiles found on devices in your organization. If the classic Teams client is running for any user on the machine at the time the script is run, this script also ends the existing classic Teams running instance.\r\n-\r\n-## Using the script\r\n-\r\n-### Running the script on a single device\r\n-\r\n-If you want to have the uninstallation script run for a single device, run it on that device [in administrative mode](/en-us/powershell/scripting/learn/ps101/01-getting-started#how-to-launch-powershell). After you run the script, the classic Teams client is uninstalled from all user profiles of the specified device.\r\n-\r\n-## Running the script with device management software\r\n-\r\n-If you need to have this uninstallation script run across all devices in your organization, run this script using device management software, like Intune. We have [sample instructions](https://github.com/microsoft/MDE-PowerBI-Templates/blob/master/ASR_scripts/AddShortcuts_with_Intune.md) for running the script in Intune.\r\n-\r\n-If the script is run in Intune or other device management software:\r\n-\r\n-- Admins get results in the form of .JSON that indicates different parameters, like how many instances of classic Teams there are, how many have been uninstalled from devices, and so on.\r\n-- Admins can download these results as a .CSV file.\r\n-\r\n-Note\r\n-\r\n-After the uninstallation of classic Teams, new Teams and Teams meeting add-in (TMA) might not work together. See [this article](/en-us/microsoftteams/troubleshoot/meetings/teams-meeting-add-in-missing#cause) for more information.\r\n-\r\n-### Teams meeting add-in issue resolution\r\n-\r\n-Please check the Teams version using [Find the version of Microsoft Teams you're using - Microsoft Support](https://support.microsoft.com/en-us/office/find-the-version-of-microsoft-teams-you-re-using-e6d3421f-b4f2-4fc6-a69e-ebc528fb1216).\r\n-\r\n-If version is below 24215.1007.3082.1590, then Microsoft has [an additional script](https://download.microsoft.com/download/d/f/c/dfc1a7ce-e3da-4e12-94fc-bea60ba3d9ba/DetectAndUninstallTMA.ps1) to prevent the TMA issue.\r\n-\r\n-Note\r\n-\r\n-If the new Teams client is running and the TMA issue is detected by this script, it can't fix the issue. If you need to have this TMA script run across all devices in your organization in user context, please refer to these [sample instructions](https://github.com/microsoft/MDE-PowerBI-Templates/blob/master/ASR_scripts/AddShortcuts_with_Intune.md) for running the script in Intune. (User context can be selected by setting **Run this script using the logged-on credentials** to **Yes**.)\n\\ No newline at end of file\n",
+      "baseCommitSha": "fa856040989e39f538d4f43228acb821d87baa00",
+      "commitSha": "b784a75f8be1aad11781edf73b0ee11cf406218c",
+      "commitMessage": "Mirror Learn: 1 changed, 1 removed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-15 04:44:32 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/teams-client-uninstall-script.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/teams-client-uninstall-script",
+      "eventId": "teams-docs:b784a75f8be1aad11781edf73b0ee11cf406218c:removed:Teams/teams-client-uninstall-script.md",
+      "firstSeenAt": "2026-12-15T08:35:00.389Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Classic Teams uninstall script documentation removed",
+        "summary": "The documentation page for the classic Teams uninstall script was deleted, including instructions for running it on individual devices or through device management software and resolving Teams meeting add-in issues.",
+        "adminImpact": "Administrators relying on this page can no longer access its script deployment and troubleshooting guidance at the documented URL.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "messageCenterItems": [
+    {
+      "id": "MC1593036",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-15",
+      "title": "Microsoft Teams: Pages (Loop) shared in chats and channels will open in Teams by default",
+      "summary": "Pages (Loop) shared in Microsoft Teams chats and channels will open by default within Teams, allowing users to edit and discuss content directly in the main or a separate Teams window. Rollout begins mid-January 2027, with general availability by early February 2027. Users can still choose to open Pages in a browser.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1593036/",
+      "originalUrl": "https://mc.merill.net/message/MC1593036",
+      "body": "<p><b><b>What and why</b></b></p><p>We are improving how users open and collaborate on Pages shared in Microsoft Teams chats and channels. When users open Pages shared in Teams chats and channels, the Pages will open in Teams by default. Users can edit and discuss content with teammates in the main Teams window or a separate window.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>Public Preview:</b> Rollout will begin in mid-January 2027 and is expected to complete by mid-January 2027.</li><li><b>General Availability (Worldwide, GCC, GCC High):</b> Rollout will begin in late January 2027 and is expected to complete by early February 2027.</li><li><b>General Availability (DoD):</b> Rollout will begin in late January 2027 and is expected to complete by mid-February 2027.</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Users who access Pages (Loop) shared in Microsoft Teams chats and channels.</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Teams</li><li>Microsoft Loop (Pages)</li></ul><p><i>What will happen</i></p><ul><li>Pages shared in Teams chats and channels will open directly in Teams by default.</li><li>Users will be able to:<ul><li>Edit Pages and discuss content with teammates without leaving Teams.</li><li>Open Pages in the main Teams window or a separate window.</li><li>Continue to choose to open Pages in a browser from the Teams view.</li></ul></li></ul><p><i>Current experience: Pages open in a browser</i></p><p></p><p><i>New experience: Pages can open in the main Teams window or a separate window</i></p><p></p><p></p><p><b><b>Action required and recommendations</b></b></p><p>We recommend that you inform users who work with Pages (Loop) about this upcoming change to their experience in Teams.</p><p><b><b>Learn more</b></b></p><p>We will update this post with new documentation.</p><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "New feature",
+        "User impact"
+      ],
+      "startDate": "2026-12-15T04:25:05Z",
+      "endDate": "2027-03-19T06:00:00Z",
+      "lastModifiedDateTime": "2026-12-15T04:25:27.813Z",
+      "version": "2026-12-15T04:25:27.813Z",
+      "eventId": "message-center:MC1593036:2026-12-15T04:25:27.813Z",
+      "firstSeenAt": "2026-12-15T08:35:06.621Z"
+    },
+    {
+      "id": "MC1593034",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-15",
+      "title": "Microsoft Teams: Set and manage meeting timers in Teams Rooms on Windows",
+      "summary": "Microsoft Teams Rooms on Windows will introduce a shared countdown timer, controllable via the room's touch console, visible to all participants, and integrated with Copilot-created agendas. This feature requires a Teams Rooms Pro license and will roll out globally from mid-January to early February 2027.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1593034/",
+      "originalUrl": "https://mc.merill.net/message/MC1593034",
+      "body": "<p><b><b>What and why</b></b></p><p>We are introducing a shared countdown timer in Microsoft Teams Rooms on Windows to help participants keep meetings on track. Users can start, pause, resume, or cancel a timer from the room's touch console. The countdown appears on the front-of-room display and in participants' meeting views. If meeting organizers use Copilot to create an agenda, that agenda will also be visible in the Teams Rooms meeting experience. <b>These capabilities require a Teams Rooms Pro license.</b></p><p><b><b>Rollout schedule</b></b></p><ul><li><b>General Availability (Worldwide):</b> Rollout will begin in mid-January 2027 and is expected to complete by early February 2027.</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Organizations using Microsoft Teams Rooms on Windows with a Teams Rooms Pro license.</li><li>Meeting organizers and participants using these rooms.</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Teams Rooms on Windows</li><li>Microsoft Teams</li></ul><p><i>What will happen</i></p><ul><li>Users can start, pause, resume, or cancel a shared countdown timer from the room's touch console.</li></ul><p></p><ul><li>The countdown will appear on the front-of-room display and in participants' meeting views.</li></ul><p></p><ul><li>Timer controls will be available for scheduled meetings and Meet Now meetings.</li><li>Copilot-created meeting agendas will be visible in the Teams Rooms meeting experience.</li></ul><p></p><p><b><b>Action required and recommendations</b></b></p><p>We recommend that you:</p><ul><li>Confirm that applicable Teams Rooms on Windows devices have a Teams Rooms Pro license.</li><li>Inform meeting organizers and room users about the new timer controls and the ability to view Copilot-created meeting agendas in the room experience.</li></ul><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "New feature",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-15T04:21:51Z",
+      "endDate": "2027-03-05T06:00:00Z",
+      "lastModifiedDateTime": "2026-12-15T04:22:19.06Z",
+      "version": "2026-12-15T04:22:19.06Z",
+      "eventId": "message-center:MC1593034:2026-12-15T04:22:19.06Z",
+      "firstSeenAt": "2026-12-15T08:35:06.621Z"
+    },
+    {
+      "id": "MC1593027",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-15",
+      "title": "Microsoft Teams: Explicit consent for Copilot for PSTN participants in meetings and 1:1 calls",
+      "summary": "Microsoft Teams will extend Explicit Consent for Copilot to PSTN participants in meetings and 1:1 calls, combining consent for recording, transcription, and Copilot into a single prompt. Rollout begins mid-January 2027. Participants press 1 to consent or 2 to decline and remain muted until consenting.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Major update",
+      "url": "/message-center/MC1593027/",
+      "originalUrl": "https://mc.merill.net/message/MC1593027",
+      "body": "<p><b><b>What and why</b></b></p><p>We are extending Explicit Consent for Copilot to PSTN participants in Microsoft Teams meetings and 1:1 calls.</p><p>Explicit Consent for recording and transcription is already available for PSTN participants in Teams meetings. With this update, consent will also cover Copilot, including scenarios where Copilot is used without recording or transcription.</p><p>A single consent decision covers recording, transcription, and Copilot. Once participants provide consent, they will not receive another prompt if another capability starts during the same meeting or call.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>General Availability (Worldwide):</b> Rollout will begin in mid-January 2027 and is expected to complete by late January 2027.</li><li><b>General Availability (GCC, GCC High, DoD):</b> Rollout will begin in mid-January 2027 and is expected to complete by mid-February 2027.</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Organizations using Microsoft Teams PSTN calling or Audio Conferencing.</li><li>PSTN participants in meetings or 1:1 calls where recording, transcription, or Copilot is used and Explicit Consent is enabled.</li><li>IT administrators, meeting organizers, and support teams.</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Teams meetings and 1:1 calls with PSTN participants.</li><li>This update applies only to PSTN participants and does not change the Teams client experience.</li></ul><p><i>What will happen</i></p><ul><li>When the applicable Explicit Consent policy is enabled, PSTN participants will receive an audio consent announcement when recording, transcription, or Copilot starts.</li><li>Participants can press 1 to provide consent and speak.</li><li>Participants who press 2 to decline consent will remain muted until they provide consent.</li><li>A single consent decision covers recording, transcription, and Copilot, including Copilot-only scenarios.</li><li>If the applicable policy is disabled, participants will not receive a consent prompt.</li><li>Explicit Consent has separate policies for meetings and calls. Each policy includes one setting that covers recording, transcription, and Copilot. When the applicable policy is enabled, participants must provide consent if any of these capabilities are used.</li></ul><p><b>Consent announcements</b></p><ul><li><b>Meetings:</b> \"<i>Press 1 to consent to recording, transcription, or processing your audio for meeting capabilities.</i>\"</li><li><b>1:1 calls:</b> \"<i>Press 1 to consent to recording, transcription, or processing your audio for call capabilities.</i>\"</li></ul><p><b><b>Action required and recommendations</b></b></p><p>No action is required. The consent experience applies automatically when the relevant Explicit Consent policy is enabled.</p><p>We recommend that you:</p><ul><li>Review your existing Explicit Consent policies for meetings and calls.</li><li>Inform PSTN users about the consent experience.</li><li>Update your support materials to reflect this change.</li><li>Explain to users that pressing 1 provides consent, while pressing 2 declines consent and keeps participants muted until they provide consent.</li></ul><p><b><b>Learn more</b></b></p><ul><li>(To be updated) <a href=\"https://learn.microsoft.com/microsoftteams/conferencing-recording-consent\" rel=\"noopener noreferrer\">Explicit recording and transcription consent for Audio Conferencing - Microsoft Teams | Microsoft Learn</a></li></ul><p><b><b>Compliance considerations</b></b></p><p><i>Does the change modify, interrupt, or disable any Microsoft Purview capabilities?</i></p><ul><li>Audit logging capabilities: <b>No.</b> Consent information is logged, but it uses the existing audit mechanism without modifying the audit capability.</li></ul>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Feature update",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-15T04:15:52Z",
+      "endDate": "2027-03-19T06:00:00Z",
+      "lastModifiedDateTime": "2026-12-15T04:18:10.023Z",
+      "version": "2026-12-15T04:18:10.023Z",
+      "eventId": "message-center:MC1593027:2026-12-15T04:18:10.023Z",
+      "firstSeenAt": "2026-12-15T08:35:06.621Z"
+    }
+  ],
   "summary": {
-    "totalCommits": 1,
-    "totalFiles": 879,
+    "totalCommits": 2,
+    "totalFiles": 881,
     "authors": [
       "github-actions[bot]"
     ]
   },
   "englishSummary": {
-    "overview": "Today's report includes 5 new, 874 updated, and 0 removed Microsoft Teams documentation files across 10 documentation areas.",
+    "overview": "Today's report includes 5 new, 875 updated, and 1 removed Microsoft Teams documentation files across 10 documentation areas.",
     "groups": [
       {
         "category": "Private preview",
@@ -23550,7 +23720,9 @@
           "Teams/what-are-communications-credits.md",
           "Teams/what-are-emergency-locations-addresses-and-call-routing.md",
           "Teams/what-is-phone-system-in-office-365.md",
-          "Teams/who-can-bypass-meeting-lobby.md"
+          "Teams/who-can-bypass-meeting-lobby.md",
+          "Teams/trust-indicators.md",
+          "Teams/teams-client-uninstall-script.md"
         ]
       },
       {

@@ -1131,49 +1131,49 @@
       }
     },
     "2026-12-15": {
-      "headline": "Public-cloud PMP management requires Admin Agent 903 for Teams Android devices",
-      "overview": "The period was dominated by metadata, title, schema, and formatting maintenance, but several updates have direct administrator value. Teams Android Devices Management Apps documentation records mandatory Admin Agent 903 support for PMP device management in the Public cloud, while Teams Rooms guidance adds AOSP enrollment, Conditional Access, licensing, testing, and rollback checkpoints. Teams Phone guidance also documents voice-selection procedures for auto attendants and call queues.",
-      "adminImpact": "Prioritize the mandatory Admin Agent 903 update for Public-cloud PMP-managed devices; it is not released to GCC, GCC-H, or DoD clouds. For Teams Rooms pilots, prepare AOSP enrollment profiles and applicable compliance policies before Android sign-in, verify that licensing covers Intune because Teams Rooms Basic does not include it, and document production-equivalent tests and rollback plans. The auto attendant voice guidance is available as a reference, with no deadline or required migration stated.",
+      "headline": "Teams schedules PSTN Copilot consent, in-app Loop pages, and Rooms timers",
+      "overview": "Three Message Center notices announce Teams changes rolling out from mid-January through early February 2027: combined Copilot consent for PSTN participants, Teams as the default home for shared Loop Pages, and a Pro-licensed meeting timer for Teams Rooms on Windows. The remaining evidence is dominated by documentation maintenance, with the most meaningful administrator guidance covering Teams Rooms deployment dependencies and a mandatory public-cloud device-management app update.",
+      "adminImpact": "Teams Rooms deployments should account for the Pro requirement for meeting timers, AOSP Device Management and Conditional Access planning for Android devices and panels, and the absence of Intune licensing in Teams Rooms Basic. Public-cloud administrators using PMP device management must accommodate Admin Agent 903. The PSTN consent and Loop Page notices specify user-facing behavior but no tenant configuration step in the supplied evidence.",
       "keyChanges": [
         {
-          "title": "Admin Agent 903 is mandatory for Public-cloud PMP management",
-          "detail": "The Teams Android Devices Management Apps release notes add Admin Agent 903, covering protected Teams communication, duplicate-message filtering, enrollment and authentication resiliency, and command and diagnostics reliability. The update is mandatory for PMP device management in the Public cloud and is not released to GCC, GCC-H, or DoD clouds.",
-          "product": "Devices",
-          "sourceId": "doc-2026-12-15-release-notes-for-teams-android-devices-management-apps-microsoft-teams-214"
+          "title": "PSTN participants get one combined Copilot consent prompt",
+          "detail": "Teams will extend Explicit Consent for Copilot to PSTN participants in meetings and 1:1 calls. The single prompt combines consent for recording, transcription, and Copilot; rollout begins in mid-January 2027. Participants press 1 to consent or 2 to decline and remain muted until they consent.",
+          "product": "Teams",
+          "sourceId": "MC1593027"
         },
         {
-          "title": "Teams Rooms deployment guidance adds AOSP, Conditional Access, and licensing checkpoints",
-          "detail": "The deployment overview adds rollout gates and platform-specific setup checkpoints, says Teams Rooms on Android and Teams panels use AOSP Device Management when Intune enrollment applies, and notes that Teams Rooms Basic does not include Intune licensing.",
+          "title": "Shared Loop Pages will open inside Teams by default",
+          "detail": "Pages (Loop) shared in chats and channels will open in Teams by default, where users can edit and discuss them in the main or a separate Teams window. Rollout begins in mid-January 2027, with general availability by early February; users can still choose to open Pages in a browser.",
+          "product": "Teams",
+          "sourceId": "MC1593036"
+        },
+        {
+          "title": "Teams Rooms on Windows adds a Pro-only shared meeting timer",
+          "detail": "A globally rolling-out countdown timer will be controllable from the room touch console and visible to all participants. It also integrates with Copilot-created agendas. The rollout is scheduled from mid-January to early February 2027 and requires a Teams Rooms Pro license.",
+          "product": "Teams Rooms",
+          "sourceId": "MC1593034"
+        },
+        {
+          "title": "Teams Rooms deployment guidance adds AOSP and licensing checkpoints",
+          "detail": "The updated deployment overview adds rollout gates, Conditional Access planning, platform-specific setup checkpoints, and testing guidance. It states that Teams Rooms on Android and Teams panels use AOSP Device Management when Intune enrollment applies, and that Teams Rooms Basic does not include Intune licensing.",
           "product": "Teams Rooms",
           "sourceId": "doc-2026-12-15-microsoft-teams-rooms-deployment-overview-microsoft-teams-606"
         },
         {
-          "title": "Teams Rooms preparation guidance expands testing and rollback procedures",
-          "detail": "The environment-preparation guidance now covers identity and enrollment, device security, platform-specific management, connectivity dependencies, production-equivalent testing, rollback planning, and retesting after major changes. It advises avoiding interactive sign-in requirements and documenting test results and rollback procedures.",
-          "product": "Teams Rooms",
-          "sourceId": "doc-2026-12-15-prepare-your-environment-for-teams-rooms-microsoft-teams-612"
-        },
-        {
-          "title": "Auto attendant guidance documents voice selection and language limits",
-          "detail": "The setup article now documents Teams admin center instructions for selecting a male or female voice for system prompts and text-to-speech greetings, along with language limitations and call queue voice guidance. A previous Canada-specific 2026 daylight-saving notice was removed.",
-          "product": "Teams Phone",
-          "sourceId": "doc-2026-12-15-setup-auto-attendant-microsoft-teams-58"
-        },
-        {
-          "title": "Device release notes record December security and reliability fixes",
-          "detail": "The device release-notes page adds December 7 and 11 entries covering security and reliability fixes, corrected font-size behavior, faster call-transfer number display, and reduced sidecar-page delays. The update provides version-evaluation context without specifying a required administrator action.",
+          "title": "Admin Agent 903 is mandatory for public-cloud PMP management",
+          "detail": "Updated release notes document Admin Agent 903 with protected Teams communication, duplicate-message filtering, enrollment and authentication resiliency fixes, and command and diagnostics reliability improvements. The update is available only in the Public cloud and is mandatory for PMP device management; it is not released to GCC, GCC-H, or DoD clouds.",
           "product": "Devices",
-          "sourceId": "doc-2026-12-15-release-notes-for-devices-in-microsoft-teams-microsoft-teams-222"
+          "sourceId": "doc-2026-12-15-release-notes-for-teams-android-devices-management-apps-microsoft-teams-214"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-15T02:57:18.517Z",
+      "generatedAt": "2026-12-15T08:35:06.946Z",
       "usage": {
-        "inputTokens": 6070,
-        "outputTokens": 3297,
-        "costUsd": 0.00517
+        "inputTokens": 6086,
+        "outputTokens": 3261,
+        "costUsd": 0.00513
       }
     }
   },
@@ -1455,49 +1455,49 @@
       }
     },
     "2026-12-14": {
-      "headline": "Admin Agent 903 is mandatory for Public-cloud PMP device management",
-      "overview": "Amid a maintenance-heavy set of updates, the clearest administrator change is the mandatory Admin Agent 903 requirement for Public-cloud PMP management. Teams Rooms deployment guidance adds AOSP Device Management and Conditional Access checkpoints, rollout gates, and a licensing caveat. Two user-facing Teams rollouts also stand out: Activity in Other Accounts and Orgs is moving from preview toward February 2027 general availability, while centralized resource management will replace the “In this chat” and “In this channel” panes. The Auto Attendant setup guide now documents voice selection in Teams admin center.",
-      "adminImpact": "Public-cloud administrators using PMP must accommodate Admin Agent 903; the update is not released to GCC, GCC-H, or DoD clouds. For Teams Rooms pilots, prepare AOSP enrollment profiles and applicable compliance policies before Android sign-in, validate platform-specific policies and licensing, and account for the fact that Teams Rooms Basic does not include Intune licensing. The centralized-resource notice says no admin action is required, while the cross-account notice reports no security or compliance changes. Auto Attendant administrators can use the voice setting to keep prompts consistent; no required action or deadline is stated.",
+      "headline": "PSTN Copilot consent and Rooms timers headline Teams’ January rollout",
+      "overview": "The period’s clearest product changes are a new consent flow for PSTN participants when Copilot is used, a Pro-gated shared timer for Teams Rooms on Windows, and a default-in-Teams experience for Loop Pages. Admin-facing guidance also adds concrete Teams Rooms deployment checkpoints and records Admin Agent 903 as mandatory for Public-cloud PMP management. Most other supplied updates are mechanical Learn maintenance involving metadata, headings, schema, links, or formatting.",
+      "adminImpact": "The concrete administrator concerns are licensing and device management: the Rooms timer requires Teams Rooms Pro; the deployment guidance calls for AOSP enrollment profiles and applicable compliance policies for Android devices and Teams panels when Intune enrollment applies, while Teams Rooms Basic does not include Intune licensing. Public-cloud administrators using PMP must accommodate Admin Agent 903. The Copilot and Loop notices describe user-facing behavior and rollout dates but specify no administrator setting or action.",
       "keyChanges": [
         {
-          "title": "PMP device management requires Admin Agent 903 in Public cloud",
-          "detail": "The updated release notes cover Admin Agent 903 security and reliability fixes, including protected Teams communication, duplicate-message filtering, enrollment and authentication resiliency, and command and diagnostics improvements. The app is available only in the Public cloud and is mandatory for PMP device management; GCC, GCC-H, and DoD are excluded.",
-          "product": "Devices",
-          "sourceId": "doc-2026-12-15-release-notes-for-teams-android-devices-management-apps-microsoft-teams-214"
+          "title": "PSTN participants get a single Copilot consent prompt",
+          "detail": "Beginning in mid-January 2027, Teams will extend Explicit Consent for Copilot to PSTN participants in meetings and 1:1 calls. One prompt covers recording, transcription, and Copilot; participants press 1 to consent or 2 to decline, and remain muted until they consent.",
+          "product": "Teams",
+          "sourceId": "MC1593027"
         },
         {
-          "title": "Teams Rooms deployment planning adds AOSP, Conditional Access, and licensing checkpoints",
-          "detail": "The deployment overview now includes rollout gates and platform-specific setup checkpoints, and says Teams Rooms on Android and Teams panels use AOSP Device Management when Intune enrollment applies. It also states that Teams Rooms Basic does not include Intune licensing, with guidance to prepare AOSP enrollment profiles and validate compliance policies during pilots.",
+          "title": "Teams Rooms on Windows adds a Pro-gated shared meeting timer",
+          "detail": "A shared countdown timer will be controllable from the room touch console, visible to all participants, and integrated with Copilot-created agendas. Global rollout runs from mid-January to early February 2027 and requires a Teams Rooms Pro license.",
+          "product": "Teams Rooms",
+          "sourceId": "MC1593034"
+        },
+        {
+          "title": "Teams Rooms guidance adds AOSP, Conditional Access, and licensing checkpoints",
+          "detail": "The deployment overview adds rollout gates, Conditional Access planning, and platform-specific setup checkpoints. It says Teams Rooms on Android and Teams panels use AOSP Device Management when Intune enrollment applies, and states that Teams Rooms Basic does not include Intune licensing.",
           "product": "Teams Rooms",
           "sourceId": "doc-2026-12-15-microsoft-teams-rooms-deployment-overview-microsoft-teams-606"
         },
         {
-          "title": "Activity in Other Accounts and Orgs heads toward February 2027 general availability",
-          "detail": "The revised panel lets users preview and access chats and channels across multiple accounts without switching tenants. The notice describes rollout from a mid-November 2026 preview to February 2027 general availability and says there are no security or compliance changes.",
-          "product": "Teams",
-          "sourceId": "MC1532248"
+          "title": "Release notes mark Admin Agent 903 mandatory for Public-cloud PMP",
+          "detail": "The updated release notes describe protected Teams communication, duplicate-message filtering, enrollment and authentication resiliency, and command and diagnostics reliability improvements. They say Admin Agent 903 is mandatory for PMP device management in the Public cloud and is not released to GCC, GCC-H, or DoD clouds.",
+          "product": "Devices",
+          "sourceId": "doc-2026-12-15-release-notes-for-teams-android-devices-management-apps-microsoft-teams-214"
         },
         {
-          "title": "Centralized resource management will remove the “In this chat” and “In this channel” panes",
-          "detail": "Teams is rolling out a resource-management area below chat and channel headers where users can pin and organize resources, including on mobile. The rollout began in late September 2026, and the notice says no administrator action is required.",
+          "title": "Loop Pages will open in Teams by default",
+          "detail": "Starting in mid-January 2027, Pages (Loop) shared in chats and channels will open in Teams, where users can edit and discuss them in the main or a separate Teams window. General availability is planned by early February, while users can still choose to open Pages in a browser.",
           "product": "Teams",
-          "sourceId": "MC1473153"
-        },
-        {
-          "title": "Auto Attendant guidance adds voice selection in Teams admin center",
-          "detail": "The setup article now gives steps to choose a male or female voice for system prompts and text-to-speech greetings, with language limitations and call queue voice guidance. It also removes the previous Canada-specific 2026 daylight-saving notice.",
-          "product": "Teams Phone",
-          "sourceId": "doc-2026-12-15-setup-auto-attendant-microsoft-teams-58"
+          "sourceId": "MC1593036"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-15T02:57:18.517Z",
+      "generatedAt": "2026-12-15T08:35:06.946Z",
       "usage": {
-        "inputTokens": 10204,
-        "outputTokens": 4889,
-        "costUsd": 0.007908
+        "inputTokens": 10215,
+        "outputTokens": 6371,
+        "costUsd": 0.009688
       }
     }
   },
@@ -1549,37 +1549,37 @@
       }
     },
     "2026-12": {
-      "headline": "eCDN runner keys due January 18 as Teams splits Copilot meeting controls",
-      "overview": "The month was maintenance-heavy—887 of 925 records were updates—but several administrator-relevant changes stand out. Legacy Microsoft eCDN Silent Test runners need tenant-specific keys by January 18, 2027, while Teams is replacing the Copilot meeting policy with separate MeetingAI and TranscriptionWithMeetingAI policies. External-chat file attachments become enabled by default in January, and Teams is adding targeted-release voice-phishing detection. A substantive security documentation update also clarifies default weaponizable-file protection and blocked-extension-list behavior.",
-      "adminImpact": "Generate and configure eCDN runner keys before January 18. Inventory automation and policy references that use the Copilot meeting policy, then update them for the January policy transition. Decide whether default external-chat file sharing fits organizational requirements and disable it through Teams PowerShell if necessary. Evaluate activation of voice-phishing detection, which is off by default. Review weaponizable-file protection settings, especially whether a custom extension list prevents Microsoft’s default list from receiving automatic updates.",
+      "headline": "eCDN runner keys and new Teams AI policies set January admin deadlines",
+      "overview": "December’s highest-impact Teams changes center on January readiness: legacy Microsoft eCDN Silent Test runners must adopt tenant-specific runner keys by January 18, while the Copilot meeting policy is being replaced by MeetingAI and TranscriptionWithMeetingAI. External-chat file sharing is also becoming enabled by default, and PSTN Copilot consent adds a new participant gate. Among the supplied Learn updates, most are metadata or formatting maintenance; the substantive security exception clarifies weaponizable-file protection defaults and blocked-extension list behavior.",
+      "adminImpact": "Generate and configure tenant-specific eCDN runner keys before January 18, 2027, and update automation that references the Copilot meeting policy before the January rollout. For external chats, administrators retain a Teams PowerShell option to disable Attach file and drag-and-drop, while existing OneDrive and SharePoint sharing policies continue to apply. Review the weaponizable-file protection setting and blocked-extension configuration against organizational requirements; no mandatory change is stated. The PSTN consent notice specifies participant behavior but does not identify an administrator setting or action.",
       "keyChanges": [
         {
-          "title": "Microsoft eCDN requires tenant-specific runner keys by January 18",
-          "detail": "Legacy Silent Test runners must use tenant-specific runner keys by January 18, 2027. The requirement applies to script-based and Direct Runner deployments on Windows and Mac; administrators should generate and configure the keys through the Microsoft eCDN admin portal before enforcement.",
+          "title": "eCDN Silent Test runners require tenant-specific keys by January 18",
+          "detail": "Legacy Microsoft eCDN Silent Test runners—including script-based and Direct Runner deployments on Windows and Mac—must use tenant-specific runner keys by January 18, 2027. Administrators should generate and configure the keys through the Microsoft eCDN admin portal before enforcement.",
           "product": "Microsoft eCDN",
           "sourceId": "MC1575961"
         },
         {
           "title": "Teams replaces the Copilot meeting policy with two AI controls",
-          "detail": "Beginning in January 2027, the existing Copilot meeting policy is being replaced by MeetingAI and TranscriptionWithMeetingAI policies. Existing settings will be mapped automatically, but scripts and policy references should be updated; the supplied notice says data processing does not change.",
-          "product": "Teams meetings and Copilot",
+          "detail": "Beginning in January 2027, MeetingAI and TranscriptionWithMeetingAI will replace the Copilot meeting policy. Existing settings will be mapped automatically and data processing will not change, but scripts and policy references need to be updated.",
+          "product": "Teams Meetings",
           "sourceId": "MC1532253"
         },
         {
           "title": "External-chat file sharing becomes enabled by default",
-          "detail": "Starting in January 2027, users will be able to use Attach file and drag-and-drop by default in external chats. Files remain in the sender’s OneDrive, permissions are assigned to chat participants, and existing OneDrive and SharePoint sharing policies continue to apply. Administrators can disable the capability through Teams PowerShell.",
-          "product": "Teams chat and external access",
+          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Files remain stored in the sender’s OneDrive with permissions assigned to chat participants, subject to existing OneDrive and SharePoint sharing policies; administrators can disable the experience through Teams PowerShell.",
+          "product": "Teams chat",
           "sourceId": "MC1479514"
         },
         {
-          "title": "AI voice-phishing detection arrives off by default",
-          "detail": "Targeted release begins in December 2026 for AI-based detection on inbound one-to-one external VoIP calls. Teams can show visual or audio warnings about potential scams, but administrators must activate the capability; it is off by default.",
-          "product": "Teams calling and security",
-          "sourceId": "MC1584670"
+          "title": "PSTN Copilot consent adds a single recording and AI consent prompt",
+          "detail": "For Teams meetings and one-to-one calls, the mid-January rollout will combine consent for recording, transcription, and Copilot into one prompt for PSTN participants. Pressing 1 grants consent, pressing 2 declines it, and participants remain muted until they consent.",
+          "product": "Teams Meetings and calls",
+          "sourceId": "MC1593027"
         },
         {
-          "title": "Security guidance clarifies weaponizable-file protection defaults",
-          "detail": "The updated Teams guidance states that protection is enabled by default for all users and can be managed in the Teams admin center or with PowerShell. Microsoft maintains the default blocked-extension list; using a custom list stops automatic updates, although administrators can reset the configuration to the default list.",
+          "title": "Weaponizable-file protection guidance specifies defaults and list updates",
+          "detail": "Updated Learn guidance states that protection is enabled by default for all users, is manageable in the Teams admin center or with PowerShell, and uses a Microsoft-maintained default blocked-extension list. A custom list stops automatic updates; administrators can reset it to the default list.",
           "product": "Security and compliance",
           "sourceId": "doc-2026-12-07-weaponizable-file-protection-in-microsoft-teams-microsoft-teams-01"
         }
@@ -1587,16 +1587,16 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-15T02:57:18.517Z",
+      "generatedAt": "2026-12-15T08:35:06.946Z",
       "usage": {
-        "inputTokens": 6378,
-        "outputTokens": 4306,
-        "costUsd": 0.006443
+        "inputTokens": 6345,
+        "outputTokens": 4746,
+        "costUsd": 0.006964
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-15T02:57:18.517Z",
+  "generatedAt": "2026-12-15T08:35:06.946Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1771,22 +1771,22 @@
       "costUsd": 0.008119
     },
     "2026-12-15": {
-      "inputTokens": 22652,
-      "outputTokens": 12492,
-      "requests": 3,
-      "costUsd": 0.019521
+      "inputTokens": 45298,
+      "outputTokens": 26870,
+      "requests": 6,
+      "costUsd": 0.041304
     }
   },
   "lastRun": {
-    "inputTokens": 22652,
-    "outputTokens": 12492,
+    "inputTokens": 22646,
+    "outputTokens": 14378,
     "requests": 3,
-    "costUsd": 0.019521
+    "costUsd": 0.021783
   },
   "totalUsage": {
-    "inputTokens": 504247,
-    "outputTokens": 542952,
-    "requests": 129,
-    "costUsd": 0.752391
+    "inputTokens": 526893,
+    "outputTokens": 557330,
+    "requests": 132,
+    "costUsd": 0.774174
   }
 }

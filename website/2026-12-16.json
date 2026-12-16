@@ -289,6 +289,85 @@
       "version": "2026-12-16T00:47:39.047Z",
       "eventId": "message-center:MC1577158:2026-12-16T00:47:39.047Z",
       "firstSeenAt": "2026-12-16T02:28:00.421Z"
+    },
+    {
+      "id": "MC1562278",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-16",
+      "title": "Microsoft Teams: Expanded Markdown support in the compose box",
+      "summary": "Microsoft Teams will expand Markdown support in the compose box, allowing users to write with visible syntax, use a Markdown toolbar, preview messages, and switch between Markdown and rich text. Public preview starts early January 2027; general availability begins early February 2027. No admin action required.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1562278/",
+      "originalUrl": "https://mc.merill.net/message/MC1562278",
+      "body": "<p>Updated December 16, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and why</b></b></p><p><span>Microsoft Teams is introducing an updated Markdown compose experience with expanded formatting support. Users can write and edit with Markdown syntax intact, without formatting automatically rendering as they type. A dedicated Markdown toolbar helps users insert formatting syntax, preview the rendered message before sending, and switch between Markdown and rich text.</span></p><p></p><p><b><b>Rollout schedule</b></b></p><ul><li><b>Public preview:</b> Beginning in <b>early January 2027</b> (previously mid-December 2026) and expected to complete by<b> mid-January 2027</b> (previously late December 2026)</li><li><b>General Availability (Worldwide, GCC, GCC High, DoD):</b> Beginning in <b>early February 2027</b> (previously mid-January)<b> </b>and expected to complete by <b>late March 2027</b> (previously late February)</li></ul><p></p><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Microsoft Teams users who compose messages in chats and channels on supported platforms</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Teams for Windows, Mac, and web</li></ul><p><i>What will happen</i></p><p><span>Users will be able to select Format in Markdown from the compose box’s </span><b><i>Actions and apps (+)</i></b><span> menu (Screenshot 1).</span></p><p></p><p><span>The updated experience includes:</span></p><ul><li><span>Markdown authoring without live rendering: Syntax remains visible and editable while users write.</span></li><li><span>A dedicated Markdown toolbar: Users can insert syntax for formatting (Screenshot 2).</span></li></ul><p></p><p></p><ul><li><span>Message preview: Users can turn on Preview message to see the rendered formatting before sending (Screenshot 3).</span></li></ul><p></p><ul><li><b>Switching between compose modes:</b><span> Users can select </span><b><i>Format in rich text</i></b><span> from the same menu to return to rich text authoring (Screenshot 4).</span><ul><li><span></span></li></ul></li></ul><p><span>Teams will remember the user’s selected compose mode and apply it across chats and channels until the user switches modes.</span></p><p></p><p><b>Learn more</b></p><ul><li><a href=\"https://support.microsoft.com/teams/chat/use-markdown-formatting-in-microsoft-teams#tabpanel_1_desktop\" rel=\"noopener noreferrer\">Use Markdown formatting in Microsoft Teams | Microsoft Support</a></li></ul><p></p><p><b><b>Action required and recommendations</b></b></p><p>No admin action is required to prepare for this feature.</p><p></p><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "Feature update",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-11-20T23:36:31Z",
+      "endDate": "2027-05-03T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-16T19:03:51.91Z",
+      "version": "2026-12-16T19:03:51.91Z",
+      "eventId": "message-center:MC1562278:2026-12-16T19:03:51.91Z",
+      "firstSeenAt": "2026-12-16T20:28:11.368Z"
+    },
+    {
+      "id": "MC1584670",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-16",
+      "title": "Microsoft Teams: AI-based Voice Phishing Detection for external calls can alert you to potential scams",
+      "summary": "Microsoft Teams will roll out AI-based Voice Phishing Detection for external one-to-one VoIP calls starting January 2027 (public preview) and February 2027 (general availability). When enabled by admins, AI scans call transcripts for social-engineering attempts and warns users with visual/audio alerts to help prevent sensitive data disclosure.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1584670/",
+      "originalUrl": "https://mc.merill.net/message/MC1584670",
+      "body": "<p>Updated December 16, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b>Introduction</b></p><p>Voice Phishing Detection can help users identify suspected social-engineering attempts by people outside their organization during inbound one-to-one Teams VoIP calls. When an admin enables the feature, AI checks the call transcript for signs that the caller may be trying to trick the recipient into sharing sensitive information. If a suspected attempt is detected, the recipient receives a warning that prompts them to assess whether it's safe to continue the call.</p><p></p><p><b>When this will happen:</b></p><p>General Availability (Worldwide): We will begin rolling out on early February 2027 and expect to complete by mid February 2027.</p><p>Public Preview (Worldwide): We will begin rolling out on mid-January 2027 (previously mid-December 2026) and expect to complete by late January 2027 (previously late December 2026).</p><p></p><p><b>How this will affect your organization:</b></p><p>This feature can help organizations reduce the risk of sensitive information being disclosed through social engineering during calls with external callers.</p><p><i>Who is affected</i></p><p>Users who receive one-to-one Teams VoIP calls from people outside their organization, when the feature has been enabled by an admin.</p><p><i>What will happen</i></p><ul><li>When a user in your organization receives a one-to-one VoIP call from someone outside your organization, AI evaluates the transcript from the beginning of the call.</li><li>The AI checks the transcript for signs of suspected social-engineering attempts.</li><li>If a suspected attempt is detected, the recipient receives a warning: a visual banner, an audio alert, or both, depending on how the admin has configured the setting.</li><li>The warning is informational only. It does not end or restrict the call. It gives the recipient relevant security information so they can decide whether to continue the conversation or end the call.</li></ul><p></p><p><b>What you need to do to prepare:</b></p><p>This feature is <b>off by default</b>. To enable it, configure the VoicePhishingDetection setting in the Teams admin center.</p><ul><li>You can choose whether recipients are warned with a visual banner, an audio alert, or both.</li><li>If the setting remains off, inbound one-to-one VoIP calls will not be evaluated for suspected social-engineering attempts.</li><li>Audit log note: Between November 9 and November 13, 2026, your audit records may show the VoicePhishingDetection setting changing from BannerAndAudio to None, even if no admin in your organization changed it. Microsoft made this change to prepare for the opt-in experience, and it is expected. No action is needed.</li></ul><p>If you enable this feature, we recommend that you:</p><ul><li>Tell users that they may receive warnings about suspected social-engineering attempts during calls from external callers.</li><li>Help users understand what the warning means and how to respond.</li></ul>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-08T23:33:02Z",
+      "endDate": "2027-03-17T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-16T17:22:51.363Z",
+      "version": "2026-12-16T17:22:51.363Z",
+      "eventId": "message-center:MC1584670:2026-12-16T17:22:51.363Z",
+      "firstSeenAt": "2026-12-16T20:28:11.368Z"
     }
   ],
   "summary": {

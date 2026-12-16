@@ -1177,49 +1177,49 @@
       }
     },
     "2026-12-16": {
-      "headline": "Speaker-attributed mobile notes arrive as Teams Phone docs record 400-rule limits",
-      "overview": "Teams mobile is rolling out Facilitator for in-person conversations to Microsoft 365 Copilot users, while Interpreter Agent for Events is scheduled for February–April 2027. Documentation updates give Teams Phone administrators explicit dial-plan capacity and normalization-rule limits, while Events licensing guidance adds a service-plan prerequisite for advanced event features.",
-      "adminImpact": "Facilitator requires no admin action. Event administrators should verify that the Microsoft Teams Events service plan is enabled where advanced event features are needed. Teams Phone administrators can use the documented plan, rule, and field limits when reviewing deployments.",
+      "headline": "Teams Phone documents 5,000 dial plans while mobile Facilitator gains speaker attribution",
+      "overview": "The period’s strongest administrator-facing updates cover Teams Phone planning limits and two AI capabilities. Updated guidance lists up to 5,000 public-cloud dial plans and 400 normalization rules per tenant dial plan, while Teams mobile Facilitator is rolling out in-person note-taking with speaker attribution for Microsoft 365 Copilot users. Teams Events licensing guidance identifies the Events service plan as a prerequisite for advanced event features, and Interpreter Agent for Events is scheduled for February–April 2027.",
+      "adminImpact": "Use the documented 5,000-plan and 400-rule limits, along with the normalization-rule field-length limits, when planning dial plans and validating rules. Verify that the Microsoft Teams Events service plan is enabled for users who need advanced event features. The Facilitator notice states that no admin action is required. For Interpreter Agent, organizers enable interpretation before events, while attendees select their language and audio balance; admin controls are available.",
       "keyChanges": [
         {
-          "title": "Facilitator brings speaker attribution to Teams mobile in-person notes",
-          "detail": "Teams mobile is rolling out Facilitator worldwide in mid-December 2026 for in-person conversations. It captures discussions as notes, summaries, and follow-ups with speaker attribution for Microsoft 365 Copilot users. No admin action is required.",
-          "product": "Teams",
-          "sourceId": "MC1577158"
-        },
-        {
-          "title": "Interpreter Agent for Events is scheduled for February–April 2027",
-          "detail": "The planned capability provides real-time AI audio interpretation in up to 10 languages for town halls and webinars. Organizers can enable it before an event, while attendees choose their language and audio balance. Admin controls exist, and no voice data is stored.",
-          "product": "Teams",
-          "sourceId": "MC1584666"
-        },
-        {
-          "title": "Phone Normalization Rules reference records 400-rule and field-length ceilings",
-          "detail": "The updated Teams Phone reference now records a public-cloud limit of 400 normalization rules per tenant dial plan, up from the previously documented 50. It also lists maximum field lengths of 175 characters for names, 200 for descriptions, 1,024 for patterns, and 100 for translations. Rule order still determines which matching rule Teams uses.",
-          "product": "Teams Phone",
-          "sourceId": "doc-2026-12-16-phone-normalization-rules-06"
-        },
-        {
-          "title": "Public-cloud dial-plan guidance lists 5,000 plans and 400 rules per plan",
-          "detail": "The Dial Plans Routing Overview now states that a public-cloud tenant can have up to 5,000 dial plans, including the Global dial plan. Each tenant dial plan can contain up to 400 normalization rules, excluding service dial-plan rules added to a user’s effective dial plan.",
+          "title": "Public-cloud dial-plan guidance now lists 5,000 plans and 400 rules per plan",
+          "detail": "The updated routing overview lists up to 5,000 dial plans per public-cloud tenant, including the Global dial plan, and up to 400 normalization rules in each tenant dial plan. Service dial-plan rules added to a user’s effective dial plan are excluded from the 400-rule count.",
           "product": "Teams Phone",
           "sourceId": "doc-2026-12-16-dial-plans-routing-overview-03"
         },
         {
-          "title": "Events licensing guidance ties advanced features to the Teams Events service plan",
-          "detail": "The updated licensing page says the Microsoft Teams Events service plan must be enabled to use advanced event features. Administrators should verify that the plan is enabled for users who need those capabilities.",
+          "title": "Normalization-rule field limits are now spelled out",
+          "detail": "The updated Phone Normalization Rules page changes its stated public-cloud limit from 50 to 400 normalization rules per tenant dial plan and adds character limits of 175 for names, 200 for descriptions, 1,024 for patterns, and 100 for translations. Rule order still determines which matching rule Teams uses.",
+          "product": "Teams Phone",
+          "sourceId": "doc-2026-12-16-phone-normalization-rules-06"
+        },
+        {
+          "title": "Mobile Facilitator rolls out speaker-attributed notes for in-person conversations",
+          "detail": "Teams mobile Facilitator now supports in-person note-taking with speaker attribution, capturing discussions into notes, summaries, and follow-ups. The worldwide rollout is occurring in mid-December 2026 for Microsoft 365 Copilot users, and the notice states that no admin action is required.",
+          "product": "Teams",
+          "sourceId": "MC1577158"
+        },
+        {
+          "title": "Teams Events licensing guidance names the service plan as an advanced-feature prerequisite",
+          "detail": "The updated licensing guidance states that the Microsoft Teams Events service plan must be enabled to use advanced event features. Administrators should verify that the plan is enabled for users who need those capabilities.",
           "product": "Meetings and events",
           "sourceId": "doc-2026-12-16-events-licensing-04"
+        },
+        {
+          "title": "Interpreter Agent for Events is scheduled to roll out February–April 2027",
+          "detail": "The capability will provide real-time AI audio interpretation in up to 10 languages for town halls and webinars. Organizers can enable interpretation before an event, attendees can select languages and audio balance, admin controls are available, and no voice data is stored.",
+          "product": "Teams",
+          "sourceId": "MC1584666"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-16T08:30:46.342Z",
+      "generatedAt": "2026-12-16T14:27:15.897Z",
       "usage": {
-        "inputTokens": 2023,
-        "outputTokens": 3706,
-        "costUsd": 0.004852
+        "inputTokens": 2146,
+        "outputTokens": 8508,
+        "costUsd": 0.010639
       }
     }
   },
@@ -1501,49 +1501,49 @@
       }
     },
     "2026-12-14": {
-      "headline": "PSTN participants will face a combined consent prompt for Teams Copilot",
-      "overview": "The week’s most consequential change is a new PSTN consent flow for Teams Copilot: beginning in mid-January 2027, one prompt will cover recording, transcription, and Copilot in meetings and 1:1 calls. The period also added private-preview guidance for resource-account call delegation, materially expanded Teams Rooms deployment requirements, and announced a Pro-licensed room timer and event interpretation capabilities. Most other updates were reference, certification, or metadata maintenance.",
-      "adminImpact": "The clearest planning requirements concern Teams Rooms: the upcoming timer requires Teams Rooms Pro, while Android rooms and panels may use AOSP Device Management when Intune enrollment applies; Teams Rooms Basic does not include Intune licensing. Resource-account delegation guidance applies only to participating private-preview customers, with no general-availability date set. The Copilot and Interpreter Agent notices describe rollout behavior and controls but specify no mandatory administrator action.",
+      "headline": "Copilot will require explicit consent from PSTN participants in Teams meetings and calls",
+      "overview": "Teams is preparing a mid-January 2027 consent change for PSTN participants: one prompt will cover recording, transcription, and Copilot, with participants remaining muted until they consent. The period also surfaced upcoming Teams Rooms and events rollouts—Pro-licensed room timers and Interpreter Agent audio interpretation—alongside private-preview resource-account delegation. Most other meaningful updates were documentation changes, particularly more specific Teams Rooms Android management and licensing guidance.",
+      "adminImpact": "Account for the new PSTN consent behavior in meeting and calling runbooks. Verify Teams Rooms Pro licensing for the timer, and for Android deployments using Intune, prepare AOSP enrollment profiles and applicable compliance policies; Teams Rooms Basic does not include Intune licensing. Event administrators have controls for Interpreter Agent, while the resource-account delegation guidance applies to participating private-preview customers.",
       "keyChanges": [
         {
-          "title": "PSTN users will receive one consent prompt for recording, transcription, and Copilot",
-          "detail": "From mid-January 2027, PSTN participants in Teams meetings and 1:1 calls will press 1 to consent or 2 to decline. Participants remain muted until they consent, and the single prompt combines consent for recording, transcription, and Copilot.",
+          "title": "PSTN participants get one combined consent prompt for Copilot and recording",
+          "detail": "Beginning in mid-January 2027, participants in Teams meetings and 1:1 calls will use one prompt covering recording, transcription, and Copilot. Pressing 1 consents; pressing 2 declines, and participants remain muted until they consent.",
           "product": "Teams",
           "sourceId": "MC1593027"
         },
         {
-          "title": "Resource-account call delegation gets a private-preview routing guide",
-          "detail": "A new Teams Phone article documents forwarding, Teams Phone Agent and auto attendant call flows, delegate ringing, unanswered destinations, and concurrent-call limits for resource accounts. The capability is limited to participating private-preview customers, with no general-availability date set.",
-          "product": "Teams Phone",
-          "sourceId": "doc-2026-12-15-how-calls-are-routed-with-call-delegation-for-resource-accounts-microsoft-teams-01"
+          "title": "Interpreter Agent adds live event interpretation in up to 10 languages",
+          "detail": "Rolling out from February through April 2027, Interpreter Agent will provide real-time AI audio interpretation for town halls and webinars. Organizers enable it before the event, attendees choose languages and audio balance, administrators have controls, and voice data is not stored.",
+          "product": "Teams",
+          "sourceId": "MC1584666"
         },
         {
-          "title": "Teams Rooms guidance ties Android management to AOSP and licensing boundaries",
-          "detail": "The updated deployment overview says Teams Rooms on Android and Teams panels use AOSP Device Management when Intune enrollment applies, and that Teams Rooms Basic does not include Intune licensing. It also adds rollout gates, Conditional Access planning, and platform-specific setup checkpoints.",
-          "product": "Teams Rooms",
-          "sourceId": "doc-2026-12-15-microsoft-teams-rooms-deployment-overview-microsoft-teams-69"
-        },
-        {
-          "title": "Teams Rooms on Windows will add a Pro-gated shared meeting timer",
-          "detail": "The upcoming countdown timer will be controlled from the room touch console, visible to all participants, and integrated with Copilot-created agendas. Global rollout is scheduled from mid-January to early February 2027, and the feature requires a Teams Rooms Pro license.",
+          "title": "Teams Rooms on Windows adds a shared countdown timer for Pro rooms",
+          "detail": "The timer will be controlled from the room touch console, visible to all participants, and integrated with Copilot-created agendas. Global rollout is scheduled from mid-January to early February 2027 and requires a Teams Rooms Pro license.",
           "product": "Teams Rooms",
           "sourceId": "MC1593034"
         },
         {
-          "title": "Interpreter Agent will bring up to 10-language audio interpretation to events",
-          "detail": "For town halls and webinars, organizers will be able to enable real-time AI audio interpretation before an event, while attendees select languages and audio balance. Rollout is scheduled from February through April 2027; admin controls are available and no voice data is stored.",
-          "product": "Teams",
-          "sourceId": "MC1584666"
+          "title": "Resource-account call delegation is now documented for private-preview customers",
+          "detail": "New Teams Phone guidance covers forwarding, Teams Phone Agent and auto attendant call flows, delegate ringing, unanswered destinations, and concurrent-call limits. The capability is limited to participating private-preview customers, with no general availability date set.",
+          "product": "Teams Phone",
+          "sourceId": "doc-2026-12-15-how-calls-are-routed-with-call-delegation-for-resource-accounts-microsoft-teams-01"
+        },
+        {
+          "title": "Teams Rooms guidance adds AOSP enrollment and Intune licensing checkpoints",
+          "detail": "The deployment overview now states that Teams Rooms on Android and Teams panels use AOSP Device Management when Intune enrollment applies, and that Teams Rooms Basic does not include Intune licensing. It also adds rollout gates, Conditional Access planning, and platform-specific setup checkpoints.",
+          "product": "Teams Rooms",
+          "sourceId": "doc-2026-12-15-microsoft-teams-rooms-deployment-overview-microsoft-teams-69"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-16T08:30:46.342Z",
+      "generatedAt": "2026-12-16T14:27:15.897Z",
       "usage": {
-        "inputTokens": 10415,
-        "outputTokens": 5793,
-        "costUsd": 0.009035
+        "inputTokens": 10401,
+        "outputTokens": 3746,
+        "costUsd": 0.006575
       }
     }
   },
@@ -1595,54 +1595,54 @@
       }
     },
     "2026-12": {
-      "headline": "Teams administrators should update Copilot policy automation before MeetingAI rollout",
-      "overview": "December’s clearest administrator work is a January 2027 control transition: Teams is replacing the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI, with existing settings auto-mapped but scripts needing updates. A separate January 18 deadline requires tenant-specific keys for legacy Microsoft eCDN Silent Test runners. External-chat file attachments will also be enabled by default in January, while PSTN participants will receive a combined recording, transcription, and Copilot consent prompt from mid-January. Updated security guidance also spells out weaponizable-file protection defaults and blocked-extension list behavior.",
-      "adminImpact": "Update automation that references the Copilot meeting policy and inform affected teams. Generate and configure eCDN runner keys through the Microsoft eCDN admin portal before January 18, 2027. Assess whether default external-chat attachments fit organizational policy; Teams PowerShell can disable the capability. Account for PSTN participants remaining muted until they consent, and review weaponizable-file protection settings if custom blocked-extension lists are in use.",
+      "headline": "Teams administrators face an eCDN runner-key deadline and new meeting AI controls",
+      "overview": "December’s biggest administrator changes are operational: legacy Microsoft eCDN Silent Test runners must move to tenant-specific runner keys by January 18, 2027, while Teams replaces the Copilot meeting policy with separate MeetingAI and TranscriptionWithMeetingAI controls in January. External-chat file attachments will be enabled by default, PSTN participants will receive a combined recording, transcription, and Copilot consent prompt, and Teams is adding optional AI voice-phishing warnings for external calls.",
+      "adminImpact": "Generate and configure tenant-specific runner keys in the Microsoft eCDN admin portal for affected script-based and Direct Runner deployments on Windows and Mac before January 18. Inventory automation that references the Copilot meeting policy and update it for MeetingAI and TranscriptionWithMeetingAI; existing settings will be auto-mapped. Review whether default external-chat attachments fit organizational policy and disable them with Teams PowerShell if needed. Update meeting and calling guidance for the PSTN consent flow, and decide whether to activate voice-phishing detection, which is off by default.",
       "keyChanges": [
         {
-          "title": "Meeting policy split requires automation updates in January",
-          "detail": "The existing Copilot meeting policy will be replaced by MeetingAI and TranscriptionWithMeetingAI. Current settings will be automatically mapped, but Microsoft says administrators should update scripts and inform teams; the change does not alter data processing.",
+          "title": "Legacy eCDN Silent Test runners require tenant-specific runner keys",
+          "detail": "By January 18, 2027, legacy Microsoft eCDN Silent Test runners—including script-based and Direct Runner deployments on Windows and Mac—must use tenant-specific runner keys. Administrators should generate and configure the keys in the Microsoft eCDN admin portal before enforcement.",
+          "product": "Teams",
+          "sourceId": "MC1575961"
+        },
+        {
+          "title": "Copilot meeting policy splits into MeetingAI and transcription controls",
+          "detail": "Starting in January 2027, Teams is replacing the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI. Existing settings will be auto-mapped, but scripts and policy references need updating. Microsoft says the change does not alter data processing.",
           "product": "Teams",
           "sourceId": "MC1532253"
         },
         {
-          "title": "eCDN Silent Test runners face a January 18 key deadline",
-          "detail": "By January 18, 2027, legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys. The requirement covers script-based and Direct Runner deployments on Windows and Mac; administrators should generate and configure keys through the Microsoft eCDN admin portal.",
-          "product": "Microsoft eCDN",
-          "sourceId": "MC1575961"
-        },
-        {
-          "title": "PSTN Copilot consent expands to meetings and 1:1 calls",
-          "detail": "Beginning in mid-January 2027, Explicit Consent for Copilot will cover PSTN participants in meetings and 1:1 calls. One prompt combines consent for recording, transcription, and Copilot; participants press 1 to consent or 2 to decline and remain muted until they consent.",
-          "product": "Teams",
-          "sourceId": "MC1593027"
-        },
-        {
-          "title": "External-chat attachments become enabled by default",
-          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Existing OneDrive and SharePoint sharing policies still apply; files are stored in the sender’s OneDrive with permissions assigned to chat participants, and administrators can disable the behavior through Teams PowerShell.",
+          "title": "External-chat file sharing becomes enabled by default",
+          "detail": "From January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Existing OneDrive and SharePoint sharing policies still govern access; files are stored in the sender’s OneDrive with permissions assigned to chat participants. Administrators can disable the capability through Teams PowerShell.",
           "product": "Teams",
           "sourceId": "MC1479514"
         },
         {
-          "title": "Updated guidance details weaponizable-file protection defaults",
-          "detail": "The updated Learn guidance states that weaponizable-file protection is enabled by default for all users and can be managed in the Teams admin center or with PowerShell. Microsoft maintains the default blocked-extension list; custom lists stop automatic updates and can be reset to the default.",
-          "product": "Security and compliance",
-          "sourceId": "doc-2026-12-07-weaponizable-file-protection-in-microsoft-teams-microsoft-teams-01"
+          "title": "Copilot consent expands to PSTN participants",
+          "detail": "From mid-January 2027, PSTN participants in meetings and 1:1 calls will receive one prompt covering recording, transcription, and Copilot. Pressing 1 consents, while pressing 2 declines; participants remain muted until they consent.",
+          "product": "Teams",
+          "sourceId": "MC1593027"
+        },
+        {
+          "title": "AI voice-phishing detection targets external VoIP calls",
+          "detail": "In targeted release from December 2026, Teams will offer AI-based detection for inbound one-to-one external VoIP calls, with visual or audio warnings about potential scams. The feature is off by default and requires administrator activation.",
+          "product": "Teams",
+          "sourceId": "MC1584670"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-16T08:30:46.342Z",
+      "generatedAt": "2026-12-16T14:27:15.897Z",
       "usage": {
-        "inputTokens": 6353,
-        "outputTokens": 3722,
-        "costUsd": 0.005737
+        "inputTokens": 6339,
+        "outputTokens": 3229,
+        "costUsd": 0.005143
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-16T08:30:46.342Z",
+  "generatedAt": "2026-12-16T14:27:15.897Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1817,22 +1817,22 @@
       "costUsd": 0.064067
     },
     "2026-12-16": {
-      "inputTokens": 70609,
-      "outputTokens": 65802,
-      "requests": 10,
-      "costUsd": 0.093084
+      "inputTokens": 89495,
+      "outputTokens": 81285,
+      "requests": 13,
+      "costUsd": 0.115441
     }
   },
   "lastRun": {
-    "inputTokens": 18791,
-    "outputTokens": 13221,
+    "inputTokens": 18886,
+    "outputTokens": 15483,
     "requests": 3,
-    "costUsd": 0.019623
+    "costUsd": 0.022357
   },
   "totalUsage": {
-    "inputTokens": 620121,
-    "outputTokens": 638331,
-    "requests": 145,
-    "costUsd": 0.890021
+    "inputTokens": 639007,
+    "outputTokens": 653814,
+    "requests": 148,
+    "costUsd": 0.912378
   }
 }

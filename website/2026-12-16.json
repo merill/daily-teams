@@ -1,0 +1,275 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Teams/attendee-capacity-pack-manage.md",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 2,
+      "changes": 7,
+      "patch": "diff --git a/Teams/attendee-capacity-pack-manage.md b/Teams/attendee-capacity-pack-manage.md\nindex 9e06e5d..f72fd57 100644\n--- a/Teams/attendee-capacity-pack-manage.md\n+++ b/Teams/attendee-capacity-pack-manage.md\n@@ -15,7 +15,7 @@ ms.author: v-lanchin\n author: LanaChin8\n manager: v-jesserowe\n ms.reviewer: divyasrirk\n-ms.date: 2026-07-06T00:00:00Z\n+ms.date: 2026-12-15T00:00:00Z\n ms.topic: article\n ms.service: msteams\n ms.subservice: teams-events\n@@ -86,7 +86,10 @@ Before you manage attendee packs in the Teams admin center, make sure the follow\n - Your organization purchased Attendee Capacity Pack add-on licenses.\r\n - You must be assigned the Global Administrator role to access the License Management section and manage all licensing capabilities in the Teams admin center.\r\n \r\n-**Note**: Users assigned the Teams Administrator role can access the License Management section in read-only mode and cannot create, modify, or remove license assignments or settings.\r\n+    Note\r\n+\r\n+    Users assigned the Teams Administrator role can access the License Management section in read-only mode and can't create, modify, or remove license assignments or settings.\r\n+- Your organization enabled the Microsoft Teams Events service plan for users who are assigned an attendee pack.\r\n \r\n ## View your attendee pack inventory\r\n \r\n",
+      "baseCommitSha": "37eb5b07a24f9c01541c9637ca6c82f66651aac3",
+      "commitSha": "fb384f2325ee5ce9c4501f2c2c5557f5e51113e6",
+      "commitMessage": "Mirror Learn: 6 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-15 22:39:57 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/attendee-capacity-pack-manage.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/attendee-capacity-pack-manage",
+      "eventId": "teams-docs:fb384f2325ee5ce9c4501f2c2c5557f5e51113e6:modified:Teams/attendee-capacity-pack-manage.md",
+      "firstSeenAt": "2026-12-16T02:27:45.584Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Teams Events service plan added as an attendee pack prerequisite",
+        "summary": "The documentation now states that the Microsoft Teams Events service plan must be enabled for users assigned an attendee pack. It also updates the publication date and simplifies the Teams Administrator access note.",
+        "adminImpact": "Verify that the service plan is enabled for all users assigned an attendee pack.",
+        "actionRequired": true,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/create-and-manage-dial-plans.md",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 4,
+      "changes": 10,
+      "patch": "diff --git a/Teams/create-and-manage-dial-plans.md b/Teams/create-and-manage-dial-plans.md\nindex 666a4db..5d4ef15 100644\n--- a/Teams/create-and-manage-dial-plans.md\n+++ b/Teams/create-and-manage-dial-plans.md\n@@ -12,10 +12,10 @@ feedback_system: Standard\n feedback_product_url: https://aka.ms/TeamsFeedback\n recommendations: true\n author: officedocspr5\n-ms.author: odocspr\n-manager: pamgreen\n+ms.author: pavellatif\n+manager: roykuntz\n ms.reviewer: mikedav, roykuntz, jastark\n-ms.date: 2025-04-25T00:00:00Z\n+ms.date: 2026-12-15T00:00:00Z\n ms.topic: how-to\n ms.assetid: 7af17c94-5f8f-4452-ae1d-01f495b4dc94\n ms.tgt.pltfrm: cloud\n@@ -83,6 +83,8 @@ You assign a dial plan in the same way you assign policies. You can assign a pol\n \r\n ## Using PowerShell\r\n \r\n+In the public cloud, you can use Teams PowerShell to manage up to 5,000 dial plans per tenant, including the Global dial plan. Each plan supports up to 400 normalization rules. Before you add or import rules, check the [character limits for each rule field](phone-normalization-rules#normalization-rule-limits).\r\n+\r\n ### Start PowerShell\r\n \r\n Open a Windows PowerShell command prompt and run the following commands:\r\n@@ -128,7 +130,7 @@ You can either use a single cmdlet or a PowerShell script to create and manage t\n     Get-CsTenantDialPlan -Identity RedmondDialPlan\r\n     ```\r\n \r\n-    For other examples and parameters, see [Get-CsTenantDialPlan](/en-us/powershell/module/teams/get-cstenantdialplan).\r\n+    To count dial plans and the rules in each plan, see [Get-CsTenantDialPlan](/en-us/powershell/module/microsoftteams/get-cstenantdialplan).\r\n - To delete a dial plan, run the following script:\r\n \r\n     ```PowerShell\r\n",
+      "baseCommitSha": "37eb5b07a24f9c01541c9637ca6c82f66651aac3",
+      "commitSha": "fb384f2325ee5ce9c4501f2c2c5557f5e51113e6",
+      "commitMessage": "Mirror Learn: 6 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-15 22:39:57 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/create-and-manage-dial-plans.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/create-and-manage-dial-plans",
+      "eventId": "teams-docs:fb384f2325ee5ce9c4501f2c2c5557f5e51113e6:modified:Teams/create-and-manage-dial-plans.md",
+      "firstSeenAt": "2026-12-16T02:27:45.598Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Dial plan capacity limits and PowerShell guidance added",
+        "summary": "The article now documents support for up to 5,000 dial plans per public-cloud tenant, with up to 400 normalization rules per plan, and links to the updated Get-CsTenantDialPlan command reference.",
+        "adminImpact": "Administrators can use these limits when planning dial plan deployments and locating management guidance.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/dial-plans-routing-overview.md",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 5,
+      "changes": 14,
+      "patch": "diff --git a/Teams/dial-plans-routing-overview.md b/Teams/dial-plans-routing-overview.md\nindex 162988a..f8dff85 100644\n--- a/Teams/dial-plans-routing-overview.md\n+++ b/Teams/dial-plans-routing-overview.md\n@@ -12,10 +12,10 @@ feedback_system: Standard\n feedback_product_url: https://aka.ms/TeamsFeedback\n recommendations: true\n author: officedocspr5\n-ms.author: odocspr\n-manager: pamgreen\n+ms.author: pavellatif\n+manager: roykuntz\n ms.reviewer: roykuntz\n-ms.date: 2025-04-25T00:00:00Z\n+ms.date: 2026-12-15T00:00:00Z\n ms.topic: article\n ms.assetid: aa2ec464-3481-4bbb-8c14-e13e18093df5\n ms.tgt.pltfrm: cloud\n@@ -113,9 +113,13 @@ To plan custom dial plans, follow these steps:\n - **Step 3** Identify valid number patterns for each required dial plan. Only the number patterns that aren't defined in the service level country/region dial plans are required.\r\n - **Step 4** Develop an organization-wide scheme for naming dial plans. Adopting a standard naming scheme assures consistency across an organization and makes maintenance and updates easier.\r\n \r\n-## Dial plans and routing considerations\r\n+### Tenant dial plan limits\r\n+\r\n+In the public cloud, a tenant can have up to 5,000 dial plans, including the Global dial plan. Each tenant dial plan can contain up to 400 [normalization rules](phone-normalization-rules#normalization-rule-limits).\r\n \r\n-There can be a maximum of 1,000 tenant dial plans per tenant.\r\n+The 400-rule limit applies to the rules you configure in the tenant dial plan. It doesn't include the rules from the service dial plan that Teams adds to a user's effective dial plan.\r\n+\r\n+## Dial plans and routing considerations\r\n \r\n Number normalization in user effective dial plans behaves different than number translation in route-based rules. For example,\r\n \r\n",
+      "baseCommitSha": "37eb5b07a24f9c01541c9637ca6c82f66651aac3",
+      "commitSha": "fb384f2325ee5ce9c4501f2c2c5557f5e51113e6",
+      "commitMessage": "Mirror Learn: 6 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-15 22:39:57 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/dial-plans-routing-overview.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/dial-plans-routing-overview",
+      "eventId": "teams-docs:fb384f2325ee5ce9c4501f2c2c5557f5e51113e6:modified:Teams/dial-plans-routing-overview.md",
+      "firstSeenAt": "2026-12-16T02:27:45.609Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Tenant dial-plan limits updated",
+        "summary": "Public-cloud tenants can have up to 5,000 dial plans, including the Global dial plan. Each tenant dial plan can contain up to 400 normalization rules, excluding service dial-plan rules added to a user’s effective dial plan.",
+        "adminImpact": "Use the updated limits when planning tenant dial plans and normalization rules.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/events-licensing.md",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 4,
+      "changes": 10,
+      "patch": "diff --git a/Teams/events-licensing.md b/Teams/events-licensing.md\nindex b04299c..528d026 100644\n--- a/Teams/events-licensing.md\n+++ b/Teams/events-licensing.md\n@@ -15,7 +15,7 @@ author: LanaChin8\n ms.author: v-lanchin\n manager: v-jesserowe\n ms.reviewer: preethir, guptaharsh, cmunden\n-ms.date: 2026-09-28T00:00:00Z\n+ms.date: 2026-12-15T00:00:00Z\n ms.topic: overview\n ms.service: msteams\n ms.subservice: teams-events\n@@ -49,7 +49,7 @@ Customers who purchased Teams Premium licenses before April 1, 2026 will continu\n \r\n To manage Teams Premium features, your tenant must have at least one active [Teams Premium license](/en-us/microsoftteams/teams-add-on-licensing/licensing-enhance-teams).\r\n \r\n-This article provides an overview of Microsoft Teams events licensing. It describes Teams events capabilities by license and summarizes the April 1, 2026 licensing changes that moved event features previously included in Teams Premium to Teams Enterprise.\r\n+This article provides an overview of Microsoft Teams events licensing. It describes Teams events capabilities by license and summarizes the April 1, 2026, licensing changes that moved event features previously included in Teams Premium to Teams Enterprise.\r\n \r\n ## Teams events capabilities by license\r\n \r\n@@ -58,11 +58,11 @@ All eligible Teams licenses include the foundational capabilities needed to crea\n Event capabilities and attendee capacity vary based on the organizer's license. For Teams events, licenses fall into two categories:\r\n \r\n - **Foundational event features**: These licenses provide the foundational capabilities required to create and run events.\r\n-- **Advanced event features**: These licenses provide the full Teams events feature set. They include the foundational capabilities plus advanced features such as event workflows, customization, production controls, monitoring, insights, and higher engagement event capacity.\r\n+- **Advanced event features**: These licenses provide the full Teams events feature set. They include the foundational capabilities plus advanced features such as event workflows, customization, production controls, monitoring, insights, and higher engagement event capacity. To use advanced event features, the Microsoft Teams Events service plan must be enabled.\r\n \r\n The following table lists licenses based on these categories.\r\n \r\n-| - | Foundational event features | Advanced event features |\r\n+| - | Foundational event features | Advanced event features^1^ |\r\n | --- | --- | --- |\r\n | SMB | Microsoft 365 Business Basic, Business Standard, Business Premium | Not applicable |\r\n | Frontline (FLW) | Microsoft 365 F1, F3Office 365 F3 | Not applicable |\r\n@@ -70,6 +70,8 @@ The following table lists licenses based on these categories.\n | EDU | Office 365 A1, A3 for Students, A5 for StudentsMicrosoft 365 A1, A3 for Students, A5 for Students | Office 365 A3 for Faculty, A5 for FacultyMicrosoft 365 A3 for Faculty, A5 for Faculty |\r\n | Other | Microsoft Teams ExploratoryMicrosoft Teams TrialMicrosoft Teams Essentials | Teams Premium Legacy |\r\n \r\n+^1^The Microsoft Teams Events service plan must be enabled to use advanced event features.\r\n+\r\n Note\r\n \r\n As part of the April 2026 licensing changes, event features that were previously part of Teams Premium moved to Teams Enterprise. Teams Premium licenses purchased after April 2026 don't directly provide access to these capabilities. To access the full set of Teams events features, users must have a license from the Advanced event features category.\r\n",
+      "baseCommitSha": "37eb5b07a24f9c01541c9637ca6c82f66651aac3",
+      "commitSha": "fb384f2325ee5ce9c4501f2c2c5557f5e51113e6",
+      "commitMessage": "Mirror Learn: 6 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-15 22:39:57 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/events-licensing.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/events-licensing",
+      "eventId": "teams-docs:fb384f2325ee5ce9c4501f2c2c5557f5e51113e6:modified:Teams/events-licensing.md",
+      "firstSeenAt": "2026-12-16T02:27:45.618Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Advanced Teams events features require the Events service plan",
+        "summary": "The licensing documentation now states that the Microsoft Teams Events service plan must be enabled to use advanced event features.",
+        "adminImpact": "Ensure the service plan is enabled for users who need advanced event capabilities.",
+        "actionRequired": true,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/limits-specifications-teams.md",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1,
+      "changes": 4,
+      "patch": "diff --git a/Teams/limits-specifications-teams.md b/Teams/limits-specifications-teams.md\nindex cb41746..b76ac0a 100644\n--- a/Teams/limits-specifications-teams.md\n+++ b/Teams/limits-specifications-teams.md\n@@ -19,7 +19,7 @@ ms.service: msteams\n ms.subservice: msteams-admin\n audience: admin\n ms.reviewer: siunies\n-ms.date: 2026-07-16T00:00:00Z\n+ms.date: 2026-12-15T00:00:00Z\n ms.localizationpriority: high\n f1.keywords: NOCSH\n ms.collection:\n@@ -183,6 +183,8 @@ Channel names also can't start with an underscore (\\_) or period (.), or end wit\n | Max PowerPoint File Size | 2 GB |\r\n | Teams keeps [meeting recordings](/en-us/microsoftteams/meeting-recording) that don't get uploaded to Microsoft Stream, available for local download | 20 days |\r\n | Meeting recording maximum length | 4 hours or 1.5 GB. When this limit is reached, the recording ends and automatically restarts. |\r\n+| [Dial plans](dial-plans-routing-overview#tenant-dial-plan-limits) per tenant in the public cloud | 5,000, including the Global dial plan |\r\n+| [Normalization rules](phone-normalization-rules#normalization-rule-limits) per tenant dial plan in the public cloud | 400 |\r\n \r\n For more information, see [Overview of meetings and events in Microsoft Teams](overview-meetings-events).\r\n \r\n",
+      "baseCommitSha": "37eb5b07a24f9c01541c9637ca6c82f66651aac3",
+      "commitSha": "fb384f2325ee5ce9c4501f2c2c5557f5e51113e6",
+      "commitMessage": "Mirror Learn: 6 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-15 22:39:57 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/limits-specifications-teams.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/limits-specifications-teams",
+      "eventId": "teams-docs:fb384f2325ee5ce9c4501f2c2c5557f5e51113e6:modified:Teams/limits-specifications-teams.md",
+      "firstSeenAt": "2026-12-16T02:27:45.627Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Teams limits page adds tenant voice configuration limits",
+        "summary": "The page now lists limits of 5,000 dial plans per public-cloud tenant, including the Global dial plan, and 400 normalization rules per tenant dial plan. Its publication date was updated to December 15, 2026.",
+        "adminImpact": "Administrators can use these limits when planning tenant dial plans and normalization rules. No action is required.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/phone-normalization-rules.md",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 6,
+      "changes": 24,
+      "patch": "diff --git a/Teams/phone-normalization-rules.md b/Teams/phone-normalization-rules.md\nindex ad537a8..8a02552 100644\n--- a/Teams/phone-normalization-rules.md\n+++ b/Teams/phone-normalization-rules.md\n@@ -12,10 +12,11 @@ feedback_system: Standard\n feedback_product_url: https://aka.ms/TeamsFeedback\n recommendations: true\n author: officedocspr5\n-ms.author: odocspr\n-manager: pamgreen\n+ms.author: pavellatif\n+manager: roykuntz\n ms.reviewer: roykuntz\n-ms.date: 2025-04-25T00:00:00Z\n+ms.date: 2026-12-15T00:00:00Z\n+ai-usage: ai-assisted\n ms.topic: article\n ms.tgt.pltfrm: cloud\n ms.service: msteams\n@@ -56,11 +57,22 @@ For more on Teams dial plans, see [Routing with dial plans](dial-plans-routing-o\n \r\n Normalization rules are the translation properties of a Teams dial plan and define how phone numbers expressed in various formats are to be translated. The same number string may be interpreted and translated differently, depending on the locale from which it's dialed. Normalization rules may be necessary if users need to be able to dial abbreviated internal or external numbers.\r\n \r\n-One or more normalization rules must be assigned to the dial plan. Normalization rules are matched from top to bottom, so the order in which they appear in a tenant dial plan is important. For example, if a tenant dial plan has 10 normalization rules, the dialed number matching logic is tried starting with the first normalization rule. If there isn't a match with the first rule, then a match is attempted with the second rule, and so forth. If a match is made, that rule is used and there's no effort to match any other rules that are defined.\r\n+## Configure normalization rules\r\n \r\n-Note\r\n+Assign at least one normalization rule to the dial plan. Teams checks the rules from top to bottom and uses the first rule that matches the dialed number. Put more specific rules before more general rules.\r\n+\r\n+### Normalization rule limits\r\n+\r\n+In the public cloud, each tenant dial plan can contain up to 400 normalization rules. When you save a dial plan, the following character limits apply to each rule.\r\n+\r\n+| Rule field | Teams PowerShell parameter | Maximum characters |\r\n+| --- | --- | --- |\r\n+| Name | `-Name` | 175 |\r\n+| Description | `-Description` | 200 |\r\n+| Number pattern | `-Pattern` | 1,024 |\r\n+| Translation | `-Translation` | 100 |\r\n \r\n-Microsoft now enforces the rule that there can be no more than 50 normalization rules in a given dial plan.\r\n+When you use [New-CsVoiceNormalizationRule](/en-us/powershell/module/microsoftteams/new-csvoicenormalizationrule), the 175-character limit applies to the rule name whether you specify it with `-Name` or as part of `-Identity`.\r\n \r\n ### Determining the required normalization rules\r\n \r\n",
+      "baseCommitSha": "37eb5b07a24f9c01541c9637ca6c82f66651aac3",
+      "commitSha": "fb384f2325ee5ce9c4501f2c2c5557f5e51113e6",
+      "commitMessage": "Mirror Learn: 6 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-15 22:39:57 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/phone-normalization-rules.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/phone-normalization-rules",
+      "eventId": "teams-docs:fb384f2325ee5ce9c4501f2c2c5557f5e51113e6:modified:Teams/phone-normalization-rules.md",
+      "firstSeenAt": "2026-12-16T02:27:45.636Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Tenant dial plans now document a 400-rule limit",
+        "summary": "The documentation changes the public-cloud limit from 50 to 400 normalization rules per tenant dial plan and adds per-field character limits: 175 for names, 200 for descriptions, 1,024 for patterns, and 100 for translations.",
+        "adminImpact": "Administrators managing large dial plans can use the updated limits when creating or reviewing rules. Rule order still determines which matching rule Teams uses.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1584666",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-16",
+      "title": "Microsoft Teams: Interpreter Agent for events",
+      "summary": "Microsoft Teams introduces Interpreter Agent for Events, providing real-time AI audio interpretation in up to 10 languages for town halls and webinars. Rolling out from February to April 2027, it allows organizers to enable interpretation pre-event, with attendees selecting languages and audio balance during events. Admin controls exist, and no voice data is stored.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1584666/",
+      "originalUrl": "https://mc.merill.net/message/MC1584666",
+      "body": "<p><b><b>What and why</b></b></p><p>Interpreter Agent for Events brings real-time, AI-powered audio interpretation to Microsoft Teams town halls and webinars, helping global audiences follow events in their preferred language. Organizers can configure supported languages for an event, giving attendees a more natural multilingual experience beyond translated captions.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>Frontier: </b>Rollout will begin in <b>late February 2027</b> and is expected to complete by <b>late March 2027</b></li><li><b>General Availability (Worldwide):</b> Rollout will begin in <b>late March 2027</b> and is expected to complete by <b>late April 2027</b></li></ul><p><i>Note: These rollout schedules are subject to change. We will update this post with the latest rollout schedules if they change.</i></p><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Organizations that use Microsoft Teams town halls and webinars and have a Microsoft Copilot license</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Teams town halls and webinars</li></ul><p><i>What will happen</i></p><ul><li>Organizers can turn on Interpreter and select up to 10 languages in event options when scheduling or any time before the event starts.</li><li>Languages cannot be added or removed after the event starts.</li><li>Interpreter runs for the entire event, including for attendees who join late or rewind.</li><li>Attendees can turn on Interpreter during an event and select a language. The first time, Interpreter defaults to the user's preferred language in Teams. After that, it remembers the last language selected.</li><li>Each attendee can adjust the balance between original and interpreted audio.</li><li>Turning on Interpreter does not disrupt the event for other attendees.</li><li>In town halls, everyone in the event is notified only when a presenter or someone in the event group turns on Interpreter, or when an attendee using Interpreter is brought on stage.</li><li>In webinars and breakout rooms, everyone is notified whenever a participant turns on Interpreter, as they are in meetings today. If an attendee moves to a breakout room, their Interpreter setting moves with them.</li><li>Supported languages are Chinese (Mandarin), Chinese (Traditional), English, French, German, Italian, Japanese, Korean, Portuguese, and Spanish.</li><li>Voice options are <b><i>Simulate my voice</i></b>, which is the default, and <b><i>Automated voice</i></b>.</li><li>Voice samples and biometric data are never stored. Original audio is analyzed in real time and is not retained.</li><li>Interpretation is simultaneous and may introduce a short delay.</li><li>Events use the existing Interpreter admin controls. There is no new policy.</li><li>Interpreter is on by default. Admins can use PowerShell to control whether people in their organization can use Interpreter and to configure the default voice option.</li></ul><p><b><b>Action required and recommendations</b></b></p><p>Review your organization's Interpreter settings and prepare event organizers and support teams for this change:</p><ul><li>Confirm that Interpreter is configured as intended for your organization. It is enabled by default.</li><li>Review the preferred default voice option for your organization.</li><li>Inform event organizers and production teams that interpretation languages must be selected before an event starts.</li><li>Communicate this change to your helpdesk and support teams.</li><li>Update internal documentation, including event production runbooks, as appropriate.</li></ul><p><b><b>Learn more</b></b></p><ul><li><a href=\"https://learn.microsoft.com/microsoftteams/interpreter-agent-teams\" rel=\"noopener noreferrer\">Manage Interpreter agent for your organization - Microsoft Teams | Microsoft Learn</a></li></ul><p><b><b>Compliance considerations</b></b></p><table><tbody><tr><td>Question</td><td>Answer</td></tr><tr><td>Does the change alter how existing customer data is processed?</td><td>Yes. Original audio is analyzed in real time and is not retained. Voice samples and biometric data are never stored.</td></tr><tr><td>Does the change include an admin control?</td><td>Yes. The existing Interpreter admin controls can control availability and default voice behavior.</td></tr><tr><td>Does the change allow a user to enable and disable the feature themselves?</td><td>Yes. Attendees can turn Interpreter on during an event and select their language and audio balance.</td></tr></tbody></table>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "New feature",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-08T23:29:49Z",
+      "endDate": "2027-05-28T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-16T00:48:52.773Z",
+      "version": "2026-12-16T00:48:52.773Z",
+      "eventId": "message-center:MC1584666:2026-12-16T00:48:52.773Z",
+      "firstSeenAt": "2026-12-16T02:28:00.421Z"
+    },
+    {
+      "id": "MC1577158",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-16",
+      "title": "Microsoft Teams mobile: Take notes with Facilitator for in-person conversations, now with speaker attribution",
+      "summary": "Microsoft Teams mobile now includes Facilitator for in-person note-taking with speaker attribution, capturing discussions into notes, summaries, and follow-ups. Rolling out worldwide in mid-December 2026, it requires no admin action and is available to Microsoft 365 Copilot users, enhancing meeting documentation and review.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1577158/",
+      "originalUrl": "https://mc.merill.net/message/MC1577158",
+      "body": "<p><b><b>What and Why:</b></b></p><p>Take notes with Facilitator in Teams mobile to turn in-person conversations into notes, summaries, and follow-up actions.</p><p>Start note-taking from your phone to capture and transcribe the discussion. Speaker attribution helps distinguish who said what in the transcript.</p><p>After the session, get notes and follow-up actions from the conversation, so you can stay focused on the discussion and review the key points afterward.</p><p><b><b>Rollout Schedule:</b></b></p><p>General Availability (Worldwide): We will begin rolling out on mid-December 2026 and expect to complete by mid-December 2026.</p><p><b><b>Impact on Your Organization:</b></b></p><p>Users can capture in-person discussions from their phones without taking notes manually, helping them stay focused on the conversation. Generated notes, summaries, and follow-up actions make it easier to review key points and act on next steps. Speaker attribution helps distinguish contributions in the transcript.</p><p>For organizations, this provides a record of ad hoc discussions that might otherwise go undocumented, making it easier for teams to share context and follow through on decisions.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>No admin action or configuration changes are required.</p><p>The feature will be available automatically to all users with a Microsoft 365 Copilot license. You may wish to notify users and update internal guidance for in-person note-taking in Teams mobile.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "New feature",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-02T21:06:57Z",
+      "endDate": "2027-02-14T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-16T00:47:39.047Z",
+      "version": "2026-12-16T00:47:39.047Z",
+      "eventId": "message-center:MC1577158:2026-12-16T00:47:39.047Z",
+      "firstSeenAt": "2026-12-16T02:28:00.421Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 6,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 6 updated, and 0 removed Microsoft Teams documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Feature update",
+        "title": "Microsoft Teams",
+        "summary": "The documentation now states that the Microsoft Teams Events service plan must be enabled for users assigned an attendee pack. It also updates the publication date and simplifies the Teams Administrator access note. The article now documents support for up to 5,000 dial plans per public-cloud tenant, with up to 400 normalization rules per plan, and links to the updated Get-CsTenantDialPlan command reference. Public-cloud tenants can have up to 5,000 dial plans, including the Global dial plan. Each tenant dial plan can contain up to 400 normalization rules, excluding service dial-plan rules added to a user’s effective dial plan. The licensing documentation now states that the Microsoft Teams ",
+        "sourceFiles": [
+          "Teams/attendee-capacity-pack-manage.md",
+          "Teams/create-and-manage-dial-plans.md",
+          "Teams/dial-plans-routing-overview.md",
+          "Teams/events-licensing.md",
+          "Teams/limits-specifications-teams.md",
+          "Teams/phone-normalization-rules.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Feature update",
+        "headline": "Microsoft Teams",
+        "detail": "The documentation now states that the Microsoft Teams Events service plan must be enabled for users assigned an attendee pack. It also updates the publication date and simplifies the Teams Administrator access note. The article now documents support for up to 5,000 dial plans per public-cloud tenant, with up to 400 normalization rules per plan, and links to the updated Get-CsTenantDialPlan command reference. Public-cloud tenants can have up to 5,000 dial plans, including the Global dial plan. Each tenant dial plan can contain up to 400 normalization rules, excluding service dial-plan rules added to a user’s effective dial plan. The licensing documentation now states that the Microsoft Teams "
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}

@@ -156,6 +156,32 @@
         "generatedBy": "openai",
         "model": "gpt-5.6-luna"
       }
+    },
+    {
+      "filename": "Teams/devices/teams-phones-certified-hardware.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "patch": "diff --git a/Teams/devices/teams-phones-certified-hardware.md b/Teams/devices/teams-phones-certified-hardware.md\nindex 27b8c45..21b7e66 100644\n--- a/Teams/devices/teams-phones-certified-hardware.md\n+++ b/Teams/devices/teams-phones-certified-hardware.md\n@@ -182,6 +182,8 @@ Devices must be updated to newer application releases (when available) to remain\n \r\n | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |\r\n | --- | --- | --- | --- | --- |\r\n+| MP54/MP56/MP58 | `122.15.0.246 (AOSP)` | Firmware :`122.15.0.166` | Teams client: `1449/1.0.94.2026226711` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 15, 2026 |\r\n+| CP965 | `143.15.0.147 (AOSP)` | Firmware:`143.15.0.74` | Teams client: `1449/1.0.94.2026226711` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 15, 2026 |\r\n | MP52 E2/MP54 E2/MP55 E2/MP56 E2/MP58 E2 | `176.15.0.200 (AOSP)` | Firmware: `176.15.0.160` | Teams client: `1449/1.0.94.2026226711` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)`MDEP: `VPA0.250418.193` | December 11, 2026 |\r\n | MP66 W | `202.15.0.16` | `N/A` | Teams client: `1449/1.0.94.2026220406` Microsoft Intune: `26.03.1` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product  (856)` | September 02, 2026 |\r\n | MP52 E2/MP54 E2/MP55 E2/MP56 E2/MP58 E2 | `176.15.0.194 (AOSP)` | `176.15.0.160` | Teams client: `1449/1.0.94.2025443703` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | May 12, 2026 |\r\n",
+      "baseCommitSha": "fb384f2325ee5ce9c4501f2c2c5557f5e51113e6",
+      "commitSha": "da2000b82b35658941733fc7a47fa14717002b35",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-16 04:34:59 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/devices/teams-phones-certified-hardware.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/devices/teams-phones-certified-hardware",
+      "eventId": "teams-docs:da2000b82b35658941733fc7a47fa14717002b35:modified:Teams/devices/teams-phones-certified-hardware.md",
+      "firstSeenAt": "2026-12-16T08:30:39.704Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Certified Teams phone hardware table updated",
+        "summary": "The table now lists MP54/MP56/MP58 and CP965 with their AOSP, firmware, Teams client, Intune, Authenticator, and Admin Agent versions, dated December 15, 2026.",
+        "adminImpact": "Administrators can use the listed models and software versions when reviewing certified device inventory and compatibility.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
     }
   ],
   "deletedFiles": [],
@@ -240,14 +266,14 @@
     }
   ],
   "summary": {
-    "totalCommits": 1,
-    "totalFiles": 6,
+    "totalCommits": 2,
+    "totalFiles": 7,
     "authors": [
       "github-actions[bot]"
     ]
   },
   "englishSummary": {
-    "overview": "Today's report includes 0 new, 6 updated, and 0 removed Microsoft Teams documentation files across 1 documentation area.",
+    "overview": "Today's report includes 0 new, 7 updated, and 0 removed Microsoft Teams documentation files across 2 documentation areas.",
     "groups": [
       {
         "category": "Feature update",
@@ -261,6 +287,14 @@
           "Teams/limits-specifications-teams.md",
           "Teams/phone-normalization-rules.md"
         ]
+      },
+      {
+        "category": "Doc update",
+        "title": "Teams devices",
+        "summary": "The table now lists MP54/MP56/MP58 and CP965 with their AOSP, firmware, Teams client, Intune, Authenticator, and Admin Agent versions, dated December 15, 2026.",
+        "sourceFiles": [
+          "Teams/devices/teams-phones-certified-hardware.md"
+        ]
       }
     ],
     "highlights": [
@@ -268,6 +302,11 @@
         "category": "Feature update",
         "headline": "Microsoft Teams",
         "detail": "The documentation now states that the Microsoft Teams Events service plan must be enabled for users assigned an attendee pack. It also updates the publication date and simplifies the Teams Administrator access note. The article now documents support for up to 5,000 dial plans per public-cloud tenant, with up to 400 normalization rules per plan, and links to the updated Get-CsTenantDialPlan command reference. Public-cloud tenants can have up to 5,000 dial plans, including the Global dial plan. Each tenant dial plan can contain up to 400 normalization rules, excluding service dial-plan rules added to a user’s effective dial plan. The licensing documentation now states that the Microsoft Teams "
+      },
+      {
+        "category": "Doc update",
+        "headline": "Teams devices",
+        "detail": "The table now lists MP54/MP56/MP58 and CP965 with their AOSP, firmware, Teams client, Intune, Authenticator, and Admin Agent versions, dated December 15, 2026."
       }
     ],
     "generatedBy": "fallback"

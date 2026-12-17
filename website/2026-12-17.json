@@ -1,0 +1,139 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Teams/aa-cq-direct-foundry.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4,
+      "patch": "diff --git a/Teams/aa-cq-direct-foundry.md b/Teams/aa-cq-direct-foundry.md\nindex ed116d4..ac68143 100644\n--- a/Teams/aa-cq-direct-foundry.md\n+++ b/Teams/aa-cq-direct-foundry.md\n@@ -15,7 +15,7 @@ author: CLYVR\n ms.author: colongma\n manager: roykuntz\n ms.reviewer: colongma\n-ms.date: 2026-12-10T00:00:00Z\n+ms.date: 2026-12-16T00:00:00Z\n ms.topic: how-to\n ms.tgt.pltfrm: cloud\n ms.service: msteams\n@@ -245,7 +245,7 @@ try { $accessKey = [Runtime.InteropServices.Marshal]::PtrToStringBSTR($ptr) }\n finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($ptr) }\r\n \r\n $body = '{\"principalType\":\"teamsResourceAccount\"}'\r\n-$path = \"/access/teamsExtension/tenants/$teamsTenantId/assignments/$resourceAccountId?api-version=$apiVersion\"\r\n+$path = \"/access/teamsExtension/tenants/$teamsTenantId/assignments/${resourceAccountId}?api-version=$apiVersion\"\r\n $date = [DateTime]::UtcNow.ToString(\"r\",[Globalization.CultureInfo]::InvariantCulture)\r\n $bodyBytes = [Text.Encoding]::UTF8.GetBytes($body)\r\n $sha = [Security.Cryptography.SHA256]::Create()\r\n",
+      "baseCommitSha": "16d7d7f61ea410fa454256f7dcfecd6a713ffea3",
+      "commitSha": "de517942429bbb16b9c33ecd4684752651786e4f",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-16 22:35:12 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/aa-cq-direct-foundry.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-direct-foundry",
+      "eventId": "teams-docs:de517942429bbb16b9c33ecd4684752651786e4f:modified:Teams/aa-cq-direct-foundry.md",
+      "firstSeenAt": "2026-12-17T02:28:33.862Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Clarified resource account ID variable in API path",
+        "summary": "The document date was updated, and the PowerShell API path now explicitly delimits the resource account ID variable with braces.",
+        "adminImpact": "Administrators using the documented script have clearer variable interpolation in the API path; no action is required.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/devices/teams-panels-certified-hardware.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "patch": "diff --git a/Teams/devices/teams-panels-certified-hardware.md b/Teams/devices/teams-panels-certified-hardware.md\nindex 37f3e25..d00c31f 100644\n--- a/Teams/devices/teams-panels-certified-hardware.md\n+++ b/Teams/devices/teams-panels-certified-hardware.md\n@@ -64,6 +64,7 @@ For updates regarding certification and/or Microsoft support end dates, see [And\n \r\n | Device model | Firmware version | Current certification end date | Android OS version |\r\n | --- | --- | --- | --- |\r\n+| AudioCodes RX-Panel-ES | `4.0.146` | October 15, 2029 | 15 |\r\n | AudioCodes RX-Panel | `3.0.573` | August 15, 2028 | 13 |\r\n | Cisco Navigator | `CiscoOS 11.20` | August 15, 2028 | 13 |\r\n | Crestron TSS-770 | `3.000.0110` | August 15, 2028 | 12 |\r\n",
+      "baseCommitSha": "16d7d7f61ea410fa454256f7dcfecd6a713ffea3",
+      "commitSha": "de517942429bbb16b9c33ecd4684752651786e4f",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-16 22:35:12 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/devices/teams-panels-certified-hardware.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/devices/teams-panels-certified-hardware",
+      "eventId": "teams-docs:de517942429bbb16b9c33ecd4684752651786e4f:modified:Teams/devices/teams-panels-certified-hardware.md",
+      "firstSeenAt": "2026-12-17T02:28:33.876Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "AudioCodes RX-Panel-ES added to certified hardware list",
+        "summary": "The Teams panels certified hardware documentation now lists AudioCodes RX-Panel-ES with version 4.0.146, October 15, 2029, and value 15.",
+        "adminImpact": "Administrators evaluating or tracking certified Teams panels can include this newly documented model and its listed details. No action is required.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/rooms/certified-hardware.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "patch": "diff --git a/Teams/rooms/certified-hardware.md b/Teams/rooms/certified-hardware.md\nindex 789f96d..ca1992a 100644\n--- a/Teams/rooms/certified-hardware.md\n+++ b/Teams/rooms/certified-hardware.md\n@@ -240,6 +240,7 @@ The following devices are certified under the Microsoft Teams Rooms peripherals\n | [Logitech Brio](https://www.logitech.com/product/brio) | V2.2.50 | ✔ |  |  |  |\r\n | [Logitech 930e](https://www.logitech.com/product/c930e-webcam) | 8.0.914 | ✔ |  |  |  |\r\n | [Logitech Rally](https://www.logitech.com/product/rally-ultra-hd-conferencecam) | 1.2.142 |  |  |  |  |\r\n+| [Logitech Rally AI Camera](http://logitech.com/RallyAICamera) | Logi CollabOS: 2.2.123 |  |  |  |  |\r\n | [Logitech Rally Bar](https://www.logitech.com/products/video-conferencing/room-solutions/rallybar.960-001308.html) | 1.15.165 |  |  |  |  |\r\n | [Logitech Rally Bar](https://www.logitech.com/products/video-conferencing/room-solutions/rallybar.html) with [Mic Pods](https://www.logitech.com/products/video-conferencing/accessories/mic-pod-for-rally.html) | Logi CollabOS: 1.10.425  Mic pods: 2.1.4 |  |  |  |  |\r\n | [Logitech Rally Bar No Radio](https://www.logitech.com/products/video-conferencing/room-solutions/rallybar.960-001669.html) | Logi CollabOS: 1.15.165 |  |  |  |  |\r\n",
+      "baseCommitSha": "16d7d7f61ea410fa454256f7dcfecd6a713ffea3",
+      "commitSha": "de517942429bbb16b9c33ecd4684752651786e4f",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-16 22:35:12 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/rooms/certified-hardware.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/rooms/certified-hardware",
+      "eventId": "teams-docs:de517942429bbb16b9c33ecd4684752651786e4f:modified:Teams/rooms/certified-hardware.md",
+      "firstSeenAt": "2026-12-17T02:28:33.886Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Logitech Rally AI Camera added to the certified hardware list",
+        "summary": "The documentation now lists the Logitech Rally AI Camera with Logi CollabOS version 2.2.123.",
+        "adminImpact": "Administrators evaluating Teams Rooms hardware can use the updated list and software version as a reference.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 3,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 3 updated, and 0 removed Microsoft Teams documentation files across 3 documentation areas.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Microsoft Teams",
+        "summary": "The document date was updated, and the PowerShell API path now explicitly delimits the resource account ID variable with braces.",
+        "sourceFiles": [
+          "Teams/aa-cq-direct-foundry.md"
+        ]
+      },
+      {
+        "category": "Doc update",
+        "title": "Teams devices",
+        "summary": "The Teams panels certified hardware documentation now lists AudioCodes RX-Panel-ES with version 4.0.146, October 15, 2029, and value 15.",
+        "sourceFiles": [
+          "Teams/devices/teams-panels-certified-hardware.md"
+        ]
+      },
+      {
+        "category": "Doc update",
+        "title": "Teams Rooms",
+        "summary": "The documentation now lists the Logitech Rally AI Camera with Logi CollabOS version 2.2.123.",
+        "sourceFiles": [
+          "Teams/rooms/certified-hardware.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Microsoft Teams",
+        "detail": "The document date was updated, and the PowerShell API path now explicitly delimits the resource account ID variable with braces."
+      },
+      {
+        "category": "Doc update",
+        "headline": "Teams devices",
+        "detail": "The Teams panels certified hardware documentation now lists AudioCodes RX-Panel-ES with version 4.0.146, October 15, 2029, and value 15."
+      },
+      {
+        "category": "Doc update",
+        "headline": "Teams Rooms",
+        "detail": "The documentation now lists the Logitech Rally AI Camera with Logi CollabOS version 2.2.123."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}

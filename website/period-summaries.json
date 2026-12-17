@@ -1223,37 +1223,43 @@
       }
     },
     "2026-12-17": {
-      "headline": "Teams certified-hardware lists add Logitech Rally AI Camera and AudioCodes RX-Panel-ES",
-      "overview": "This was a quiet, documentation-led period: two certified-hardware reference lists gained entries, while a Teams Phone PowerShell example was made more explicit. The Teams Rooms page now records the Logitech Rally AI Camera with Logi CollabOS 2.2.123, and the Teams Panels page adds AudioCodes RX-Panel-ES with its listed certification details.",
-      "adminImpact": "Use the updated Teams Rooms and Teams Panels hardware lists when evaluating or tracking certified devices. The Teams Phone script formatting correction requires no administrator action.",
+      "headline": "Guidance for chats with external email users disappears from Microsoft Learn",
+      "overview": "This was a documentation-focused period: Microsoft Learn removed the page covering chats with external email users, B2B guest handling, and related Teams policies. Three narrower updates clarified a Teams Phone script and added or updated certified-hardware entries for Teams Rooms and Teams Panels.",
+      "adminImpact": "Administrators should stop relying on the deleted Chat With People Not Using Teams URL. The Teams Phone edit requires no action, while the updated Teams Rooms and Teams Panels lists provide current references for hardware evaluation and tracking.",
       "keyChanges": [
         {
-          "title": "Logitech Rally AI Camera added to Teams Rooms hardware references",
-          "detail": "The Certified Hardware page now lists the Logitech Rally AI Camera with Logi CollabOS version 2.2.123, giving Teams Rooms evaluators the documented device and software pairing for reference.",
+          "title": "External-chat guidance page was removed",
+          "detail": "Microsoft Learn deleted the page covering chats with external email users, B2B guest handling, and related Teams policies. Administrators can no longer use the listed Learn URL for this guidance.",
+          "product": "Chat and channels",
+          "sourceId": "doc-2026-12-17-chat-with-people-not-using-teams-04"
+        },
+        {
+          "title": "Teams Phone API example now braces the resource account ID",
+          "detail": "The documented PowerShell API path now explicitly delimits the resource account ID variable with braces. The document date also changed; no administrator action is required for the scripting clarification.",
+          "product": "Teams Phone",
+          "sourceId": "doc-2026-12-17-aa-cq-direct-foundry-01"
+        },
+        {
+          "title": "Teams Rooms hardware list adds Logitech Rally AI Camera software detail",
+          "detail": "The Certified Hardware documentation now lists the Logitech Rally AI Camera with Logi CollabOS version 2.2.123, giving administrators an updated reference when evaluating Teams Rooms hardware.",
           "product": "Teams Rooms",
           "sourceId": "doc-2026-12-17-certified-hardware-03"
         },
         {
-          "title": "Teams Panels list adds AudioCodes RX-Panel-ES",
-          "detail": "The Teams panels certified hardware page now lists AudioCodes RX-Panel-ES with version 4.0.146, October 15, 2029, and value 15. Administrators tracking certified-panel references can record these listed fields.",
+          "title": "Teams Panels list records AudioCodes RX-Panel-ES",
+          "detail": "The Teams panels certified-hardware documentation now lists AudioCodes RX-Panel-ES with version 4.0.146, October 15, 2029, and value 15.",
           "product": "Devices",
           "sourceId": "doc-2026-12-17-teams-panels-certified-hardware-02"
-        },
-        {
-          "title": "Teams Phone PowerShell path now clearly delimits the resource account ID",
-          "detail": "The Aa Cq Direct Foundry documentation now explicitly wraps the resource account ID variable in braces in the PowerShell API path; the document date was also updated. This makes variable interpolation clearer for administrators following the script, with no action required.",
-          "product": "Teams Phone",
-          "sourceId": "doc-2026-12-17-aa-cq-direct-foundry-01"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-17T02:28:40.690Z",
+      "generatedAt": "2026-12-17T08:29:16.936Z",
       "usage": {
-        "inputTokens": 1250,
-        "outputTokens": 1637,
-        "costUsd": 0.002214
+        "inputTokens": 1366,
+        "outputTokens": 1470,
+        "costUsd": 0.002037
       }
     }
   },
@@ -1535,49 +1541,49 @@
       }
     },
     "2026-12-14": {
-      "headline": "Teams will extend Copilot consent to PSTN participants and preview voice-phishing detection",
-      "overview": "The meaningful changes this week are concentrated in AI safety, Teams Phone operations, Teams Rooms deployment, and reporting. Teams will extend Copilot consent to PSTN participants, while admin-enabled AI Voice Phishing Detection is scheduled for external one-to-one VoIP calls in January and February 2027. New resource-account delegation guidance and Teams Rooms deployment checkpoints add concrete planning detail; CQD also changes how console sessions are classified. Most remaining updates were metadata, formatting, links, or release-note maintenance.",
-      "adminImpact": "For Copilot, account for a single consent prompt covering recording, transcription, and Copilot; PSTN participants who decline remain muted. Voice Phishing Detection is admin-enabled, so administrators can assess whether to enable it when the preview and general availability rollouts arrive. Teams Phone administrators assessing shared resource-account lines can use the documented routing, permissions, and capacity limits. Teams Rooms deployments should validate AOSP Device Management, Conditional Access, and the stated Intune licensing boundary for Teams Rooms Basic. CQD reports may show different VDI classifications, affecting call-quality analysis.",
+      "headline": "Teams extends Copilot consent to PSTN participants in meetings and 1:1 calls",
+      "overview": "The week’s most consequential change is a mid-January 2027 rollout that combines recording, transcription, and Copilot consent for PSTN participants into one prompt; participants press 1 to consent or 2 to decline and remain muted until consenting. Teams also announced admin-enabled AI voice-phishing detection for external one-to-one VoIP calls, an Interpreter Agent for events, and a Teams Rooms timer requiring a Pro license. Most other records were documentation maintenance, with the clearest operational additions focused on Teams Rooms deployment dependencies.",
+      "adminImpact": "The PSTN consent flow changes the meeting experience for dial-in participants. Administrators control whether AI Voice Phishing Detection is enabled. Teams Rooms timer deployments require Teams Rooms Pro. Updated Rooms guidance calls out AOSP Device Management for Android Rooms and panels when Intune enrollment applies, and states that Teams Rooms Basic does not include Intune licensing.",
       "keyChanges": [
         {
-          "title": "PSTN participants will receive a combined Copilot consent prompt",
-          "detail": "Teams will extend Explicit Consent for Copilot to PSTN participants in meetings and 1:1 calls. One prompt covers recording, transcription, and Copilot; participants press 1 to consent or 2 to decline and remain muted until they consent. Rollout begins in mid-January 2027.",
+          "title": "PSTN participants enter a single consent flow for Copilot, recording, and transcription",
+          "detail": "Beginning in mid-January 2027, meeting and 1:1-call participants joining by PSTN will receive one prompt covering recording, transcription, and Copilot consent. Pressing 1 grants consent; pressing 2 declines, and participants remain muted until they consent.",
           "product": "Teams",
           "sourceId": "MC1593027"
         },
         {
-          "title": "External-call Voice Phishing Detection adds an admin-controlled safeguard",
-          "detail": "AI-based Voice Phishing Detection for external one-to-one VoIP calls is scheduled for public preview in January 2027 and general availability in February 2027. When enabled by administrators, it scans call transcripts for social-engineering attempts and shows users visual and audio warnings.",
+          "title": "AI Voice Phishing Detection adds admin-controlled protection for external calls",
+          "detail": "Public preview begins in January 2027 and general availability in February 2027 for external one-to-one VoIP calls. When enabled by administrators, Teams scans call transcripts for social-engineering attempts and warns users with visual and audio alerts.",
           "product": "Teams",
           "sourceId": "MC1584670"
         },
         {
-          "title": "Teams Phone guidance documents shared resource-account line limits",
-          "detail": "New guidance explains how resource-account phone numbers can be shared across delegates, including call routing, permissions, unanswered-call settings, and concurrent-call limits of up to 25 delegates and 50 calls per account.",
-          "product": "Teams Phone",
-          "sourceId": "doc-2026-12-15-call-delegation-for-resource-accounts-microsoft-teams-03"
+          "title": "Interpreter Agent brings real-time event interpretation in up to 10 languages",
+          "detail": "For town halls and webinars, organizers can enable AI audio interpretation before an event while attendees choose a language and audio balance. The rollout runs from February through April 2027, with admin controls available and no voice data stored.",
+          "product": "Teams",
+          "sourceId": "MC1584666"
         },
         {
-          "title": "Teams Rooms deployment guidance adds AOSP and licensing checkpoints",
-          "detail": "The deployment overview now adds rollout gates, Conditional Access planning, and platform-specific setup checkpoints. It states that Teams Rooms on Android and Teams panels use AOSP Device Management when Intune enrollment applies, and that Teams Rooms Basic does not include Intune licensing.",
+          "title": "Teams Rooms on Windows adds a shared countdown timer with a Pro dependency",
+          "detail": "Rolling out globally from mid-January to early February 2027, the timer is controlled from the room touch console, visible to all participants, and integrated with Copilot-created agendas. The feature requires a Teams Rooms Pro license.",
+          "product": "Teams Rooms",
+          "sourceId": "MC1593034"
+        },
+        {
+          "title": "Rooms deployment guidance clarifies AOSP management and Intune licensing",
+          "detail": "The updated deployment overview adds rollout gates and Conditional Access planning, and states that Teams Rooms on Android and Teams panels use AOSP Device Management when Intune enrollment applies. It also states that Teams Rooms Basic does not include Intune licensing.",
           "product": "Teams Rooms",
           "sourceId": "doc-2026-12-15-microsoft-teams-rooms-deployment-overview-microsoft-teams-69"
-        },
-        {
-          "title": "CQD will stop classifying CONSOLE_SESSION entries as VDI",
-          "detail": "Call Quality Dashboard will exclude CONSOLE_SESSION values from First/Second Client VDI Connected State, so those sessions will no longer be categorized as VDI in CQD reporting.",
-          "product": "Call quality",
-          "sourceId": "doc-2026-12-15-what-is-call-quality-dashboard-cqd-microsoft-teams-06"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-17T02:28:40.690Z",
+      "generatedAt": "2026-12-17T08:29:16.936Z",
       "usage": {
-        "inputTokens": 10312,
-        "outputTokens": 6098,
-        "costUsd": 0.00938
+        "inputTokens": 10307,
+        "outputTokens": 5290,
+        "costUsd": 0.008409
       }
     }
   },
@@ -1629,54 +1635,54 @@
       }
     },
     "2026-12": {
-      "headline": "Teams admins face eCDN runner-key deadline as meeting AI controls split",
-      "overview": "December’s most consequential Teams changes pair a January 18, 2027 security deadline for legacy Microsoft eCDN Silent Test runners with the replacement of the Copilot meeting policy by MeetingAI and TranscriptionWithMeetingAI. External-chat attachments become the default, PSTN Copilot gains explicit consent, and admin-enabled voice-phishing detection is scheduled for external one-to-one VoIP calls.",
-      "adminImpact": "Generate and configure tenant-specific eCDN runner keys before January 18, 2027, and update automation that references the Copilot meeting policy. Review whether default file sharing in external chats fits organizational policy; Teams PowerShell can disable it. Assess the PSTN consent experience and whether to enable Voice Phishing Detection when it becomes available.",
+      "headline": "Teams splits meeting AI controls as eCDN runner keys become mandatory",
+      "overview": "December’s most consequential Teams changes prepare administrators for January and February 2027: the meeting AI policy model is being split, legacy Microsoft eCDN Silent Test runners face a tenant-key deadline, PSTN participants get a new consent gate, and external-chat file attachments become the default. An admin-enabled AI detector for voice phishing adds another security control for external calls. Several supplied Learn updates are editorial maintenance, but the weaponizable-file protection guidance now states that protection is enabled by default and that custom extension lists stop automatic Microsoft list updates.",
+      "adminImpact": "Generate and configure tenant-specific eCDN runner keys before January 18, 2027, and update automation that references the Copilot meeting policy. Account for the new PSTN consent and muting flow in meeting guidance. Review whether default file sharing in external chats fits organizational policy; Teams PowerShell can disable it. Decide whether to enable AI Voice Phishing Detection for external one-to-one VoIP calls. For weaponizable-file protection, verify whether the organization uses the Microsoft-maintained default blocked-extension list or a custom list.",
       "keyChanges": [
         {
-          "title": "Legacy eCDN Silent Test runners require tenant-specific keys",
-          "detail": "By January 18, 2027, script-based and Direct Runner deployments on Windows and Mac must use tenant-specific runner keys. Administrators should generate and configure the keys through the Microsoft eCDN admin portal.",
-          "product": "Teams",
-          "sourceId": "MC1575961"
-        },
-        {
-          "title": "Meeting AI governance moves to two replacement policies",
-          "detail": "Teams will replace the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI beginning in January 2027. Existing settings will be automatically mapped, but policy scripts and references need updating.",
-          "product": "Teams",
+          "title": "Meeting AI policy is replaced by two controls",
+          "detail": "Beginning in January 2027, Teams will replace the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI. Existing settings will be automatically mapped, but administrators should update scripts and policy references; Microsoft says the change does not alter data processing.",
+          "product": "Teams meetings and AI controls",
           "sourceId": "MC1532253"
         },
         {
-          "title": "External-chat file attachments become enabled by default",
-          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Files remain in the sender’s OneDrive and inherit permissions for chat participants; administrators can disable the capability through Teams PowerShell.",
-          "product": "Teams",
-          "sourceId": "MC1479514"
+          "title": "Legacy eCDN Silent Test runners need tenant keys by January 18",
+          "detail": "Legacy Silent Test runners must use tenant-specific runner keys by January 18, 2027. The requirement covers script-based and Direct Runner deployments on Windows and Mac; administrators must generate and configure the keys through the Microsoft eCDN admin portal.",
+          "product": "Microsoft eCDN",
+          "sourceId": "MC1575961"
         },
         {
-          "title": "PSTN Copilot consent covers recording, transcription, and Copilot",
-          "detail": "From mid-January 2027, PSTN participants in meetings and one-to-one calls will receive one consent prompt covering all three capabilities. Pressing 1 grants consent, while pressing 2 declines and leaves the participant muted.",
-          "product": "Teams",
+          "title": "PSTN Copilot consent adds a single prompt and mute gate",
+          "detail": "From mid-January 2027, consent for recording, transcription, and Copilot will be combined into one prompt for PSTN participants in meetings and 1:1 calls. Participants press 1 to consent or 2 to decline and remain muted until they consent.",
+          "product": "Teams meetings and calls",
           "sourceId": "MC1593027"
         },
         {
-          "title": "Voice Phishing Detection targets external VoIP calls",
-          "detail": "An admin-enabled AI capability will scan transcripts from external one-to-one VoIP calls for social-engineering attempts and warn users with visual and audio alerts. Public preview is scheduled for January 2027, followed by general availability in February.",
-          "product": "Teams",
+          "title": "External-chat file sharing becomes enabled by default",
+          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats, subject to existing OneDrive and SharePoint sharing policies. Files are stored in the sender’s OneDrive with permissions assigned to chat participants, and administrators can disable the capability through Teams PowerShell.",
+          "product": "Teams external chats",
+          "sourceId": "MC1479514"
+        },
+        {
+          "title": "Voice-phishing detection adds an admin-enabled external-call safeguard",
+          "detail": "AI-based Voice Phishing Detection will enter public preview in January 2027 and general availability in February for external one-to-one VoIP calls. When enabled by an administrator, it scans call transcripts for social-engineering attempts and gives users visual and audio warnings.",
+          "product": "Teams Phone and external calling",
           "sourceId": "MC1584670"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-17T02:28:40.690Z",
+      "generatedAt": "2026-12-17T08:29:16.936Z",
       "usage": {
-        "inputTokens": 6382,
-        "outputTokens": 2094,
-        "costUsd": 0.003789
+        "inputTokens": 6339,
+        "outputTokens": 3778,
+        "costUsd": 0.005801
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-17T02:28:40.690Z",
+  "generatedAt": "2026-12-17T08:29:16.936Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1851,22 +1857,22 @@
       "costUsd": 0.138974
     },
     "2026-12-17": {
-      "inputTokens": 17944,
-      "outputTokens": 9829,
-      "requests": 3,
-      "costUsd": 0.015384
+      "inputTokens": 35956,
+      "outputTokens": 20367,
+      "requests": 6,
+      "costUsd": 0.031632
     }
   },
   "lastRun": {
-    "inputTokens": 17944,
-    "outputTokens": 9829,
+    "inputTokens": 18012,
+    "outputTokens": 10538,
     "requests": 3,
-    "costUsd": 0.015384
+    "costUsd": 0.016248
   },
   "totalUsage": {
-    "inputTokens": 676098,
-    "outputTokens": 680063,
-    "requests": 154,
-    "costUsd": 0.951295
+    "inputTokens": 694110,
+    "outputTokens": 690601,
+    "requests": 157,
+    "costUsd": 0.967543
   }
 }

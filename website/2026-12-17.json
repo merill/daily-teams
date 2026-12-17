@@ -108,7 +108,207 @@
       }
     }
   ],
-  "messageCenterItems": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1448373",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-17",
+      "title": "Teams device management transition from Teams admin center to Teams Rooms Pro management portal",
+      "summary": "Teams device management in the Teams admin center (TAC) is being deprecated by January 2027, transitioning to the Teams Rooms Pro Management portal (PMP). Admins must complete migration steps, update devices, and ensure PMP connectivity to maintain full device management capabilities and avoid disruptions.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1448373/",
+      "originalUrl": "https://mc.merill.net/message/MC1448373",
+      "body": "<p>Updated December 17, 2026: We have updated the content and timeline. Thank you for your patience.&nbsp;</p><p><b>What and Why:</b></p><p>The TAC device management deprecation, originally planned for September 2026, has been <b>extended into January 2027</b> to allow additional time for remaining feature dependencies and customer migration.&nbsp;</p><p>To avoid disruption to device management, we recommend completing your transition to PMP and ensuring your devices meet the required prerequisites.</p><p>We previously announced this retirement in <b>MC1227622</b>.</p><p><b>Rollout Schedule:</b></p><ul><li><b>Device management deprecation in the Teams admin center (TAC):</b> Device management for Teams phones, Teams Rooms on Android, Teams panels, Teams displays, SIP devices and Surface Hub (legacy) is being deprecated in TAC in phases by cloud.&nbsp;<ul><li><b>Worldwide (public cloud):</b> Complete for all device types.&nbsp;</li><li><b>GCC:</b> Complete for all device types except Teams phones, which will complete as early as January 2027.&nbsp;</li><li><b>GCC High and DoD:</b> Will complete for all device types as early as January 2027.&nbsp;</li></ul></li><li>After deprecation completes in your cloud: You can't view, manage or update these devices in TAC. Make sure your devices are connected to the Teams Rooms Pro Management portal (PMP) and manage them there.</li></ul><p><b>Impact on your organization:</b></p><p>Who is affected&nbsp;</p><p>Admins managing:&nbsp;</p><ul><li>Teams Rooms on Android&nbsp;&nbsp;</li><li>Teams phones&nbsp;&nbsp;</li><li>Teams panels&nbsp;&nbsp;</li><li>SIP phones&nbsp;&nbsp;</li></ul><p>What will happen&nbsp;</p><p>As TAC device management capabilities are deprecated, overlapping management capabilities will transition to PMP, including:&nbsp;</p><ul><li>Complete device inventory, including metadata and app information.&nbsp;</li><li>Remote actions such as restart, log collection, sign-in, sign-out, provisioning, and more&nbsp;</li><li>Update management&nbsp;</li><li>Device settings and configuration profiles&nbsp;</li><li>Device health signals and monitoring&nbsp;</li><li>SIP device management&nbsp;</li></ul><p>PMP is becoming the primary portal for managing these Teams devices.&nbsp;</p><p>Organizations that have not completed the required migration steps may experience limited ability to manage their devices in TAC as the corresponding capabilities are deprecated.</p><p><b>Action Required/Recommendations:</b></p><p>Please complete the following steps as soon as possible to ensure your devices are ready for the transition:&nbsp;</p><ul><li><b>Sign in to the Teams Rooms Pro Management portal </b>and verify that your Teams Android devices are visible and manageable in PMP.&nbsp;</li><li><b>Complete the required prerequisites</b>, including updating the Teams Android Admin Agent to the required version and allowlisting the required network endpoints.&nbsp;</li><li><b>Bring offline or currently unused Teams Android devices online</b> and ensure they meet the required Admin Agent version and other prerequisites so they can connect to PMP successfully.&nbsp;</li><li><b>Review devices running unsupported or end-of-life software versions </b>or significantly outdated Teams Android Admin Agent versions. Update these devices to a supported version and confirm that they appear in PMP.&nbsp;</li><li><b>Address any devices that are not currently connected to PMP</b>. Devices that do not meet the prerequisites or remain offline may not transition successfully and could have limited management capabilities after the corresponding TAC functionality is deprecated.&nbsp;</li></ul><p>For migration guidance and the latest readiness information, see:&nbsp;</p><p><b><a href=\"https://learn.microsoft.com/en-us/microsoftteams/rooms/aboutunifieddevicemanagement-pmp1\" rel=\"noopener noreferrer\">Transitioning Teams Android Device Management from Teams Admin Center to the Teams Rooms Pro Management Portal - Microsoft Teams | Microsoft Learn</a></b>&nbsp;</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "Updated message",
+        "Admin impact",
+        "Retirement"
+      ],
+      "startDate": "2026-08-05T23:12:43Z",
+      "endDate": "2027-03-01T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-17T17:51:32.767Z",
+      "version": "2026-12-17T17:51:32.767Z",
+      "eventId": "message-center:MC1448373:2026-12-17T17:51:32.767Z",
+      "firstSeenAt": "2026-12-17T20:26:45.751Z"
+    },
+    {
+      "id": "MC1227622",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-17",
+      "title": "Transitioning Teams Android Device Management from Teams admin Center to the Teams Rooms Pro Management portal",
+      "summary": "Teams Android device management is transitioning from the Teams admin center to the Teams Rooms Pro Management portal by July 2026 (public cloud) and late 2026–early 2027 (GCC, GCC High, DoD). PMP will unify management of all Teams devices with enhanced features; TAC device management will be deprecated.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Major update",
+      "url": "/message-center/MC1227622/",
+      "originalUrl": "https://mc.merill.net/message/MC1227622",
+      "body": "<p>Updated December 17, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>Introduction</b></b></p><p>As part of our ongoing mission to deliver a modern, secure, and scalable one-stop management portal for admins, we are transitioning Teams Android device management from the <b>Teams admin center (TAC)</b> to the <b>Teams Rooms Pro Management portal (PMP)</b>.</p><p>This move consolidates management of all Teams devices, including Teams Rooms on Windows, Teams Rooms on Android, Teams phones, and Teams panels, into a single unified portal, providing IT admins a consistent and seamless experience for managing devices at scale.</p><p>This message is associated with Roadmap ID <a href=\"https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555235\" rel=\"noopener noreferrer\">555235</a>.</p><p><b><b>When this will happen:</b></b></p><ul><li>General Availability (Worldwide): Effective July 2, 2026, the rollout is 100% complete across all regions in the Public cloud.&nbsp;</li><li>General Availability (GCC): We expect to start the rollout by Nov 2026 and complete by late-Nov 2026 (previously late-Oct).&nbsp;</li><li>General Availability (GCC High and DoD): Effective October 8, 2026, the rollout is 100% complete across GCCH and DoD clouds.&nbsp;</li><li><b>Device management deprecation in the Teams admin center (TAC):</b> Device management for Teams phones, Teams Rooms on Android, Teams panels, Teams displays, SIP devices and Surface Hub (legacy) is being deprecated in TAC in phases by cloud.&nbsp;<ul><li><b>Worldwide (public cloud):</b> Complete for all device types.&nbsp;</li><li><b>GCC:</b> Complete for all device types except Teams phones, which will complete as early as January 2027.&nbsp;</li><li><b>GCC High and DoD:</b> Will complete for all device types as early as January 2027.&nbsp;</li></ul></li><li>After deprecation completes in your cloud: You can't view, manage or update these devices in TAC. Make sure your devices are connected to the Teams Rooms Pro Management portal (PMP) and manage them there.</li></ul><p><b><b>How this affects your organization:</b></b></p><p><b>Who is affected:</b></p><p>Admins who manage Teams Rooms on Android, Teams phones, Teams panels, and SIP Phones.</p><p><b>What will happen:</b></p><ul><li>Android device management capabilities, including inventory, updates, health monitoring, and settings will transition from TAC to PMP for the device types, Teams Rooms on Android, Teams phones, Teams panels and SIP Phones.</li><li>The following capabilities will be available and enhanced in PMP:<ul><li>Device inventories for Android-based Teams Rooms, phones, and panels, including metadata and app information</li><li>Remote device actions (restart, log collection, sign-in/out, provisioning, and more)</li><li>Update management</li><li>Device settings management</li><li>Device health monitoring</li><li>SIP device management</li></ul></li><li>PMP will become the primary portal for all Teams device management. By <b>January 2027</b>, overlapping TAC capabilities (updates, settings, restart, sign-in/out, log collection, provisioning) will be deprecated in TAC.</li><li>The article below serves as the main information source for this transition. It has been updated with the latest timelines, milestones, migration guidance, and readiness steps. We will keep updating it as the rollout progresses.<ul><li><a href=\"https://learn.microsoft.com/microsoftteams/rooms/aboutunifieddevicemanagement-pmp1\" rel=\"noopener noreferrer\">Transitioning Teams Android Device Management from Teams Admin Center to the Teams Rooms Pro Management Portal - Microsoft Teams | Microsoft Learn</a></li></ul></li></ul><p><b><b>What you need to do to prepare:</b></b></p><ul><li>Monitor the below article for any feature specific updates and timelines. This article also provides migration guidance and pre-requisites for successful transition to PMP.<ul><li><a href=\"https://learn.microsoft.com/microsoftteams/rooms/aboutunifieddevicemanagement-pmp1\" rel=\"noopener noreferrer\">Transitioning Teams Android Device Management from Teams Admin Center to the Teams Rooms Pro Management Portal - Microsoft Teams | Microsoft Learn</a></li></ul></li><li>Learn more about Pro Management portal features with these <a href=\"https://www.youtube.com/playlist?list=PLyhj1WZ29G65glMRLXqtlq7DGBvXg-TnT\" rel=\"noopener noreferrer\">Teams Rooms Pro Management short YouTube videos</a>.</li><li>Update internal helpdesk and IT documentation to reference PMP as the new management portal.</li></ul><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Teams",
+        "Microsoft 365 for the web"
+      ],
+      "tags": [
+        "Updated message",
+        "Admin impact"
+      ],
+      "startDate": "2026-02-06T00:41:45Z",
+      "endDate": "2027-03-01T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-17T17:49:48.227Z",
+      "version": "2026-12-17T17:49:48.227Z",
+      "eventId": "message-center:MC1227622:2026-12-17T17:49:48.227Z",
+      "firstSeenAt": "2026-12-17T20:26:45.751Z"
+    },
+    {
+      "id": "MC1469551",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-17",
+      "title": "Teams admin center device state rules and health alerts retire; use Teams Rooms Pro Management portal",
+      "summary": "Teams admin center's device state rules and health alerts will retire by January 2027, transitioning device health monitoring to the Teams Rooms Pro Management portal. Admins must reconfigure alerts and integrations in the new portal, as existing configurations and alerts in TAC won't migrate. End-user experience remains unchanged.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "reporting",
+        "name": "Reports, alerts and monitoring",
+        "icon": "/assets/topics/reporting.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1469551/",
+      "originalUrl": "https://mc.merill.net/message/MC1469551",
+      "body": "<p>Updated December 17, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b>What and why:</b></p><p>As part of the ongoing transition of Teams device management from the Microsoft Teams admin center (TAC) to the Teams Rooms Pro Management portal (PMP), we are retiring device health monitoring capabilities in TAC — specifically the Device state rule (Teams admin center &gt; Notifications &amp; alerts &gt; Rules) and the device health alerts it generates.</p><p>Going forward, device health monitoring for all Teams devices (MTR-A, Phones, Panels etc.) is delivered through the Teams Rooms Pro Management portal, which provides device health signals, monitoring, and incident management in a single unified portal. This is a continuation of the change previously communicated in MC1227622, where Android device management capabilities including inventory, updates, health monitoring, and settings transitioned from TAC to PMP.</p><p><b>Rollout schedule:</b></p><p>Worldwide and GCC: The device state rule in the Teams admin center (TAC) is getting deprecated for certain customers and will be completely deprecated for all as early as January 2027.</p><p><b>Impact on your organization:</b></p><p>Who is affected:&nbsp;</p><ol><li>Admins who currently use the Device state rule in the Teams admin center to monitor Teams device health, and anyone who receives the resulting offline-device alerts in Teams or via webhook.</li></ol><p>What will happen:</p><ol><li>The Device state rule page under Notifications &amp; alerts &gt; Rules in the Teams admin center will no longer be available, and existing rule configurations will stop being evaluated.</li><li>Device offline / health alerts will stop being delivered to the Admin Alerts and Notifications team's MonitoringAlerts channel.</li><li>Any webhook integrations configured against the Device state rule will stop receiving the alert payload.&nbsp;</li><li>Existing rule configurations and historical alerts in TAC will not be migrated to the Pro Management portal.</li></ol><p>What replaces it:</p><ol><li>Device health signals, monitoring, and incident management are available for all Teams device types in the Teams Rooms Pro Management portal, with alerting and notification configured in the portal. There is no change to the health data collected from devices — only to where it is surfaced and how alerts needs to be configured by admins.</li></ol><p>There is no change to end users. This affects admin monitoring workflows only.</p><p><b>Action required / Recommendations:</b></p><ol><li>Review your existing Device state rule configuration in the Teams admin center (Notifications &amp; alerts &gt; Rules &gt; Device state rule) and record which devices and device users are currently monitored.</li><li>Identify any webhook integrations. If you send the Device state rule payload to an external system (ITSM, ticketing, monitoring dashboard, custom workflow), plan the equivalent integration from the Pro Management portal before the retirement date.</li><li>Set up health monitoring and alert notifications in the Pro Management portal for your device fleet, and validate you're receiving alerts for same.</li><li>Monitor the transition article for feature-specific updates and timelines: <a href=\"https://learn.microsoft.com/en-us/microsoftteams/rooms/aboutunifieddevicemanagement-pmp1\" rel=\"noopener noreferrer\">Transitioning Teams Android Device Management from Teams Admin Center to the Teams Rooms Pro Management Portal</a></li></ol><p><b>Compliance considerations:</b></p><p>No compliance considerations identified; review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "Admin impact"
+      ],
+      "startDate": "2026-09-09T00:41:05Z",
+      "endDate": "2027-03-01T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-17T17:39:06.6Z",
+      "version": "2026-12-17T17:39:06.6Z",
+      "eventId": "message-center:MC1469551:2026-12-17T17:39:06.6Z",
+      "firstSeenAt": "2026-12-17T20:26:45.751Z"
+    },
+    {
+      "id": "MC1583201",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-17",
+      "title": "(Update)Microsoft Teams: Mixed multi-tenant organization (MTO) group chats will support messaging on desktop and the web",
+      "summary": "Microsoft Teams will enable messaging in mixed multi-tenant organization (MTO) group chats on desktop and web, aligning with mobile behavior. Rollout starts December 2026, completing by February 2027 for all environments. Chats with only MTO users remain blocked. No admin action required; inform users accordingly.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Major update",
+      "url": "/message-center/MC1583201/",
+      "originalUrl": "https://mc.merill.net/message/MC1583201",
+      "body": "<p>Updated December 17, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and why</b></b></p><p>We are updating the Microsoft Teams group chat experience for users in multi-tenant organizations (MTOs) to provide a more consistent experience across Teams clients. Currently, some group chats containing a mix of MTO and non-MTO users are blocked in Teams on desktop and the web, while those conversations can continue on mobile. With this change, users will be able to continue these mixed group chats on desktop and the web. Group chats containing only MTO users will continue to be blocked, and users can continue to use the <b><i>Switch chat</i></b> button to initiate a new chat in those scenarios.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>Public Preview:</b> Rollout began in early December 2026 and is expected to complete by mid-December 2026.</li><li><b>General Availability (Worldwide):</b> Rollout will begin in early January 2027 and is expected to complete by mid-January 2027.</li><li><b>General Availability (GCC High, DoD):</b> Rollout is expected to begin in mid-February 2027 and complete by end of February 2027.&nbsp;</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Users who participate in group chats containing a mix of MTO and non-MTO users.</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Teams for desktop and web.</li></ul><p><i>What will happen</i></p><ul><li>Users may regain the ability to send messages in existing mixed MTO group chats that were previously read-only on Teams desktop and the web.</li><li>Users will continue to see guidance in these chats and can use the existing <b><i>Switch chat</i></b> option to move to another conversation with the same participants.</li><li>The compose box will remain available if users choose to continue the current conversation.</li><li>Group chats containing only MTO users will continue to be blocked.</li><li>This change will bring the desktop and web behavior more closely in line with the existing mobile experience.</li></ul><p><b><b>Action required and recommendations</b></b></p><p>No admin action is required. We recommend that you inform your help desk and users about this change, particularly that some existing group chats that were previously read-only on Teams desktop and the web may become available for messaging again.</p><p><b><b>Learn more</b></b></p><ul><li>(To be updated) <a href=\"https://learn.microsoft.com/microsoft-365/enterprise/multitenant-org-faq?view=o365-worldwide\" rel=\"noopener noreferrer\">Multitenant orgs FAQ - Microsoft 365 Enterprise | Microsoft Learn</a></li></ul><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "Feature update",
+        "User impact"
+      ],
+      "startDate": "2026-12-07T23:01:32Z",
+      "endDate": "2027-03-29T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-17T17:30:26.027Z",
+      "version": "2026-12-17T17:30:26.027Z",
+      "eventId": "message-center:MC1583201:2026-12-17T17:30:26.027Z",
+      "firstSeenAt": "2026-12-17T20:26:45.751Z"
+    },
+    {
+      "id": "MC1597155",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-17",
+      "title": "Retiring the LinkedIn sections from the Microsoft 365 profile card",
+      "summary": "Summary: We have retired a component of the Microsoft 365 profile card, due to an issue identified within an underlying service.  This change means the LinkedIn sections of the profile card will no longer be shown.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1597155/",
+      "originalUrl": "https://mc.merill.net/message/MC1597155",
+      "body": "<div><p><span><b>Summary: </b></span><span><span>We have retired a </span><span>component</span><span> of the Microsoft 365 profile card, due to an issue </span><span>identified</span><span> within an underlying service. This change means the LinkedIn sections of the profile card will no longer be shown. Other profile card functionality will remain available. </span></span><span> </span><span>&nbsp;</span></p><p><b><span>When this will happen</span><span>?</span></b><span><b>&nbsp;</b></span></p></div><div><p><span><span>The deprecation of the feature will be completed on </span><span>Thursday</span></span><span>, </span><span><span>December 1</span><span>7, </span><span>2026</span><span>.</span></span><span>&nbsp;</span></p><p><b><span>How this will affect your organization</span><span>?</span></b><span><b>&nbsp;</b></span></p></div><div><p><span>The LinkedIn sections, including the LinkedIn tab will be removed from Microsoft 365 profile card across supported Microsoft 365 applications, including Outlook, Teams, and other Microsoft 365 experiences.</span><span> </span><span>&nbsp;</span></p><p><span><br></span></p></div><div><p><span>This change applies to both users' own profile cards and the profile cards of other people where these sections are currently available.</span><span> </span><span>&nbsp;</span></p><p><span><br></span></p></div><div><p><span>Users can continue to discover information about people they work with by visiting their </span><span>profiles directly via LinkedIn.com</span><span>. Other profile card functionality will remain available.  </span><span>&nbsp;</span></p><p><span><br></span></p></div><div><p><span><span>End of </span><span>message</span><span>. </span></span><span>&nbsp;</span></p></div>",
+      "category": "planForChange",
+      "services": [
+        "Exchange Online",
+        "SharePoint Online",
+        "Microsoft OneDrive",
+        "Microsoft Teams",
+        "Microsoft 365 apps",
+        "Microsoft Viva"
+      ],
+      "tags": [
+        "Admin impact",
+        "Retirement"
+      ],
+      "startDate": "2026-12-17T16:49:36Z",
+      "endDate": "2027-01-17T16:49:36Z",
+      "lastModifiedDateTime": "2026-12-17T16:51:47.627Z",
+      "version": "2026-12-17T16:51:47.627Z",
+      "eventId": "message-center:MC1597155:2026-12-17T16:51:47.627Z",
+      "firstSeenAt": "2026-12-17T20:26:45.751Z"
+    }
+  ],
   "summary": {
     "totalCommits": 2,
     "totalFiles": 4,

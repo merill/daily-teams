@@ -1269,43 +1269,49 @@
       }
     },
     "2026-12-18": {
-      "headline": "Teams hardware tables add devices while Phone Agent spam setup guidance gets precise terminology",
-      "overview": "The clearest substantive update is in Teams Devices reference tables, which now include additional Android, panel, and phone entries with version data. Teams Phone Agent and call-queue pages otherwise receive targeted wording corrections, including a setup change that now points administrators to spam detection rather than automatic recording.",
-      "adminImpact": "Use the revised certified-hardware tables when checking device, firmware, and application versions against inventory. For Teams Phone Agent, follow the corrected spam-detection setup step; the other listed edits are documentation corrections and do not indicate an administrative change.",
+      "headline": "Teams attendee-pack guidance adds an advanced event features base-license requirement",
+      "overview": "All 19 listed items are updates, with no message-center entries. Most are routine date, spelling, heading, and terminology corrections, but the period includes concrete licensing guidance for attendee packs, a corrected Teams Phone Agent spam-detection procedure, expanded certified-hardware records, and a Teams Rooms release note covering security and reliability fixes.",
+      "adminImpact": "Before purchasing attendee packs, verify the organization has a base license from the advanced event features category. Before assigning packs, verify affected users have that base license and the Microsoft Teams Events service plan. Use the revised spam-detection setup instructions, check newly listed device and application versions against inventories, and record the Teams Rooms release and its documented fixes.",
       "keyChanges": [
         {
-          "title": "Android certified-hardware documentation adds Biamp and eight Logitech entries",
-          "detail": "The Certified Hardware Android page now lists Biamp and eight Logitech devices, with required firmware, included application versions, and a December 17, 2026 release date. Administrators can use the entries to verify device and application versions.",
+          "title": "Attendee-pack purchase guidance adds a base-license prerequisite",
+          "detail": "The Attendee Capacity Pack page now says an organization must have a base license from the advanced event features category to purchase attendee packs. Verify that prerequisite before procurement.",
+          "product": "Meetings and events",
+          "sourceId": "doc-2026-12-18-attendee-capacity-pack-19"
+        },
+        {
+          "title": "Attendee-pack assignment guidance adds a user-license check",
+          "detail": "The management page now states that users assigned an attendee pack need both a base license from the advanced event features category and the Microsoft Teams Events service plan. Verify both before assignment.",
+          "product": "Meetings and events",
+          "sourceId": "doc-2026-12-18-attendee-capacity-pack-manage-17"
+        },
+        {
+          "title": "Teams Phone Agent setup now points to spam detection",
+          "detail": "The setup article consistently uses “Teams Phone Agent” and directs the setup step to spam detection instead of automatic recording. It also removes a duplicate “template” and corrects wording and capitalization.",
+          "product": "Teams Phone",
+          "sourceId": "doc-2026-12-18-setup-teams-phone-agent-spam-detection-microsoft-teams-12"
+        },
+        {
+          "title": "Android certified-hardware coverage expands with new device entries",
+          "detail": "The Certified Hardware Android page adds Biamp and eight Logitech device entries, including firmware requirements, included application versions, and a December 17, 2026 release date. Use the records when checking fleet compatibility.",
           "product": "Devices",
           "sourceId": "doc-2026-12-18-certified-hardware-android-14"
         },
         {
-          "title": "Teams Panels documentation adds three named device entries",
-          "detail": "The certified-hardware table now includes TAP Scheduler (VR0028), DockFlex (VR0035), and TAP Scheduler 2 (VR0054), along with their listed software versions and a December 16, 2026 date. These details support panel hardware and software inventory reviews.",
-          "product": "Devices",
-          "sourceId": "doc-2026-12-18-teams-panels-certified-hardware-15"
-        },
-        {
-          "title": "Teams Phones documentation lists MP66 W and CP965 E2 baselines",
-          "detail": "The certified-hardware page now lists MP66 W and CP965 E2 with Teams client, Intune, Authenticator, Admin Agent, MDEP, and firmware versions, dated December 15, 2026. Administrators can use these values when checking supported device and software versions.",
-          "product": "Devices",
-          "sourceId": "doc-2026-12-18-teams-phones-certified-hardware-16"
-        },
-        {
-          "title": "Phone Agent spam setup now references spam detection instead of automatic recording",
-          "detail": "The setup article now consistently uses “Teams Phone Agent,” removes a duplicate “template,” and changes the setup step to reference spam detection rather than automatic recording. The revised wording gives administrators clearer instructions for configuring spam-detection templates.",
-          "product": "Teams Phone",
-          "sourceId": "doc-2026-12-18-setup-teams-phone-agent-spam-detection-microsoft-teams-12"
+          "title": "December Teams Rooms release notes record security and reliability fixes",
+          "detail": "The December 2026 Rooms Release Note documents security and reliability fixes introduced in the update. Teams Rooms administrators tracking releases can record the release and its fixes.",
+          "product": "Teams Rooms",
+          "sourceId": "doc-2026-12-18-rooms-release-note-18"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-18T02:28:56.746Z",
+      "generatedAt": "2026-12-18T08:28:15.645Z",
       "usage": {
-        "inputTokens": 2718,
-        "outputTokens": 2594,
-        "costUsd": 0.003656
+        "inputTokens": 3043,
+        "outputTokens": 4631,
+        "costUsd": 0.006166
       }
     }
   },
@@ -1587,49 +1593,49 @@
       }
     },
     "2026-12-14": {
-      "headline": "Teams device management moves to Pro portal ahead of January TAC deprecation",
-      "overview": "Teams administrators face a January 2027 transition from Teams admin center (TAC) device management to the Teams Rooms Pro Management portal (PMP), while TAC device-state rules and health alerts also retire. Other substantive changes include desktop and web messaging for mixed multi-tenant organization chats, explicit consent for PSTN participants using Copilot, and admin-enabled Voice Phishing Detection for external calls. Most remaining Learn updates were maintenance, with notable setup guidance stating that Teams Rooms resource-account UPNs must match their SMTP addresses.",
-      "adminImpact": "Prioritize the TAC-to-PMP migration: complete the migration steps, update devices, verify PMP connectivity, and recreate health-alert rules and integrations because existing TAC configurations will not migrate. Prepare user communications about mixed MTO chat availability and the PSTN consent and mute behavior. Administrators control whether Voice Phishing Detection is enabled. For new Teams Rooms resource accounts, validate that the UPN matches the SMTP address.",
+      "headline": "Teams device management moves from TAC before January 2027 deprecation deadline",
+      "overview": "Device administration is the week’s main operational story: Teams admin center management is moving to the Teams Rooms Pro Management portal, while TAC device-state rules and health alerts are scheduled to retire by January 2027. Other material product changes affect call privacy and security—PSTN Copilot consent and AI voice-phishing detection—and external collaboration, with mixed MTO group-chat messaging reaching desktop and web. Most remaining activity is documentation or release-note maintenance, although Teams Rooms guidance adds concrete deployment and account prerequisites.",
+      "adminImpact": "Prioritize the move to the Teams Rooms Pro Management portal and recreate health alerts and integrations before the January 2027 retirement; existing TAC configurations will not migrate. Account for the new PSTN consent and mute behavior, and evaluate whether to enable the admin-controlled Voice Phishing Detection capability. MTO messaging requires user communication rather than tenant configuration. For new Teams Rooms resource accounts, the updated guidance states that the UPN must match the SMTP email address.",
       "keyChanges": [
         {
-          "title": "TAC device management is being deprecated in favor of PMP",
-          "detail": "Teams admin center device management is transitioning to the Teams Rooms Pro Management portal, with deprecation targeted by January 2027. Administrators must complete the migration steps, update devices, and ensure PMP connectivity to maintain full management capabilities and avoid disruption.",
-          "product": "Teams",
+          "title": "Teams device management is moving from TAC to the Pro Management portal",
+          "detail": "Teams admin center device management is being deprecated by January 2027 in favor of the Teams Rooms Pro Management portal. Administrators must complete the migration steps, update devices, and ensure PMP connectivity to retain full management capabilities and avoid disruption.",
+          "product": "Teams device management",
           "sourceId": "MC1448373"
         },
         {
-          "title": "TAC device-state rules and health alerts will not migrate",
-          "detail": "Teams admin center device-state rules and health alerts retire by January 2027 as device health monitoring moves to PMP. Administrators must reconfigure alerts and integrations in the new portal because existing TAC configurations and alerts will not migrate; the end-user experience remains unchanged.",
-          "product": "Teams",
+          "title": "TAC device-state rules and health alerts will retire without migration",
+          "detail": "Device state rules and health alerts in the Teams admin center will retire by January 2027. Administrators must reconfigure alerts and integrations in the Teams Rooms Pro Management portal because existing TAC configurations and alerts will not migrate; the end-user experience is unchanged.",
+          "product": "Teams device health monitoring",
           "sourceId": "MC1469551"
         },
         {
-          "title": "Mixed MTO group chats gain desktop and web messaging",
-          "detail": "Rollout starts in December 2026 and completes by February 2027 across environments, aligning desktop and web behavior with mobile. Chats containing only multi-tenant organization users remain blocked, and the notice calls for user communications rather than configuration changes.",
-          "product": "Teams",
-          "sourceId": "MC1583201"
-        },
-        {
-          "title": "PSTN participants will consent once for recording, transcription, and Copilot",
-          "detail": "Beginning in mid-January 2027, explicit consent for PSTN participants in meetings and 1:1 calls will combine recording, transcription, and Copilot into one prompt. Participants press 1 to consent or 2 to decline and remain muted until they consent.",
-          "product": "Teams",
+          "title": "PSTN participants will receive explicit consent prompts for Copilot",
+          "detail": "Beginning in mid-January 2027, a single prompt will combine consent for recording, transcription, and Copilot in meetings and 1:1 calls involving PSTN participants. Participants press 1 to consent or 2 to decline, and remain muted until they consent.",
+          "product": "Teams Copilot",
           "sourceId": "MC1593027"
         },
         {
-          "title": "Voice Phishing Detection adds warnings to external VoIP calls",
-          "detail": "The admin-enabled feature starts public preview in January 2027 and general availability in February 2027 for external one-to-one VoIP calls. When enabled, it scans call transcripts for social-engineering attempts and warns users with visual and audio alerts.",
-          "product": "Teams",
+          "title": "Voice Phishing Detection adds admin-enabled warnings for external calls",
+          "detail": "AI-based Voice Phishing Detection will enter public preview in January 2027 and general availability in February 2027 for external one-to-one VoIP calls. When enabled by administrators, it scans call transcripts for social-engineering attempts and gives users visual and audio warnings.",
+          "product": "Teams Voice Phishing Detection",
           "sourceId": "MC1584670"
+        },
+        {
+          "title": "Mixed MTO group chats gain desktop and web messaging",
+          "detail": "Messaging in mixed multi-tenant organization group chats will roll out across desktop and web from December 2026 through February 2027, aligning with mobile behavior. Chats containing only MTO users will remain blocked, and Microsoft specifies no administrator action beyond informing users.",
+          "product": "Teams MTO group chats",
+          "sourceId": "MC1583201"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-18T02:28:56.746Z",
+      "generatedAt": "2026-12-18T08:28:15.645Z",
       "usage": {
-        "inputTokens": 10307,
-        "outputTokens": 7353,
-        "costUsd": 0.010885
+        "inputTokens": 10290,
+        "outputTokens": 6272,
+        "costUsd": 0.009584
       }
     }
   },
@@ -1681,54 +1687,54 @@
       }
     },
     "2026-12": {
-      "headline": "Teams device management shifts to Teams Rooms Pro portal as TAC alerts retire",
-      "overview": "Teams administrators face a January 2027 management change as Teams admin center device management, device-state rules, and health alerts move to the Teams Rooms Pro Management portal. Existing TAC alert configurations will not migrate. December also introduced a January 18 eCDN runner-key deadline, separated meeting AI policies, and default file attachments for external chats.",
-      "adminImpact": "Prioritize the TAC-to-PMP migration: complete the migration steps, update devices, verify PMP connectivity, and recreate health-alert rules and integrations because existing TAC configurations will not migrate. Generate and configure eCDN runner keys by January 18, 2027, update automation that references the Copilot meeting policy, and review whether default external-chat file sharing fits organizational policy.",
+      "headline": "Teams device management moves to Pro portal as TAC health alerts retire",
+      "overview": "The main administrator work is a Teams admin center transition: device-state rules and health alerts move to the Teams Rooms Pro Management portal, with TAC configurations retiring by January 2027 and not migrating automatically. Teams is also replacing the single Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI, while an eCDN runner-key deadline and a new external-chat file-sharing default create concrete security and governance tasks. PSTN participants will receive a combined consent prompt for recording, transcription, and Copilot. The month also carried substantial documentation maintenance involving metadata, titles, formatting, and links; the substantive security guidance update states that weaponizable-file protection is enabled by default and explains how custom blocked-extension lists affect Microsoft’s default list.",
+      "adminImpact": "Prioritize the TAC-to-Teams Rooms Pro Management migration: recreate alerts and integrations, complete migration steps, update devices, and verify portal connectivity because existing TAC alert configurations will not migrate. Inventory automation that references the Copilot meeting policy and update it for MeetingAI and TranscriptionWithMeetingAI. Generate and configure tenant-specific Microsoft eCDN runner keys by January 18, 2027. Review whether default external-chat attachments fit organizational policy and disable Attach file and drag-and-drop through Teams PowerShell if needed. For PSTN calls, account for the combined consent prompt: participants press 1 to consent or 2 to decline and remain muted until they consent.",
       "keyChanges": [
         {
-          "title": "Teams device management is moving from TAC to the Pro portal",
-          "detail": "Teams admin center device management is being deprecated by January 2027 in favor of the Teams Rooms Pro Management portal. Administrators must complete migration steps, update devices, and ensure PMP connectivity to retain full device-management capabilities and avoid disruption.",
-          "product": "Teams",
-          "sourceId": "MC1448373"
-        },
-        {
-          "title": "TAC device-state rules and health alerts will retire",
-          "detail": "Teams admin center device-state rules and health alerts will retire by January 2027 and transition to the Teams Rooms Pro Management portal. Existing TAC configurations and alerts will not migrate, so administrators must recreate alert rules and integrations in PMP; the end-user experience remains unchanged.",
+          "title": "TAC device-state rules and health alerts move to Teams Rooms Pro Management",
+          "detail": "By January 2027, these Teams admin center capabilities retire as device health monitoring moves to the Teams Rooms Pro Management portal. Existing TAC configurations and alerts will not migrate, so alerts and integrations must be reconfigured in the new portal; the end-user experience remains unchanged.",
           "product": "Teams",
           "sourceId": "MC1469551"
         },
         {
-          "title": "Legacy eCDN Silent Test runners require tenant-specific keys",
-          "detail": "Script-based and Direct Runner deployments on Windows and Mac must use tenant-specific Microsoft eCDN runner keys by January 18, 2027. Administrators should generate and configure the keys in the Microsoft eCDN admin portal before enforcement.",
-          "product": "Teams",
-          "sourceId": "MC1575961"
-        },
-        {
-          "title": "Meeting AI controls split into two replacement policies",
-          "detail": "Beginning in January 2027, Teams will replace the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI policies. Existing settings will be automatically mapped, but administrators should update scripts and policy references; Microsoft says data processing will not change.",
+          "title": "Meeting AI controls replace the single Copilot meeting policy",
+          "detail": "Starting in January 2027, Microsoft will replace the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI. Existing settings will be automatically mapped, but administrators should update scripts and policy references; Microsoft says the change does not alter data processing.",
           "product": "Teams",
           "sourceId": "MC1532253"
         },
         {
-          "title": "External chats will enable file attachments by default",
-          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Files remain in the sender’s OneDrive and permissions are assigned to chat participants under existing OneDrive and SharePoint sharing policies; administrators can disable the capability through Teams PowerShell.",
+          "title": "Legacy Microsoft eCDN Silent Test runners require runner keys",
+          "detail": "Script-based and Direct Runner deployments on Windows and Mac must use tenant-specific runner keys by January 18, 2027. Administrators should generate and configure the keys through the Microsoft eCDN admin portal before enforcement.",
+          "product": "Teams",
+          "sourceId": "MC1575961"
+        },
+        {
+          "title": "External-chat file attachments turn on by default",
+          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Existing OneDrive and SharePoint sharing policies still apply; administrators can disable the capability through Teams PowerShell. Files remain in the sender’s OneDrive, with permissions assigned to chat participants.",
           "product": "Teams",
           "sourceId": "MC1479514"
+        },
+        {
+          "title": "PSTN Copilot calls add a combined consent gate",
+          "detail": "From mid-January 2027, PSTN participants in Teams meetings and 1:1 calls will receive one prompt covering recording, transcription, and Copilot consent. Pressing 1 grants consent, pressing 2 declines, and participants remain muted until they consent.",
+          "product": "Teams",
+          "sourceId": "MC1593027"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-18T02:28:56.746Z",
+      "generatedAt": "2026-12-18T08:28:15.645Z",
       "usage": {
-        "inputTokens": 6349,
-        "outputTokens": 2558,
-        "costUsd": 0.004339
+        "inputTokens": 6355,
+        "outputTokens": 11902,
+        "costUsd": 0.015553
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-18T02:28:56.746Z",
+  "generatedAt": "2026-12-18T08:28:15.645Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1903,22 +1909,22 @@
       "costUsd": 0.048627
     },
     "2026-12-18": {
-      "inputTokens": 19374,
-      "outputTokens": 12505,
-      "requests": 3,
-      "costUsd": 0.018881
+      "inputTokens": 39062,
+      "outputTokens": 35310,
+      "requests": 6,
+      "costUsd": 0.050185
     }
   },
   "lastRun": {
-    "inputTokens": 19374,
-    "outputTokens": 12505,
+    "inputTokens": 19688,
+    "outputTokens": 22805,
     "requests": 3,
-    "costUsd": 0.018881
+    "costUsd": 0.031304
   },
   "totalUsage": {
-    "inputTokens": 732082,
-    "outputTokens": 714169,
-    "requests": 163,
-    "costUsd": 1.003419
+    "inputTokens": 751770,
+    "outputTokens": 736974,
+    "requests": 166,
+    "costUsd": 1.034723
   }
 }

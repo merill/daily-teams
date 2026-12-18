@@ -416,19 +416,97 @@
         "generatedBy": "openai",
         "model": "gpt-5.6-luna"
       }
+    },
+    {
+      "filename": "Teams/attendee-capacity-pack-manage.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4,
+      "patch": "diff --git a/Teams/attendee-capacity-pack-manage.md b/Teams/attendee-capacity-pack-manage.md\nindex f72fd57..b229197 100644\n--- a/Teams/attendee-capacity-pack-manage.md\n+++ b/Teams/attendee-capacity-pack-manage.md\n@@ -15,7 +15,7 @@ ms.author: v-lanchin\n author: LanaChin8\n manager: v-jesserowe\n ms.reviewer: divyasrirk\n-ms.date: 2026-12-15T00:00:00Z\n+ms.date: 2026-12-17T00:00:00Z\n ms.topic: article\n ms.service: msteams\n ms.subservice: teams-events\n@@ -89,7 +89,7 @@ Before you manage attendee packs in the Teams admin center, make sure the follow\n     Note\r\n \r\n     Users assigned the Teams Administrator role can access the License Management section in read-only mode and can't create, modify, or remove license assignments or settings.\r\n-- Your organization enabled the Microsoft Teams Events service plan for users who are assigned an attendee pack.\r\n+- Your organization assigned a base license from the [advanced event features category](events-licensing#teams-events-capabilities-by-license) and enabled the Microsoft Teams Events service plan for users who are assigned an attendee pack.\r\n \r\n ## View your attendee pack inventory\r\n \r\n",
+      "baseCommitSha": "a7320ea487e93bc9e6e6e4c5ae21bf3c2a2af66a",
+      "commitSha": "6ced640ab6fdc6b4cc4f06064d1125fc06c570b4",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-18 04:35:22 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/attendee-capacity-pack-manage.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/attendee-capacity-pack-manage",
+      "eventId": "teams-docs:6ced640ab6fdc6b4cc4f06064d1125fc06c570b4:modified:Teams/attendee-capacity-pack-manage.md",
+      "firstSeenAt": "2026-12-18T08:28:08.009Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Base license prerequisite added for attendee packs",
+        "summary": "The documentation now requires users assigned an attendee pack to have a base license from the advanced event features category, in addition to the Microsoft Teams Events service plan.",
+        "adminImpact": "Verify that affected users have the required base license and enabled service plan before assigning attendee packs.",
+        "actionRequired": true,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/rooms/rooms-release-note.md",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "changes": 6,
+      "patch": "diff --git a/Teams/rooms/rooms-release-note.md b/Teams/rooms/rooms-release-note.md\nindex 1f30e92..8ab905d 100644\n--- a/Teams/rooms/rooms-release-note.md\n+++ b/Teams/rooms/rooms-release-note.md\n@@ -907,6 +907,12 @@ There can be a delay between when features are released by Microsoft and when th\n \r\n Features with ![](../media/mtr-pro-icon.png) are only available with Teams Rooms Pro license.\r\n \r\n+### 1449/1.0.96.2026347503 (December 2026)\r\n+\r\n+Introduced in this update:\r\n+\r\n+- Security and reliability fixes.\r\n+\r\n ### 1449/1.0.96.2026344105 (November 2026)\r\n \r\n Introduced in this update:\r\n",
+      "baseCommitSha": "a7320ea487e93bc9e6e6e4c5ae21bf3c2a2af66a",
+      "commitSha": "6ced640ab6fdc6b4cc4f06064d1125fc06c570b4",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-18 04:35:22 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/rooms/rooms-release-note.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note",
+      "eventId": "teams-docs:6ced640ab6fdc6b4cc4f06064d1125fc06c570b4:modified:Teams/rooms/rooms-release-note.md",
+      "firstSeenAt": "2026-12-18T08:28:08.192Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Teams Rooms release notes add version 1449/1.0.96.2026347503",
+        "summary": "The December 2026 release entry documents security and reliability fixes introduced in this update.",
+        "adminImpact": "Administrators tracking Teams Rooms releases can record this version and its fixes.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/teams-add-on-licensing/attendee-capacity-pack.md",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 1,
+      "changes": 6,
+      "patch": "diff --git a/Teams/teams-add-on-licensing/attendee-capacity-pack.md b/Teams/teams-add-on-licensing/attendee-capacity-pack.md\nindex d2502e2..4f06fee 100644\n--- a/Teams/teams-add-on-licensing/attendee-capacity-pack.md\n+++ b/Teams/teams-add-on-licensing/attendee-capacity-pack.md\n@@ -15,7 +15,7 @@ ms.author: v-lanchin\n author: LanaChin8\n manager: v-jesserowe\n ms.reviewer: guptaharsh\n-ms.date: 2026-10-20T00:00:00Z\n+ms.date: 2026-12-17T00:00:00Z\n ms.topic: article\n ms.service: msteams\n ms.subservice: teams-events\n@@ -58,6 +58,10 @@ With Teams Enterprise, event organizers can:\n \r\n Attendee packs enable organizers to host events beyond the 3,000-attendee limit. They can be purchased to support 5,000, 10,000, 20,000, 35,000, 50,000, 75,000, and 100,000 event attendees. Choose the pack or packs that best meet the capacity needs of events hosted by your organization.\r\n \r\n+Note\r\n+\r\n+Your organization must have a base license from the [advanced event features category](../events-licensing#teams-events-capabilities-by-license) to purchase attendee packs.\r\n+\r\n Attendee packs are available in commercial, worldwide public sector, EDU, GCC, GCC High, DoD, and nonprofit environments.\r\n \r\n As an admin, you assign attendee pack licenses and view and manage assignments in the Teams admin center. For more information, see [Manage Attendee Capacity Pack add-on licenses for Teams events](../attendee-capacity-pack-manage). While your organization can purchase multiple packs, each organizer can only be assigned one pack.\r\n",
+      "baseCommitSha": "a7320ea487e93bc9e6e6e4c5ae21bf3c2a2af66a",
+      "commitSha": "6ced640ab6fdc6b4cc4f06064d1125fc06c570b4",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-18 04:35:22 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/teams-add-on-licensing/attendee-capacity-pack.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/teams-add-on-licensing/attendee-capacity-pack",
+      "eventId": "teams-docs:6ced640ab6fdc6b4cc4f06064d1125fc06c570b4:modified:Teams/teams-add-on-licensing/attendee-capacity-pack.md",
+      "firstSeenAt": "2026-12-18T08:28:08.209Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Base license required for attendee capacity packs",
+        "summary": "The documentation now states that organizations must have a base license from the advanced event features category to purchase attendee packs.",
+        "adminImpact": "Administrators planning to purchase attendee packs should verify that the required base license is in place.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
     }
   ],
   "deletedFiles": [],
   "messageCenterItems": [],
   "summary": {
-    "totalCommits": 1,
-    "totalFiles": 16,
+    "totalCommits": 2,
+    "totalFiles": 19,
     "authors": [
       "github-actions[bot]"
     ]
   },
   "englishSummary": {
-    "overview": "Today's report includes 0 new, 16 updated, and 0 removed Microsoft Teams documentation files across 2 documentation areas.",
+    "overview": "Today's report includes 0 new, 19 updated, and 0 removed Microsoft Teams documentation files across 4 documentation areas.",
     "groups": [
       {
         "category": "Doc update",
@@ -447,7 +525,8 @@
           "Teams/aa-cq-setup-call-queue.md",
           "Teams/aa-cq-setup-teams-phone-agent-template-recording-automatic.md",
           "Teams/aa-cq-setup-teams-phone-agent-template-spam-detection.md",
-          "Teams/aa-cq-setup-teams-phone-agent.md"
+          "Teams/aa-cq-setup-teams-phone-agent.md",
+          "Teams/attendee-capacity-pack-manage.md"
         ]
       },
       {
@@ -458,6 +537,22 @@
           "Teams/devices/certified-hardware-android.md",
           "Teams/devices/teams-panels-certified-hardware.md",
           "Teams/devices/teams-phones-certified-hardware.md"
+        ]
+      },
+      {
+        "category": "Doc update",
+        "title": "Teams Rooms",
+        "summary": "The December 2026 release entry documents security and reliability fixes introduced in this update.",
+        "sourceFiles": [
+          "Teams/rooms/rooms-release-note.md"
+        ]
+      },
+      {
+        "category": "Feature update",
+        "title": "Add-on licensing",
+        "summary": "The documentation now states that organizations must have a base license from the advanced event features category to purchase attendee packs.",
+        "sourceFiles": [
+          "Teams/teams-add-on-licensing/attendee-capacity-pack.md"
         ]
       }
     ],
@@ -471,6 +566,16 @@
         "category": "Doc update",
         "headline": "Teams devices",
         "detail": "The page adds Biamp and eight Logitech device entries with firmware requirements, included application versions, and a December 17, 2026 release date. The certified hardware table now includes TAP Scheduler (VR0028), DockFlex (VR0035), and TAP Scheduler 2 (VR0054), with their listed software versions and December 16, 2026 date. The documentation now lists MP66 W and CP965 E2 with their Teams client, Intune, Authenticator, Admin Agent, MDEP, and firmware versions, dated December 15, 2026."
+      },
+      {
+        "category": "Doc update",
+        "headline": "Teams Rooms",
+        "detail": "The December 2026 release entry documents security and reliability fixes introduced in this update."
+      },
+      {
+        "category": "Feature update",
+        "headline": "Add-on licensing",
+        "detail": "The documentation now states that organizations must have a base license from the advanced event features category to purchase attendee packs."
       }
     ],
     "generatedBy": "fallback"

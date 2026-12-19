@@ -1313,6 +1313,40 @@
         "outputTokens": 4631,
         "costUsd": 0.006166
       }
+    },
+    "2026-12-19": {
+      "headline": "Teams hardware listings add December Rooms version and Cisco Navigator certification details",
+      "overview": "Microsoft’s Teams hardware references now record Teams Rooms version 1449/1.0.96.2026347503 for December 2026, expand Android certified-device entries with Neat and Cisco software metadata, and list Room Scheduling Panel QSP 11 and Cisco Navigator with certification details.",
+      "adminImpact": "Administrators can use the Rooms entry for release tracking, the Android table to verify device models and software versions, and the panels table when evaluating certified hardware options. The supplied updates do not state a required configuration or rollout action.",
+      "keyChanges": [
+        {
+          "title": "December Teams Rooms release entry",
+          "detail": "The Rooms Release Note now documents version 1449/1.0.96.2026347503 for December 2026. Administrators can use the entry to track the documented Teams Rooms release version; no action is stated.",
+          "product": "Teams Rooms",
+          "sourceId": "doc-2026-12-19-rooms-release-note-03"
+        },
+        {
+          "title": "Android certified-hardware table expands software metadata",
+          "detail": "The table now lists multiple Neat and Cisco devices with their AOSP firmware, Teams client, Intune, Authenticator, Admin Agent, and MDEP versions. Cisco entries also include certification dates and DOD labels, supporting deployment verification.",
+          "product": "Devices",
+          "sourceId": "doc-2026-12-19-certified-hardware-android-01"
+        },
+        {
+          "title": "Teams panels table lists QSP 11 and Cisco Navigator",
+          "detail": "Room Scheduling Panel QSP 11 and Cisco Navigator are now listed with software versions and a certification date of December 18, 2026. Cisco Navigator is marked for GCCH, giving administrators another documented hardware option to review.",
+          "product": "Devices",
+          "sourceId": "doc-2026-12-19-teams-panels-certified-hardware-02"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-19T02:28:19.756Z",
+      "usage": {
+        "inputTokens": 1260,
+        "outputTokens": 1426,
+        "costUsd": 0.001963
+      }
     }
   },
   "weeks": {
@@ -1593,49 +1627,49 @@
       }
     },
     "2026-12-14": {
-      "headline": "Teams device management moves from TAC before January 2027 deprecation deadline",
-      "overview": "Device administration is the week’s main operational story: Teams admin center management is moving to the Teams Rooms Pro Management portal, while TAC device-state rules and health alerts are scheduled to retire by January 2027. Other material product changes affect call privacy and security—PSTN Copilot consent and AI voice-phishing detection—and external collaboration, with mixed MTO group-chat messaging reaching desktop and web. Most remaining activity is documentation or release-note maintenance, although Teams Rooms guidance adds concrete deployment and account prerequisites.",
-      "adminImpact": "Prioritize the move to the Teams Rooms Pro Management portal and recreate health alerts and integrations before the January 2027 retirement; existing TAC configurations will not migrate. Account for the new PSTN consent and mute behavior, and evaluate whether to enable the admin-controlled Voice Phishing Detection capability. MTO messaging requires user communication rather than tenant configuration. For new Teams Rooms resource accounts, the updated guidance states that the UPN must match the SMTP email address.",
+      "headline": "Teams device health alerts shift to Pro Management before January 2027 retirement",
+      "overview": "The week’s clearest administrator deadline is the retirement of Teams admin center device state rules and health alerts by January 2027. Monitoring is moving to the Teams Rooms Pro Management portal, and existing TAC configurations and alerts will not migrate. Other meaningful changes affect collaboration and calling behavior: mixed MTO group chats are gaining desktop and web messaging, PSTN participants will receive an explicit Copilot consent prompt, and Voice Phishing Detection is scheduled for public preview and general availability. Most remaining updates were documentation maintenance and release-note edits, with a notable Teams Rooms resource-account setup clarification.",
+      "adminImpact": "Prioritize rebuilding device-state rules, health alerts, and integrations in the Teams Rooms Pro Management portal before the January 2027 retirement because TAC configurations will not migrate. Prepare support and privacy communications for the new PSTN consent-and-muting flow. Security administrators will control whether Voice Phishing Detection is enabled as it rolls out. For new Teams Rooms resource accounts, verify that the UPN matches the SMTP address. No administrator action is required for the MTO messaging rollout, but users should be informed.",
       "keyChanges": [
         {
-          "title": "Teams device management is moving from TAC to the Pro Management portal",
-          "detail": "Teams admin center device management is being deprecated by January 2027 in favor of the Teams Rooms Pro Management portal. Administrators must complete the migration steps, update devices, and ensure PMP connectivity to retain full management capabilities and avoid disruption.",
-          "product": "Teams device management",
-          "sourceId": "MC1448373"
-        },
-        {
-          "title": "TAC device-state rules and health alerts will retire without migration",
-          "detail": "Device state rules and health alerts in the Teams admin center will retire by January 2027. Administrators must reconfigure alerts and integrations in the Teams Rooms Pro Management portal because existing TAC configurations and alerts will not migrate; the end-user experience is unchanged.",
-          "product": "Teams device health monitoring",
+          "title": "Teams admin center health rules and alerts require a Pro Management cutover",
+          "detail": "Teams admin center device state rules and health alerts will retire by January 2027 as monitoring moves to the Teams Rooms Pro Management portal. Existing TAC configurations and alerts will not migrate, so administrators must reconfigure alerts and integrations in the new portal.",
+          "product": "Teams admin center and Teams Rooms Pro Management",
           "sourceId": "MC1469551"
         },
         {
-          "title": "PSTN participants will receive explicit consent prompts for Copilot",
-          "detail": "Beginning in mid-January 2027, a single prompt will combine consent for recording, transcription, and Copilot in meetings and 1:1 calls involving PSTN participants. Participants press 1 to consent or 2 to decline, and remain muted until they consent.",
-          "product": "Teams Copilot",
+          "title": "PSTN Copilot consent adds a recording, transcription, and AI gate",
+          "detail": "Starting in mid-January 2027, Explicit Consent for Copilot will cover PSTN participants in Teams meetings and 1:1 calls. A single prompt combines consent for recording, transcription, and Copilot; participants press 1 to consent or 2 to decline, and those who decline remain muted.",
+          "product": "Teams meetings and 1:1 calls with Copilot",
           "sourceId": "MC1593027"
         },
         {
-          "title": "Voice Phishing Detection adds admin-enabled warnings for external calls",
-          "detail": "AI-based Voice Phishing Detection will enter public preview in January 2027 and general availability in February 2027 for external one-to-one VoIP calls. When enabled by administrators, it scans call transcripts for social-engineering attempts and gives users visual and audio warnings.",
-          "product": "Teams Voice Phishing Detection",
+          "title": "Mixed MTO group chats expand to desktop and web",
+          "detail": "Messaging will roll out in mixed multi-tenant organization group chats on Teams desktop and the web from December 2026 through February 2027, aligning with mobile behavior. Chats containing only MTO users will remain blocked, and Microsoft says no administrator action is required.",
+          "product": "Teams multi-tenant organization group chats",
+          "sourceId": "MC1583201"
+        },
+        {
+          "title": "Voice Phishing Detection targets social engineering in external VoIP calls",
+          "detail": "AI-based Voice Phishing Detection for external one-to-one VoIP calls is scheduled for public preview in January 2027 and general availability in February 2027. When enabled by administrators, it scans call transcripts for social-engineering attempts and warns users with visual and audio alerts.",
+          "product": "Teams external calling and security",
           "sourceId": "MC1584670"
         },
         {
-          "title": "Mixed MTO group chats gain desktop and web messaging",
-          "detail": "Messaging in mixed multi-tenant organization group chats will roll out across desktop and web from December 2026 through February 2027, aligning with mobile behavior. Chats containing only MTO users will remain blocked, and Microsoft specifies no administrator action beyond informing users.",
-          "product": "Teams MTO group chats",
-          "sourceId": "MC1583201"
+          "title": "Teams Rooms guidance states a UPN-to-SMTP account prerequisite",
+          "detail": "The updated Teams Rooms and panels resource-account guidance explicitly states that a resource account’s user principal name must match its SMTP email address. It also adds guided creation steps, booking-option details, and completion checks.",
+          "product": "Teams Rooms and Teams panels",
+          "sourceId": "doc-2026-12-15-how-to-create-and-configure-resource-accounts-for-teams-rooms-and-panels-microsoft-teams-63"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-18T08:28:15.645Z",
+      "generatedAt": "2026-12-19T02:28:19.756Z",
       "usage": {
         "inputTokens": 10290,
-        "outputTokens": 6272,
-        "costUsd": 0.009584
+        "outputTokens": 6417,
+        "costUsd": 0.009758
       }
     }
   },
@@ -1687,65 +1721,59 @@
       }
     },
     "2026-12": {
-      "headline": "Teams device management moves to Pro portal as TAC health alerts retire",
-      "overview": "The main administrator work is a Teams admin center transition: device-state rules and health alerts move to the Teams Rooms Pro Management portal, with TAC configurations retiring by January 2027 and not migrating automatically. Teams is also replacing the single Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI, while an eCDN runner-key deadline and a new external-chat file-sharing default create concrete security and governance tasks. PSTN participants will receive a combined consent prompt for recording, transcription, and Copilot. The month also carried substantial documentation maintenance involving metadata, titles, formatting, and links; the substantive security guidance update states that weaponizable-file protection is enabled by default and explains how custom blocked-extension lists affect Microsoft’s default list.",
-      "adminImpact": "Prioritize the TAC-to-Teams Rooms Pro Management migration: recreate alerts and integrations, complete migration steps, update devices, and verify portal connectivity because existing TAC alert configurations will not migrate. Inventory automation that references the Copilot meeting policy and update it for MeetingAI and TranscriptionWithMeetingAI. Generate and configure tenant-specific Microsoft eCDN runner keys by January 18, 2027. Review whether default external-chat attachments fit organizational policy and disable Attach file and drag-and-drop through Teams PowerShell if needed. For PSTN calls, account for the combined consent prompt: participants press 1 to consent or 2 to decline and remain muted until they consent.",
+      "headline": "Teams admins face January device-monitoring retirement, eCDN key enforcement, and MeetingAI policy changes",
+      "overview": "December’s highest-impact Teams changes set up January work: Teams admin center device-state rules and health alerts retire by January 2027; legacy Microsoft eCDN Silent Test runners need tenant-specific keys by January 18; and the Copilot meeting policy is replaced by MeetingAI and TranscriptionWithMeetingAI. External-chat attachments become enabled by default, while AI voice-phishing detection and external-bot reports begin rolling out in January. Much of the remaining Learn activity was metadata or formatting maintenance, but weaponizable file-protection guidance now says protection is enabled by default and custom extension lists stop automatic updates to Microsoft’s default list.",
+      "adminImpact": "Rebuild device-state rules, health alerts, and integrations in the Teams Rooms Pro Management portal before the January retirement because existing Teams admin center configurations will not migrate. Generate and configure eCDN runner keys before January 18. Inventory scripts and policy references to the Copilot meeting policy and update them for the two new controls. Assess whether external-chat attachments fit organizational policy and disable them through Teams PowerShell if needed; separately evaluate whether to enable voice-phishing detection.",
       "keyChanges": [
         {
-          "title": "TAC device-state rules and health alerts move to Teams Rooms Pro Management",
-          "detail": "By January 2027, these Teams admin center capabilities retire as device health monitoring moves to the Teams Rooms Pro Management portal. Existing TAC configurations and alerts will not migrate, so alerts and integrations must be reconfigured in the new portal; the end-user experience remains unchanged.",
+          "title": "Teams admin center device-state rules and health alerts retire by January 2027",
+          "detail": "Device health monitoring is moving to the Teams Rooms Pro Management portal. Existing Teams admin center configurations and alerts will not migrate, so administrators must reconfigure alerts and integrations there; the end-user experience remains unchanged.",
           "product": "Teams",
           "sourceId": "MC1469551"
         },
         {
-          "title": "Meeting AI controls replace the single Copilot meeting policy",
-          "detail": "Starting in January 2027, Microsoft will replace the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI. Existing settings will be automatically mapped, but administrators should update scripts and policy references; Microsoft says the change does not alter data processing.",
-          "product": "Teams",
-          "sourceId": "MC1532253"
-        },
-        {
-          "title": "Legacy Microsoft eCDN Silent Test runners require runner keys",
-          "detail": "Script-based and Direct Runner deployments on Windows and Mac must use tenant-specific runner keys by January 18, 2027. Administrators should generate and configure the keys through the Microsoft eCDN admin portal before enforcement.",
+          "title": "eCDN requires tenant-specific runner keys by January 18, 2027",
+          "detail": "Legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys, including script-based and Direct Runner deployments on Windows and Mac. Administrators should generate and configure the keys in the Microsoft eCDN admin portal before enforcement.",
           "product": "Teams",
           "sourceId": "MC1575961"
         },
         {
-          "title": "External-chat file attachments turn on by default",
-          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Existing OneDrive and SharePoint sharing policies still apply; administrators can disable the capability through Teams PowerShell. Files remain in the sender’s OneDrive, with permissions assigned to chat participants.",
+          "title": "Teams replaces the Copilot meeting policy with two AI controls",
+          "detail": "The January rollout introduces MeetingAI and TranscriptionWithMeetingAI in place of the Copilot meeting policy. Existing settings will be automatically mapped, but administrators should update scripts and inform affected teams about the new policy model.",
+          "product": "Teams",
+          "sourceId": "MC1532253"
+        },
+        {
+          "title": "External-chat file attachments become enabled by default in January",
+          "detail": "Attach file and drag-and-drop will be enabled by default for external chats. Existing OneDrive and SharePoint sharing policies still apply; files are stored in the sender’s OneDrive with permissions assigned to chat participants. Administrators can disable the experience through Teams PowerShell.",
           "product": "Teams",
           "sourceId": "MC1479514"
         },
         {
-          "title": "PSTN Copilot calls add a combined consent gate",
-          "detail": "From mid-January 2027, PSTN participants in Teams meetings and 1:1 calls will receive one prompt covering recording, transcription, and Copilot consent. Pressing 1 grants consent, pressing 2 declines, and participants remain muted until they consent.",
+          "title": "Teams adds admin-enabled AI voice-phishing detection for external calls",
+          "detail": "Public preview begins in January 2027 and general availability follows in February for external one-to-one VoIP calls. When enabled by administrators, the capability scans call transcripts for social-engineering attempts and warns users with visual and audio alerts.",
           "product": "Teams",
-          "sourceId": "MC1593027"
+          "sourceId": "MC1584670"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-18T08:28:15.645Z",
+      "generatedAt": "2026-12-19T02:28:19.756Z",
       "usage": {
-        "inputTokens": 6355,
-        "outputTokens": 11902,
-        "costUsd": 0.015553
+        "inputTokens": 6379,
+        "outputTokens": 7044,
+        "costUsd": 0.009729
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-18T08:28:15.645Z",
+  "generatedAt": "2026-12-19T02:28:19.756Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
   },
   "usageByDay": {
-    "2026-11-13": {
-      "inputTokens": 15865,
-      "outputTokens": 18427,
-      "requests": 3,
-      "costUsd": 0.025285
-    },
     "2026-11-14": {
       "inputTokens": 15694,
       "outputTokens": 12008,
@@ -1913,18 +1941,24 @@
       "outputTokens": 35310,
       "requests": 6,
       "costUsd": 0.050185
+    },
+    "2026-12-19": {
+      "inputTokens": 28219,
+      "outputTokens": 26887,
+      "requests": 4,
+      "costUsd": 0.037908
     }
   },
   "lastRun": {
-    "inputTokens": 19688,
-    "outputTokens": 22805,
-    "requests": 3,
-    "costUsd": 0.031304
+    "inputTokens": 28219,
+    "outputTokens": 26887,
+    "requests": 4,
+    "costUsd": 0.037908
   },
   "totalUsage": {
-    "inputTokens": 751770,
-    "outputTokens": 736974,
-    "requests": 166,
-    "costUsd": 1.034723
+    "inputTokens": 779989,
+    "outputTokens": 763861,
+    "requests": 170,
+    "costUsd": 1.072631
   }
 }

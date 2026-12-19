@@ -1,0 +1,127 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Teams/devices/certified-hardware-android.md",
+      "status": "modified",
+      "additions": 40,
+      "deletions": 0,
+      "changes": 40,
+      "patch": "diff --git a/Teams/devices/certified-hardware-android.md b/Teams/devices/certified-hardware-android.md\nindex 4d3a3bf..58262ff 100644\n--- a/Teams/devices/certified-hardware-android.md\n+++ b/Teams/devices/certified-hardware-android.md\n@@ -843,6 +843,16 @@ Devices must be updated to newer application releases (when available) to remain\n \r\n | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |\r\n | --- | --- | --- | --- | --- |\r\n+| Neat Pad touch console (nf19a1) | `NFA2.20261012.1320 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026344105` Microsoft Intune: `26.06.4` Authenticator: `6.2610.6918` Admin Agent: `1.0.0.202610190119.product (901)` | December 17, 2026 |\r\n+| Neat Bar (nf19b1) | `NFB1.20261012.1024 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026344105` Microsoft Intune: `26.06.4` Authenticator: `6.2610.6918` Admin Agent: `1.0.0.202610190119.product (901)` | December 17, 2026 |\r\n+| Neat Board (nf20c1) | `NFC1.20261012.1024 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026344105` Microsoft Intune: `26.06.4` Authenticator: `6.2610.6918` Admin Agent: `1.0.0.202610190119.product (901)` | December 17, 2026 |\r\n+| Neat Bar Pro (nf21d1) | `NFD2.20261012.1332 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026344105` Microsoft Intune: `26.06.4` Authenticator: `6.2610.6918` Admin Agent: `1.0.0.202610190119.product (901)` | December 17, 2026 |\r\n+| Neat Bar Gen2 (nf22e1) | `NFE2.20261012.1332 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026344105` Microsoft Intune: `26.06.4` Authenticator: `6.2610.6918` Admin Agent: `1.0.0.202610190119.product (901)` | December 17, 2026 |\r\n+| Neat Board 50 (nf22h1) | `NFH2.20261012.1332 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026344105` Microsoft Intune: `26.06.4` Authenticator: `6.2610.6918` Admin Agent: `1.0.0.202610190119.product (901)` | December 17, 2026 |\r\n+| Neat Pad Pro touch console (nf25j1) | `NFJ2.20261012.1530 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026344105` Microsoft Intune: `26.06.4` Authenticator: `6.2610.6918` Admin Agent: `1.0.0.202610190119.product (901)` | December 17, 2026 |\r\n+| Neat Board Pro 65 (nf23k1) | `NFK2.20261012.1332 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026344105` Microsoft Intune: `26.06.4` Authenticator: `6.2610.6918` Admin Agent: `1.0.0.202610190119.product (901)` | December 17, 2026 |\r\n+| Neat Pad Gen2 touch console (nf25a5) | `NFA5.20261012.1524 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026344105` Microsoft Intune: `26.06.4` Authenticator: `6.2610.6918` Admin Agent: `1.0.0.202610190119.product (901)` | December 17, 2026 |\r\n+| Neat Board 32 (nf25m1) | `NFM2.20261012.1534 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026344105` Microsoft Intune: `26.06.4` Authenticator: `6.2610.6918` Admin Agent: `1.0.0.202610190119.product (901)` | December 17, 2026 |\r\n | Neat Pad touch console (nf19a1) | `NFA2.20260810.1326 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026264504` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | November 03, 2026 |\r\n | Neat Bar (nf19b1) | `NFB1.20260810.1026 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026264504` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | November 03, 2026 |\r\n | Neat Board (nf20c1) | `NFC1.20260810.1026 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026264504` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | November 03, 2026 |\r\n@@ -1273,6 +1283,36 @@ Devices must be updated to newer application releases (when available) to remain\n \r\n | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date | Cloud |\r\n | --- | --- | --- | --- | --- | --- |\r\n+| Cisco Desk Pro G2 | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074  ` | December 18, 2026 | DOD |\r\n+| Cisco Room Kit Pro G2 | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074  ` | December 18, 2026 | DOD |\r\n+| Cisco Board Pro G3 55 | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074  ` | December 18, 2026 | DOD |\r\n+| Cisco Board Pro G3 75 | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074  ` | December 18, 2026 | DOD |\r\n+| Cisco Board Pro 55 | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 18, 2026 | DOD |\r\n+| Cisco Board Pro 75 | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 18, 2026 | DOD |\r\n+| Cisco Room Bar | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 18, 2026 | DOD |\r\n+| Cisco Room Kit Pro | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 18, 2026 | DOD |\r\n+| Cisco Desk Pro | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 18, 2026 | DOD |\r\n+| Cisco Room Bar Pro | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 18, 2026 | DOD |\r\n+| Cisco Room Kit EQ | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 18, 2026 | DOD |\r\n+| Cisco Navigator | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 18, 2026 | DOD |\r\n+| Cisco Room Kit EQX | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 18, 2026 | DOD |\r\n+| Cisco Board Pro G2 55 | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 18, 2026 | DOD |\r\n+| Cisco Board Pro G2 75 | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 18, 2026 | DOD |\r\n+| Cisco Desk Pro G2 | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074  ` | December 17, 2026 | GCCH |\r\n+| Cisco Room Kit Pro G2 | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074  ` | December 17, 2026 | GCCH |\r\n+| Cisco Board Pro G3 55 | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074  ` | December 17, 2026 | GCCH |\r\n+| Cisco Board Pro G3 75 | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074 ` | December 17, 2026 | GCCH |\r\n+| Cisco Board Pro 55 | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 16, 2026 | GCCH |\r\n+| Cisco Board Pro 75 | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 16, 2026 | GCCH |\r\n+| Cisco Room Bar | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 16, 2026 | GCCH |\r\n+| Cisco Room Kit Pro | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 16, 2026 | GCCH |\r\n+| Cisco Desk Pro | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 16, 2026 | GCCH |\r\n+| Cisco Room Bar Pro | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 16, 2026 | GCCH |\r\n+| Cisco Room Kit EQ | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 16, 2026 | GCCH |\r\n+| Cisco Navigator | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 16, 2026 | GCCH |\r\n+| Cisco Room Kit EQX | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 16, 2026 | GCCH |\r\n+| Cisco Board Pro G2 55 | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 16, 2026 | GCCH |\r\n+| Cisco Board Pro G2 75 | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 16, 2026 | GCCH |\r\n | Cisco Desk Pro G2 | `ce 26.7.1.12 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026087210 ` Microsoft Intune: `25.02.1` Authenticator: `6.2601.0189` Admin Agent: `1.0.0.202604060507.product (820)` MDEP: `VPA1.250815.074 ` | October 22, 2026 | DoD |\r\n | Cisco Room Kit Pro G2 | `ce 26.7.1.12  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026087210 ` Microsoft Intune: `25.02.1` Authenticator: `6.2601.0189` Admin Agent: `1.0.0.202604060507.product (820)` MDEP: `VPA1.250815.074 ` | October 22, 2026 | DoD |\r\n | Cisco Desk Pro G2 | `ce 26.7.1.12  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026087210 ` Microsoft Intune: `25.02.1` Authenticator: `6.2601.0189` Admin Agent: `1.0.0.202604060507.product (820)` | September 10, 2026 | GCCH |\r\n",
+      "baseCommitSha": "6ced640ab6fdc6b4cc4f06064d1125fc06c570b4",
+      "commitSha": "521c2ea78772eb7fe5f0aac8816ec5138ed997de",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-18 22:35:21 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/devices/certified-hardware-android.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/devices/certified-hardware-android",
+      "eventId": "teams-docs:521c2ea78772eb7fe5f0aac8816ec5138ed997de:modified:Teams/devices/certified-hardware-android.md",
+      "firstSeenAt": "2026-12-19T02:28:10.006Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Certified Android hardware list adds Neat and Cisco devices",
+        "summary": "The table now lists multiple Neat and Cisco devices with their AOSP firmware, Teams client, Intune, Authenticator, Admin Agent, and MDEP versions, plus certification dates and DOD labels on the Cisco entries.",
+        "adminImpact": "Administrators can use the updated entries to verify device models and software versions when reviewing deployments.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/devices/teams-panels-certified-hardware.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "patch": "diff --git a/Teams/devices/teams-panels-certified-hardware.md b/Teams/devices/teams-panels-certified-hardware.md\nindex 7028a43..6210b41 100644\n--- a/Teams/devices/teams-panels-certified-hardware.md\n+++ b/Teams/devices/teams-panels-certified-hardware.md\n@@ -272,6 +272,7 @@ Devices must be updated to newer application releases (when available) to remain\n | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |\r\n | --- | --- | --- | --- | --- |\r\n | Room Scheduling Panel QSP 11 | `AVP201.00.20260611.1043 (AOSP)` | `N/A` | Teams client: `1449/1.0.97.2026164101` Microsoft Intune: `25.02.1` Authenticator: `6.2601.0189` Admin Agent: `1.0.0.202604060507.product (820)` | July 27, 2026 |\r\n+| Room Scheduling Panel QSP 11 | `AVP201.00.20261110.2249 (AOSP)` | `N/A` | Teams client: `1449/1.0.97.2026369007` Microsoft Intune: `26.6.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202610190119.product (901)` MDEP: `VPA0.250418.193` | December 18, 2026 |\r\n \r\n **Yealink**\r\n \r\n@@ -315,6 +316,7 @@ Devices must be updated to newer application releases (when available) to remain\n \r\n | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date | Cloud |\r\n | --- | --- | --- | --- | --- | --- |\r\n+| Cisco Navigator | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.97.2026286706 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 18, 2026 | GCCH |\r\n | Cisco Navigator | `ce 26.7.1.12  (AOSP)` | N/A | Teams client: `1449/1.0.97.2025385601` Microsoft Intune: `25.02.1` Authenticator: `6.2601.0189` Admin Agent: `1.0.0.202604060507.product (820)` | July 29, 2026 | GCCH |\r\n | Cisco Room Navigator | `ce26.4.1.4 (AOSP)` | N/A | Teams client: `1449/1.0.97.2025364207` Microsoft Intune: `25.02.1` Authenticator: `6.2512.8111` Admin Agent: `1.0.0.202511230136.product (803)` | April 07, 2026 | GCCH |\r\n | Cisco Room Navigator | `ce26.0.1.2 (AOSP) ` | N/A | Teams client: `1449/1.0.97.2025120101` Microsoft Intune: `25.02.1` Authenticator: `6.2503.2060` Admin Agent: `1.0.0.202505080136.product (784)` | January 8, 2026 | GCCH |\r\n",
+      "baseCommitSha": "6ced640ab6fdc6b4cc4f06064d1125fc06c570b4",
+      "commitSha": "521c2ea78772eb7fe5f0aac8816ec5138ed997de",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-18 22:35:21 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/devices/teams-panels-certified-hardware.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/devices/teams-panels-certified-hardware",
+      "eventId": "teams-docs:521c2ea78772eb7fe5f0aac8816ec5138ed997de:modified:Teams/devices/teams-panels-certified-hardware.md",
+      "firstSeenAt": "2026-12-19T02:28:10.018Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Two devices added to the certified Teams panels list",
+        "summary": "The documentation now lists Room Scheduling Panel QSP 11 and Cisco Navigator, including their software versions and a certification date of December 18, 2026. Cisco Navigator is marked for GCCH.",
+        "adminImpact": "Administrators evaluating Teams panels can now consider these newly documented certified hardware options and their listed software versions.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/rooms/rooms-release-note.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "patch": "diff --git a/Teams/rooms/rooms-release-note.md b/Teams/rooms/rooms-release-note.md\nindex 8ab905d..bffba40 100644\n--- a/Teams/rooms/rooms-release-note.md\n+++ b/Teams/rooms/rooms-release-note.md\n@@ -885,6 +885,7 @@ Introduced in this update:\n \r\n | Release | Release date |\r\n | --- | --- |\r\n+| 1449/1.0.96.2026347503 | december 2026 |\r\n | 1449/1.0.96.2026344105 | November 2026 |\r\n | 1449/1.0.96.2026264504 | October 2026 |\r\n | 1449/1.0.96.2026261804 | September 2026 |\r\n",
+      "baseCommitSha": "6ced640ab6fdc6b4cc4f06064d1125fc06c570b4",
+      "commitSha": "521c2ea78772eb7fe5f0aac8816ec5138ed997de",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-18 22:35:21 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/rooms/rooms-release-note.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note",
+      "eventId": "teams-docs:521c2ea78772eb7fe5f0aac8816ec5138ed997de:modified:Teams/rooms/rooms-release-note.md",
+      "firstSeenAt": "2026-12-19T02:28:10.193Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Added a Teams Rooms release-note entry",
+        "summary": "The documentation now lists Teams Rooms version 1449/1.0.96.2026347503 for December 2026.",
+        "adminImpact": "Administrators can use the entry to track the documented Teams Rooms release version; no action is stated.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 3,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 3 updated, and 0 removed Microsoft Teams documentation files across 2 documentation areas.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Teams devices",
+        "summary": "The table now lists multiple Neat and Cisco devices with their AOSP firmware, Teams client, Intune, Authenticator, Admin Agent, and MDEP versions, plus certification dates and DOD labels on the Cisco entries. The documentation now lists Room Scheduling Panel QSP 11 and Cisco Navigator, including their software versions and a certification date of December 18, 2026. Cisco Navigator is marked for GCCH.",
+        "sourceFiles": [
+          "Teams/devices/certified-hardware-android.md",
+          "Teams/devices/teams-panels-certified-hardware.md"
+        ]
+      },
+      {
+        "category": "Doc update",
+        "title": "Teams Rooms",
+        "summary": "The documentation now lists Teams Rooms version 1449/1.0.96.2026347503 for December 2026.",
+        "sourceFiles": [
+          "Teams/rooms/rooms-release-note.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Teams devices",
+        "detail": "The table now lists multiple Neat and Cisco devices with their AOSP firmware, Teams client, Intune, Authenticator, Admin Agent, and MDEP versions, plus certification dates and DOD labels on the Cisco entries. The documentation now lists Room Scheduling Panel QSP 11 and Cisco Navigator, including their software versions and a certification date of December 18, 2026. Cisco Navigator is marked for GCCH."
+      },
+      {
+        "category": "Doc update",
+        "headline": "Teams Rooms",
+        "detail": "The documentation now lists Teams Rooms version 1449/1.0.96.2026347503 for December 2026."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}

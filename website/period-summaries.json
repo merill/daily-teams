@@ -1347,6 +1347,28 @@
         "outputTokens": 1426,
         "costUsd": 0.001963
       }
+    },
+    "2026-12-21": {
+      "headline": "Teams Facilitator follow-up mode will enable natural meeting-chat conversations for Copilot users",
+      "overview": "Microsoft says Facilitator follow-up mode will let users chat naturally in meeting chats without repeatedly tagging it. Worldwide rollout is scheduled to begin in April 2027 for Copilot-licensed users.",
+      "adminImpact": "No administrator action is required, and the notice identifies no compliance issues.",
+      "keyChanges": [
+        {
+          "title": "Facilitator reduces repeated tagging in meeting chats",
+          "detail": "The new follow-up mode is intended to improve conversation flow by allowing users to interact naturally in meeting chats without repeatedly tagging Facilitator. Microsoft plans worldwide rollout from April 2027 for Copilot-licensed users.",
+          "product": "Teams",
+          "sourceId": "MC1574663"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-21T14:26:54.733Z",
+      "usage": {
+        "inputTokens": 1011,
+        "outputTokens": 677,
+        "costUsd": 0.001015
+      }
     }
   },
   "weeks": {
@@ -1671,6 +1693,28 @@
         "outputTokens": 6417,
         "costUsd": 0.009758
       }
+    },
+    "2026-12-21": {
+      "headline": "Microsoft Teams will add Facilitator follow-up mode for Copilot-licensed users",
+      "overview": "Microsoft Teams is slated to roll out Facilitator follow-up mode worldwide from April 2027. The capability lets users chat naturally in meeting chats without repeatedly tagging Facilitator, improving conversation flow for users with a Copilot license.",
+      "adminImpact": "No administrator action is required. The capability is intended for Copilot-licensed users, with worldwide rollout beginning in April 2027.",
+      "keyChanges": [
+        {
+          "title": "Facilitator follow-up mode is coming to meeting chats",
+          "detail": "Microsoft Teams will let Copilot-licensed users continue conversations with Facilitator in meeting chats without repeatedly tagging it. The worldwide rollout is scheduled to begin in April 2027.",
+          "product": "Teams",
+          "sourceId": "MC1574663"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-21T14:26:54.733Z",
+      "usage": {
+        "inputTokens": 820,
+        "outputTokens": 408,
+        "costUsd": 0.000654
+      }
     }
   },
   "months": {
@@ -1721,65 +1765,59 @@
       }
     },
     "2026-12": {
-      "headline": "Teams admins face January device-monitoring retirement, eCDN key enforcement, and MeetingAI policy changes",
-      "overview": "December’s highest-impact Teams changes set up January work: Teams admin center device-state rules and health alerts retire by January 2027; legacy Microsoft eCDN Silent Test runners need tenant-specific keys by January 18; and the Copilot meeting policy is replaced by MeetingAI and TranscriptionWithMeetingAI. External-chat attachments become enabled by default, while AI voice-phishing detection and external-bot reports begin rolling out in January. Much of the remaining Learn activity was metadata or formatting maintenance, but weaponizable file-protection guidance now says protection is enabled by default and custom extension lists stop automatic updates to Microsoft’s default list.",
-      "adminImpact": "Rebuild device-state rules, health alerts, and integrations in the Teams Rooms Pro Management portal before the January retirement because existing Teams admin center configurations will not migrate. Generate and configure eCDN runner keys before January 18. Inventory scripts and policy references to the Copilot meeting policy and update them for the two new controls. Assess whether external-chat attachments fit organizational policy and disable them through Teams PowerShell if needed; separately evaluate whether to enable voice-phishing detection.",
+      "headline": "Teams device monitoring moves to Teams Rooms Pro Management before January 2027 retirement",
+      "overview": "December’s consequential Teams changes are a device-management retirement, an eCDN security deadline, and a meeting-policy split. Teams admin center device-state rules and health alerts move to the Teams Rooms Pro Management portal by January 2027; legacy Microsoft eCDN Silent Test runners need tenant-specific runner keys by January 18; and the Copilot meeting policy becomes MeetingAI plus TranscriptionWithMeetingAI in January. External-chat attachments also become enabled by default, while PSTN participants receive an explicit Copilot consent prompt and remain muted until they respond. The supplied documentation sample was otherwise mostly metadata, formatting, and link maintenance; the meaningful exception is explicit guidance that weaponizable file protection is enabled by default and that custom blocked-extension lists stop automatic updates from Microsoft’s default list.",
+      "adminImpact": "Rebuild device-state rules, health alerts, and integrations in the Teams Rooms Pro Management portal before the January 2027 retirement because existing Teams admin center configurations and alerts will not migrate. Generate and configure eCDN runner keys for affected legacy Silent Test deployments by January 18, 2027. Update scripts and policy references for MeetingAI and TranscriptionWithMeetingAI; existing settings will be automatically mapped. Review external-chat sharing requirements and disable Attach file and drag-and-drop through Teams PowerShell if needed. Account for the new PSTN consent-and-muting flow in meeting operations. For weaponizable file protection, check whether any custom extension list is intentional, since it prevents automatic updates to Microsoft’s default list.",
       "keyChanges": [
         {
-          "title": "Teams admin center device-state rules and health alerts retire by January 2027",
-          "detail": "Device health monitoring is moving to the Teams Rooms Pro Management portal. Existing Teams admin center configurations and alerts will not migrate, so administrators must reconfigure alerts and integrations there; the end-user experience remains unchanged.",
-          "product": "Teams",
+          "title": "Teams admin center device-state rules and health alerts retire in January 2027",
+          "detail": "Teams admin center device-state rules and health alerts will retire by January 2027 as device-health monitoring moves to the Teams Rooms Pro Management portal. Existing TAC configurations and alerts will not migrate, so administrators must reconfigure alerts and integrations in the new portal; the end-user experience remains unchanged.",
+          "product": "Teams device management",
           "sourceId": "MC1469551"
         },
         {
-          "title": "eCDN requires tenant-specific runner keys by January 18, 2027",
-          "detail": "Legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys, including script-based and Direct Runner deployments on Windows and Mac. Administrators should generate and configure the keys in the Microsoft eCDN admin portal before enforcement.",
-          "product": "Teams",
+          "title": "Microsoft eCDN runner keys become mandatory on January 18, 2027",
+          "detail": "Legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys by January 18, 2027. The requirement covers script-based and Direct Runner deployments on Windows and Mac; administrators should generate and configure the keys in the Microsoft eCDN admin portal.",
+          "product": "Microsoft eCDN",
           "sourceId": "MC1575961"
         },
         {
-          "title": "Teams replaces the Copilot meeting policy with two AI controls",
-          "detail": "The January rollout introduces MeetingAI and TranscriptionWithMeetingAI in place of the Copilot meeting policy. Existing settings will be automatically mapped, but administrators should update scripts and inform affected teams about the new policy model.",
-          "product": "Teams",
+          "title": "Teams replaces the Copilot meeting policy with MeetingAI controls",
+          "detail": "Beginning in January 2027, Teams will replace the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI. Existing settings will be automatically mapped, but scripts and policy references need updating. Microsoft says the change does not alter data processing.",
+          "product": "Teams meetings and AI",
           "sourceId": "MC1532253"
         },
         {
-          "title": "External-chat file attachments become enabled by default in January",
-          "detail": "Attach file and drag-and-drop will be enabled by default for external chats. Existing OneDrive and SharePoint sharing policies still apply; files are stored in the sender’s OneDrive with permissions assigned to chat participants. Administrators can disable the experience through Teams PowerShell.",
-          "product": "Teams",
+          "title": "External chats get default Attach file and drag-and-drop sharing",
+          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Existing OneDrive and SharePoint sharing policies continue to apply; files are stored in the sender’s OneDrive and permissions are assigned to chat participants. Administrators can disable the experience through Teams PowerShell.",
+          "product": "Teams external chats",
           "sourceId": "MC1479514"
         },
         {
-          "title": "Teams adds admin-enabled AI voice-phishing detection for external calls",
-          "detail": "Public preview begins in January 2027 and general availability follows in February for external one-to-one VoIP calls. When enabled by administrators, the capability scans call transcripts for social-engineering attempts and warns users with visual and audio alerts.",
-          "product": "Teams",
-          "sourceId": "MC1584670"
+          "title": "PSTN Copilot consent covers recording, transcription, and AI together",
+          "detail": "From mid-January 2027, Explicit Consent for Copilot will extend to PSTN participants in Teams meetings and 1:1 calls. A single prompt covers recording, transcription, and Copilot; participants press 1 to consent or 2 to decline and remain muted until they consent.",
+          "product": "Teams meetings and 1:1 calls",
+          "sourceId": "MC1593027"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-19T02:28:19.756Z",
+      "generatedAt": "2026-12-21T14:26:54.733Z",
       "usage": {
-        "inputTokens": 6379,
-        "outputTokens": 7044,
-        "costUsd": 0.009729
+        "inputTokens": 6478,
+        "outputTokens": 7857,
+        "costUsd": 0.010724
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-19T02:28:19.756Z",
+  "generatedAt": "2026-12-21T14:26:54.733Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
   },
   "usageByDay": {
-    "2026-11-14": {
-      "inputTokens": 15694,
-      "outputTokens": 12008,
-      "requests": 3,
-      "costUsd": 0.017548
-    },
     "2026-11-16": {
       "inputTokens": 8167,
       "outputTokens": 4740,
@@ -1947,18 +1985,24 @@
       "outputTokens": 26887,
       "requests": 4,
       "costUsd": 0.037908
+    },
+    "2026-12-21": {
+      "inputTokens": 8309,
+      "outputTokens": 8942,
+      "requests": 3,
+      "costUsd": 0.012392
     }
   },
   "lastRun": {
-    "inputTokens": 28219,
-    "outputTokens": 26887,
-    "requests": 4,
-    "costUsd": 0.037908
+    "inputTokens": 8309,
+    "outputTokens": 8942,
+    "requests": 3,
+    "costUsd": 0.012392
   },
   "totalUsage": {
-    "inputTokens": 779989,
-    "outputTokens": 763861,
-    "requests": 170,
-    "costUsd": 1.072631
+    "inputTokens": 788298,
+    "outputTokens": 772803,
+    "requests": 173,
+    "costUsd": 1.085023
   }
 }

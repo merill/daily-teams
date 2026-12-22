@@ -312,6 +312,32 @@
         "generatedBy": "openai",
         "model": "gpt-5.6-luna"
       }
+    },
+    {
+      "filename": "Teams/aa-cq-report-historical.md",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1,
+      "changes": 4,
+      "patch": "diff --git a/Teams/aa-cq-report-historical.md b/Teams/aa-cq-report-historical.md\nindex 9f5c12d..dcc961f 100644\n--- a/Teams/aa-cq-report-historical.md\n+++ b/Teams/aa-cq-report-historical.md\n@@ -15,7 +15,7 @@ author: CLYVR\n ms.author: colongma\n manager: roykuntz\n ms.reviewer: colongma\n-ms.date: 2026-12-17T00:00:00Z\n+ms.date: 2026-12-21T00:00:00Z\n ms.topic: how-to\n ms.tgt.pltfrm: cloud\n ms.service: msteams\n@@ -506,6 +506,8 @@ No known issues.\n \r\n 4. If the user is not authorized to see agent metrics, the Agent Timeline report is blank and no message is displayed.\r\n \r\n+5. If there are 4900 or more agent call records, a message is displayed about not being authorized and, the agent data is not shown on the report.\r\n+\r\n ### Cloud Call Flow Details\r\n \r\n **Expand to see how to interpret the Cloud Call Flow Details report, for notes and known issues**\r\n",
+      "baseCommitSha": "b4d2bdefe5efa864a56a3a8f556059d31e542360",
+      "commitSha": "26b3b1e02728bae9ce902262297d7d0082027428",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-22 04:35:18 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/aa-cq-report-historical.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-report-historical",
+      "eventId": "teams-docs:26b3b1e02728bae9ce902262297d7d0082027428:modified:Teams/aa-cq-report-historical.md",
+      "firstSeenAt": "2026-12-22T08:29:20.023Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Historical report documents a 4,900-record threshold",
+        "summary": "When an agent call report contains 4,900 or more agent call records, a not-authorized message is displayed and agent data isn't shown.",
+        "adminImpact": "Administrators should expect agent data to be unavailable in reports meeting this threshold.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
     }
   ],
   "deletedFiles": [],
@@ -392,14 +418,14 @@
     }
   ],
   "summary": {
-    "totalCommits": 1,
-    "totalFiles": 12,
+    "totalCommits": 2,
+    "totalFiles": 13,
     "authors": [
       "github-actions[bot]"
     ]
   },
   "englishSummary": {
-    "overview": "Today's report includes 0 new, 12 updated, and 0 removed Microsoft Teams documentation files across 2 documentation areas.",
+    "overview": "Today's report includes 0 new, 13 updated, and 0 removed Microsoft Teams documentation files across 2 documentation areas.",
     "groups": [
       {
         "category": "Feature update",
@@ -416,7 +442,8 @@
           "Teams/aa-cq-setup-teams-phone-agent-ubb.md",
           "Teams/aa-cq-setup-teams-phone-agent.md",
           "Teams/migration-from-teams.md",
-          "Teams/vdi-2.md"
+          "Teams/vdi-2.md",
+          "Teams/aa-cq-report-historical.md"
         ]
       },
       {

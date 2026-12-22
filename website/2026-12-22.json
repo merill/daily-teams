@@ -1,0 +1,445 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Teams/aa-cq-plan-overview.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "patch": "diff --git a/Teams/aa-cq-plan-overview.md b/Teams/aa-cq-plan-overview.md\nindex e869537..25761b4 100644\n--- a/Teams/aa-cq-plan-overview.md\n+++ b/Teams/aa-cq-plan-overview.md\n@@ -91,6 +91,8 @@ Explore how Microsoft Teams Phone Agent brings AI into business calls—answerin\n \r\n ## What's new in Teams Phone Agent (last six months)\r\n \r\n+- December 21, 2026\r\n+    - Teams Phone Agent now supports [83 voices](aa-cq-reference-limits-supported-configurations#teams-phone-agent-voices), including 42 new ones.\r\n - November 16, 2026\r\n     - Dial by name enhanced search context for [multiple users with the same name](aa-cq-setup-teams-phone-agent#multiple-users-with-the-same-name)\r\n - October 21, 2026\r\n",
+      "baseCommitSha": "9f8baafd459786d1ec3c716e82c65404a2f7120e",
+      "commitSha": "b4d2bdefe5efa864a56a3a8f556059d31e542360",
+      "commitMessage": "Mirror Learn: 12 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-21 22:35:05 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/aa-cq-plan-overview.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-overview",
+      "eventId": "teams-docs:b4d2bdefe5efa864a56a3a8f556059d31e542360:modified:Teams/aa-cq-plan-overview.md",
+      "firstSeenAt": "2026-12-22T02:29:56.342Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Teams Phone Agent now supports 83 voices",
+        "summary": "The documentation states that Teams Phone Agent supports 83 voices, including 42 newly supported voices, effective December 21, 2026.",
+        "adminImpact": "Review the expanded voice options when configuring Teams Phone Agent.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/aa-cq-reference-limits-supported-configurations.md",
+      "status": "modified",
+      "additions": 130,
+      "deletions": 87,
+      "changes": 217,
+      "patch": "diff --git a/Teams/aa-cq-reference-limits-supported-configurations.md b/Teams/aa-cq-reference-limits-supported-configurations.md\nindex c814dbe..65add2a 100644\n--- a/Teams/aa-cq-reference-limits-supported-configurations.md\n+++ b/Teams/aa-cq-reference-limits-supported-configurations.md\n@@ -20,7 +20,7 @@ ms.tgt.pltfrm: cloud\n ms.service: msteams\n ms.subservice: teams-calling\n audience: Admin\n-ms.date: 2026-11-30T00:00:00Z\n+ms.date: 2026-12-21T00:00:00Z\n ms.collection:\n - M365-voice\n - m365initiative-voice\n@@ -74,120 +74,163 @@ This article is for IT pros and administrators who want to understand the suppor\n \r\n | # | Locale | Language | Optimized Voice |\r\n | --- | --- | --- | --- |\r\n-| 01 | ar-EG | Arabic (Egypt) |  |\r\n-| 02 | ar-SA | Arabic (Saudi Arabia) |  |\r\n-| 03 | hy-AM | Armenian (Armenia) |  |\r\n-| 04 | bg-BG | Bulgarian (Bulgaria) |  |\r\n-| 05 | ca-ES | Catalan (Spain) |  |\r\n+| 01 | ar-EG | Arabic (Egypt) | Hoda |\r\n+| 02 | ar-SA | Arabic (Saudi Arabia) | Hamed |\r\n+| 03 | hy-AM | Armenian (Armenia) | Anahit |\r\n+| 04 | bg-BG | Bulgarian (Bulgaria) | Kalina |\r\n+| 05 | ca-ES | Catalan (Spain) | Joana |\r\n | 06 | zh-CN | Chinese (Simplified, PRC) | 🎵 [Xiaoqi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2557618e5d7ef0fb.wav), 🎵 [Xiaoxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5386fbd85fec2a30.wav), 🎵 [Yunfan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ae8a9d8e9887231e.wav), 🎵 [Yunxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d7132d65af0021a.wav) |\r\n-| 07 | zh-HK | Chinese (Traditional, Hong Kong SAR) |  |\r\n-| 08 | zh-TW | Chinese (Traditional, Taiwan) |  |\r\n-| 09 | hr-HR | Croatian (Croatia) |  |\r\n-| 10 | cs-CZ | Czech (Czechia) |  |\r\n+| 07 | zh-HK | Chinese (Traditional, Hong Kong SAR) | PerlaCourante |\r\n+| 08 | zh-TW | Chinese (Traditional, Taiwan) | HsiaoChen |\r\n+| 09 | hr-HR | Croatian (Croatia) | Gabrijela |\r\n+| 10 | cs-CZ | Czech (Czechia) | Vlasta |\r\n | 11 | da-BE | Danish (Belgium) |  |\r\n-| 12 | da-DK | Danish (Denmark) |  |\r\n-| 13 | nl-NL | Dutch (Netherlands) |  |\r\n+| 12 | da-DK | Danish (Denmark) | Christel |\r\n+| 13 | nl-NL | Dutch (Netherlands) | Fenna |\r\n | 14 | en-AU | English (Australia) | 🎵 [Siennatopaz](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7ca1b390392076cb.wav) |\r\n-| 15 | en-CA | English (Canada) |  |\r\n+| 15 | en-CA | English (Canada) | Emma |\r\n | 16 | en-GB | English (United Kingdom) | 🎵 [Ollie](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/9381153e68254f72.wav) |\r\n-| 17 | en-IE | English (Ireland) |  |\r\n+| 17 | en-IE | English (Ireland) | Emily |\r\n | 18 | en-IN | English (India) | 🎵 [Aarti](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/b5b6793994cc8297.wav) |\r\n-| 19 | en-PH | English (Philippines) |  |\r\n+| 19 | en-PH | English (Philippines) | Rosa |\r\n | 20 | en-US | English (United States) | 🎵 [Andrew](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d788fa6d3b13b1d.wav), 🎵 [Ava](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/76dc76cf370e8d30.wav), Tessa |\r\n-| 21 | en-ZA | English (South Africa) |  |\r\n-| 22 | et-EE | Estonian (Estonia) |  |\r\n-| 23 | fi-FI | Finnish (Finland) |  |\r\n-| 24 | fr-BE | French (Belgium) |  |\r\n-| 25 | fr-CA | French (Canada) |  |\r\n+| 21 | en-ZA | English (South Africa) | Leah |\r\n+| 22 | et-EE | Estonian (Estonia) | Anu |\r\n+| 23 | fi-FI | Finnish (Finland) | Selma |\r\n+| 24 | fr-BE | French (Belgium) | Anne |\r\n+| 25 | fr-CA | French (Canada) | 🎵 [Thierry](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7fd3fe8bb32c6c4d.wav) |\r\n | 26 | fr-CH | French (Switzerland) |  |\r\n | 27 | fr-FR | French (France) | 🎵 [Remy](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/845af550721d91bd.wav) |\r\n | 28 | gl-ES | Galician (Spain) |  |\r\n-| 29 | de-AT | German (Austria) |  |\r\n-| 30 | de-CH | German (Switzerland) |  |\r\n+| 29 | de-AT | German (Austria) | Ingrid |\r\n+| 30 | de-CH | German (Switzerland) | Leni |\r\n | 31 | de-DE | German (Germany) | 🎵 [Florian](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/a9dcb83eef8018e5.wav), 🎵 [Seraphina](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2be05baa1a93d733.wav) |\r\n | 32 | el-GR | Greek (Greece) |  |\r\n-| 33 | he-IL | Hebrew (Israel) |  |\r\n+| 33 | he-IL | Hebrew (Israel) | Hila |\r\n | 34 | hi-IN | Hindi (India) | 🎵 [Diya](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5908b5cfd1247ee1.wav), 🎵 [Meera](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/6fd584f9d50c9a45.wav) |\r\n-| 35 | hu-HU | Hungarian (Hungary) |  |\r\n-| 36 | is-IS | Icelandic (Iceland) |  |\r\n+| 35 | hu-HU | Hungarian (Hungary) | Noemi |\r\n+| 36 | is-IS | Icelandic (Iceland) | Gudrun |\r\n | 37 | id-ID | Indonesian (Indonesia) |  |\r\n | 38 | it-IT | Italian (Italy) | 🎵 [Isabella](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ba55a9d5c9d78e3d.wav) |\r\n | 39 | ja-JP | Japanese (Japan) |  |\r\n-| 40 | kn-IN | Kannada (India) |  |\r\n+| 40 | kn-IN | Kannada (India) | Sapna |\r\n | 41 | ko-KR | Korean (Korea) |  |\r\n-| 42 | lv-LV | Latvian (Latvia) |  |\r\n-| 43 | lt-LT | Lithuanian (Lithuania) |  |\r\n+| 42 | lv-LV | Latvian (Latvia) | Everita |\r\n+| 43 | lt-LT | Lithuanian (Lithuania) | Ona |\r\n | 44 | mr-IN | Marathi (India) |  |\r\n-| 45 | nb-NO | Norwegian Bokmål (Norway) |  |\r\n-| 46 | fa-IR | Persian (Iran) |  |\r\n-| 47 | pl-PL | Polish (Poland) |  |\r\n+| 45 | nb-NO | Norwegian Bokmål (Norway) | Iselin |\r\n+| 46 | fa-IR | Persian (Iran) | Dila |\r\n+| 47 | pl-PL | Polish (Poland) | Agnieszka |\r\n | 48 | pt-BR | Portuguese (Brazil) | 🎵 [Thalita](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/c401a47404d465bb.wav) |\r\n-| 49 | pt-PT | Portuguese (Portugal) |  |\r\n-| 50 | ro-RO | Romanian (Romania) |  |\r\n+| 49 | pt-PT | Portuguese (Portugal) | Sofia |\r\n+| 50 | ro-RO | Romanian (Romania) | Alina |\r\n | 51 | ru-RU | Russian (Russia) |  |\r\n-| 52 | sr-RS | Serbian (Serbia) |  |\r\n-| 53 | sk-SK | Slovak (Slovakia) |  |\r\n-| 54 | sl-SI | Slovenian (Slovenia) |  |\r\n+| 52 | sr-RS | Serbian (Serbia) | Sophie |\r\n+| 53 | sk-SK | Slovak (Slovakia) | Viktoria |\r\n+| 54 | sl-SI | Slovenian (Slovenia) | Petra |\r\n | 55 | es-MX | Spanish (Mexico) |  |\r\n-| 56 | es-ES | Spanish (Spain, International) | 🎵 [Ximena](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5c0ab10bfbdf65f6.wav) |\r\n-| 57 | sv-SE | Swedish (Sweden) |  |\r\n-| 58 | ta-IN | Tamil (India) |  |\r\n-| 59 | th-TH | Thai (Thailand) |  |\r\n-| 60 | tr-TR | Turkish (Turkey) |  |\r\n+| 56 | es-ES | Spanish (Spain, International) | Arabella, 🎵 [Ximena](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5c0ab10bfbdf65f6.wav) |\r\n+| 57 | sv-SE | Swedish (Sweden) | Sofie |\r\n+| 58 | ta-IN | Tamil (India) | Valluvar |\r\n+| 59 | th-TH | Thai (Thailand) | Premwadee |\r\n+| 60 | tr-TR | Turkish (Turkey) | Seda |\r\n | 61 | uk-UA | Ukrainian (Ukraine) |  |\r\n-| 62 | ur-PK | Urdu (Pakistan) |  |\r\n-| 63 | vi-VN | Vietnamese (Vietnam) |  |\r\n+| 62 | ur-PK | Urdu (Pakistan) | Ghalib |\r\n+| 63 | vi-VN | Vietnamese (Vietnam) | HoaiMy |\r\n \r\n ### Teams Phone Agent voices\r\n \r\n-**Voices: 42 (Expand to see list of supported voices)**\r\n+**Voices: 83 (Expand to see list of supported voices)**\r\n \r\n | # | Name | Available for all languages | Optimized for |\r\n | --- | --- | --- | --- |\r\n | 01 | 🎵 [Aarti](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/b5b6793994cc8297.wav) | Y | en-IN - English (India) |\r\n-| 02 | 🎵 [Andrew](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d788fa6d3b13b1d.wav) | Y | en-US - English (US) |\r\n-| 03 | 🎵 [Angelo](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/f0c42d76d5138945.wav) | Y |  |\r\n-| 04 | 🎵 [Ardi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/e4324afae88363bc.wav) | Y |  |\r\n-| 05 | 🎵 [Arjun](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/cd8534eb02d4e295.wav) | Y |  |\r\n-| 06 | 🎵 [Athina](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/59f1771897da72d1.wav) | Y |  |\r\n-| 07 | 🎵 [Ava](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/76dc76cf370e8d30.wav)^1 ^ | Y | en-US - English (US) |\r\n-| 08 | 🎵 [Blessica](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ce2bdba0b5b80105.wav) | Y |  |\r\n-| 09 | 🎵 [Dalia](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2e85733b5c851222.wav) | Y |  |\r\n-| 10 | 🎵 [Diya](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5908b5cfd1247ee1.wav) | Y | hi-IN - Hindi (India) |\r\n-| 11 | 🎵 [Florian](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/a9dcb83eef8018e5.wav) | Y | de-DE - German (Germany) |\r\n-| 12 | 🎵 [Gadis](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/edb0f7db412e1bb6.wav) | Y |  |\r\n-| 13 | 🎵 [Giuseppe](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/8ea04653132d2b6a.wav) | Y |  |\r\n-| 14 | 🎵 [Hyunsu](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/24a766ff9e761466.wav) | Y |  |\r\n-| 15 | 🎵 [Isabella](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ba55a9d5c9d78e3d.wav) | Y | it-IT - Italian (Italy) |\r\n-| 16 | 🎵 [Jorge](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/403575a451ca3bf2.wav) | Y |  |\r\n-| 17 | Mariela | Y |  |\r\n-| 18 | 🎵 [Masaru](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/91d84257457e6efc.wav) | Y |  |\r\n-| 19 | 🎵 [Meera](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/6fd584f9d50c9a45.wav) | Y | hi-IN - Hindi |\r\n-| 20 | Nadira | Y |  |\r\n-| 21 | 🎵 [Nanami](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/1900643fce2d9968.wav) | Y |  |\r\n-| 22 | 🎵 [Ollie](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/9381153e68254f72.wav) | Y | en-GB - English (United Kingdom) |\r\n-| 23 | 🎵 [Osman](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/4a1f3c0b0d6744a5.wav) | Y |  |\r\n-| 24 | 🎵 [Remy](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/845af550721d91bd.wav) | Y | fr-FR - French (France) |\r\n-| 25 | 🎵 [Seraphina](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2be05baa1a93d733.wav) | Y | de-DE - German (Germany) |\r\n-| 26 | 🎵 [Siennatopaz](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7ca1b390392076cb.wav) | N | en-AU - English (Australia) |\r\n-| 27 | 🎵 [Sonia](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/313967fd6dce703a.wav) | Y |  |\r\n-| 28 | 🎵 [SunHi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/bf0f9feea4890a67.wav) | Y |  |\r\n-| 29 | 🎵 [Sylvie](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/224d84b1abc2ca72.wav) | Y |  |\r\n-| 30 | Tessa | N | en-US - English (United States) |\r\n-| 31 | 🎵 [Thalita](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/c401a47404d465bb.wav) | Y | pt-BR - Portuguese (Brazil) |\r\n-| 32 | 🎵 [Thierry](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7fd3fe8bb32c6c4d.wav) | Y |  |\r\n-| 33 | 🎵 [Tristan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/24c5decabb66554c.wav) | Y |  |\r\n-| 34 | 🎵 [Tyler](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/c5e80be5762456ea.wav) | Y |  |\r\n-| 35 | 🎵 [Vivienne](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/fc1381f6f4ad5878.wav) | Y |  |\r\n-| 36 | 🎵 [William](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/1a6341780b08d409.wav) | Y |  |\r\n-| 37 | 🎵 [Xiaoqi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2557618e5d7ef0fb.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n-| 38 | 🎵 [Xiaoxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5386fbd85fec2a30.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n-| 39 | 🎵 [Ximena](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5c0ab10bfbdf65f6.wav) | Y | es-ES - Spanish (Spain) |\r\n-| 40 | 🎵 [Yasmin](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/3cd089d65d1d3cab.wav) | Y |  |\r\n-| 41 | 🎵 [Yunfan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ae8a9d8e9887231e.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n-| 42 | 🎵 [Yunxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d7132d65af0021a.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n-\r\n-1. Ava is the default voice and is recommended for all languages that don't have an optimized voice.\r\n+| 02 | Agnieszka | Y | pl-PL - Polish (Poland) |\r\n+| 03 | Alina | Y | ro-RO - Romanian (Romania) |\r\n+| 04 | Anahit | Y | hy-AM - Armenian (Armenia) |\r\n+| 05 | 🎵 [Andrew](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d788fa6d3b13b1d.wav) | Y | en-US - English (US) |\r\n+| 06 | 🎵 [Angelo](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/f0c42d76d5138945.wav) | Y |  |\r\n+| 07 | Anne | Y | fr-BE - French (Belgium) |\r\n+| 08 | Anu | Y | et-EE - Estonian (Estonia) |\r\n+| 09 | Arabella | Y | es-ES - Spanish (Spain, International) |\r\n+| 10 | 🎵 [Ardi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/e4324afae88363bc.wav) | Y |  |\r\n+| 11 | 🎵 [Arjun](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/cd8534eb02d4e295.wav) | Y |  |\r\n+| 12 | 🎵 [Athina](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/59f1771897da72d1.wav) | Y |  |\r\n+| 13 | 🎵 [Ava](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/76dc76cf370e8d30.wav)^See Note 1^ | Y | en-US - English (US) |\r\n+| 14 | 🎵 [Blessica](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ce2bdba0b5b80105.wav) | Y |  |\r\n+| 15 | Christel | Y | da-DK - Danish (Denmark) |\r\n+| 16 | 🎵 [Dalia](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2e85733b5c851222.wav) | Y |  |\r\n+| 17 | Dila | Y | fa-IR - Persian (Iran) |\r\n+| 18 | 🎵 [Diya](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5908b5cfd1247ee1.wav) | Y | hi-IN - Hindi (India) |\r\n+| 19 | Emily | Y | en-IE - English (Ireland) |\r\n+| 20 | Emma | Y | en-CA - English (Canada) |\r\n+| 21 | Everita | Y | lv-LV - Latvian (Latvia) |\r\n+| 22 | Fenna | Y | nl-NL - Dutch (Netherlands) |\r\n+| 23 | 🎵 [Florian](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/a9dcb83eef8018e5.wav) | Y | de-DE - German (Germany) |\r\n+| 24 | Gabrijela | Y | hr-HR - Croatian (Croatia) |\r\n+| 25 | 🎵 [Gadis](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/edb0f7db412e1bb6.wav) | Y |  |\r\n+| 26 | Ghalib | Y | ur-PK - Urdu (Pakistan) |\r\n+| 27 | 🎵 [Giuseppe](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/8ea04653132d2b6a.wav) | Y |  |\r\n+| 28 | Gudrun | Y | is-IS - Icelandic (Iceland) |\r\n+| 29 | Hamed | Y | ar-SA - Arabic (Saudi Arabia) |\r\n+| 30 | Hila | Y | he-IL - Hebrew (Israel) |\r\n+| 31 | HoaiMy | Y | vi-VN - Vietnamese (Vietnam) |\r\n+| 32 | Hoda | Y | ar-EG - Arabic (Egypt) |\r\n+| 33 | HsiaoChen | Y | zh-TW - Chinese (Traditional, Taiwan) |\r\n+| 34 | 🎵 [Hyunsu](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/24a766ff9e761466.wav) | Y |  |\r\n+| 35 | Ingrid | Y | de-AT - German (Austria) |\r\n+| 36 | 🎵 [Isabella](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ba55a9d5c9d78e3d.wav) | Y | it-IT - Italian (Italy) |\r\n+| 37 | Iselin | Y | nb-NO - Norwegian Bokmål (Norway) |\r\n+| 38 | Joana | Y | ca-ES - Catalan (Spain) |\r\n+| 39 | 🎵 [Jorge](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/403575a451ca3bf2.wav) | Y |  |\r\n+| 40 | Kalina | Y | bg-BG - Bulgarian (Bulgaria) |\r\n+| 41 | Leah | Y | en-ZA - English (South Africa) |\r\n+| 42 | Leni | Y | de-CH - German (Switzerland) |\r\n+| 43 | Mariela | Y |  |\r\n+| 44 | 🎵 [Masaru](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/91d84257457e6efc.wav) | Y |  |\r\n+| 45 | 🎵 [Meera](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/6fd584f9d50c9a45.wav) | Y | hi-IN - Hindi |\r\n+| 46 | Nadira | Y |  |\r\n+| 47 | 🎵 [Nanami](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/1900643fce2d9968.wav) | Y |  |\r\n+| 48 | Noemi | Y | hu-HU - Hungarian (Hungary) |\r\n+| 49 | 🎵 [Ollie](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/9381153e68254f72.wav) | Y | en-GB - English (United Kingdom) |\r\n+| 50 | Ona | Y | lt-LT - Lithuanian (Lithuania) |\r\n+| 51 | 🎵 [Osman](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/4a1f3c0b0d6744a5.wav) | Y |  |\r\n+| 52 | PerlaCourante | Y | zh-HK - Chinese (Traditional, Hong Kong SAR) |\r\n+| 53 | Petra | Y | sl-SI - Slovenian (Slovenia) |\r\n+| 54 | Premwadee | Y | th-TH - Thai (Thailand) |\r\n+| 55 | 🎵 [Remy](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/845af550721d91bd.wav) | Y | fr-FR - French (France) |\r\n+| 56 | Rosa | Y | en-PH - English (Philippines) |\r\n+| 57 | Sapna | Y | kn-IN - Kannada (India) |\r\n+| 58 | Seda | Y | tr-TR - Turkish (Turkey) |\r\n+| 59 | Selma | Y | fi-FI - Finnish (Finland) |\r\n+| 60 | 🎵 [Seraphina](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2be05baa1a93d733.wav) | Y | de-DE - German (Germany) |\r\n+| 61 | 🎵 [Siennatopaz](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7ca1b390392076cb.wav) | N | en-AU - English (Australia) |\r\n+| 62 | Sofia | Y | pt-PT - Portuguese (Portugal) |\r\n+| 63 | Sofie | Y | sv-SE - Swedish (Sweden) |\r\n+| 64 | 🎵 [Sonia](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/313967fd6dce703a.wav) | Y |  |\r\n+| 65 | Sophie | Y | sr-RS - Serbian (Serbia) |\r\n+| 66 | 🎵 [SunHi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/bf0f9feea4890a67.wav) | Y |  |\r\n+| 67 | 🎵 [Sylvie](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/224d84b1abc2ca72.wav) | Y |  |\r\n+| 68 | Tessa | N | en-US - English (United States) |\r\n+| 69 | 🎵 [Thalita](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/c401a47404d465bb.wav) | Y | pt-BR - Portuguese (Brazil) |\r\n+| 70 | 🎵 [Thierry](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7fd3fe8bb32c6c4d.wav) | Y | fr-CA - French (Canada) |\r\n+| 71 | 🎵 [Tristan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/24c5decabb66554c.wav) | Y |  |\r\n+| 72 | 🎵 [Tyler](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/c5e80be5762456ea.wav) | Y |  |\r\n+| 73 | Valluvar | Y | ta-IN - Tamil (India) |\r\n+| 74 | Viktoria | Y | sk-SK - Slovak (Slovakia) |\r\n+| 75 | 🎵 [Vivienne](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/fc1381f6f4ad5878.wav) | Y |  |\r\n+| 76 | Vlasta | Y | cs-CZ - Czech (Czechia) |\r\n+| 77 | 🎵 [William](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/1a6341780b08d409.wav) | Y |  |\r\n+| 78 | 🎵 [Xiaoqi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2557618e5d7ef0fb.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n+| 79 | 🎵 [Xiaoxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5386fbd85fec2a30.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n+| 80 | 🎵 [Ximena](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5c0ab10bfbdf65f6.wav) | Y | es-ES - Spanish (Spain) |\r\n+| 81 | 🎵 [Yasmin](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/3cd089d65d1d3cab.wav) | Y |  |\r\n+| 82 | 🎵 [Yunfan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ae8a9d8e9887231e.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n+| 83 | 🎵 [Yunxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d7132d65af0021a.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n+\r\n+#### Notes\r\n+\r\n+1. Ava is the default voice and is recommended for all languages that don't have an optimized voice. ↩\r\n \r\n ## Auto Attendants\r\n \r\n",
+      "baseCommitSha": "9f8baafd459786d1ec3c716e82c65404a2f7120e",
+      "commitSha": "b4d2bdefe5efa864a56a3a8f556059d31e542360",
+      "commitMessage": "Mirror Learn: 12 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-21 22:35:05 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/aa-cq-reference-limits-supported-configurations.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-reference-limits-supported-configurations",
+      "eventId": "teams-docs:b4d2bdefe5efa864a56a3a8f556059d31e542360:modified:Teams/aa-cq-reference-limits-supported-configurations.md",
+      "firstSeenAt": "2026-12-22T02:29:56.350Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Auto attendant and call queue voice list expands",
+        "summary": "The reference now lists 83 supported voices, up from 42, and adds voice names for many language locales.",
+        "adminImpact": "Review the updated voice and locale list when configuring auto attendants or call queues.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/aa-cq-setup-teams-phone-agent-agents-queues.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "patch": "diff --git a/Teams/aa-cq-setup-teams-phone-agent-agents-queues.md b/Teams/aa-cq-setup-teams-phone-agent-agents-queues.md\nindex bbff26f..d8a2924 100644\n--- a/Teams/aa-cq-setup-teams-phone-agent-agents-queues.md\n+++ b/Teams/aa-cq-setup-teams-phone-agent-agents-queues.md\n@@ -83,6 +83,8 @@ None.\n \r\n ## What's new in Teams Phone Agent (last six months)\r\n \r\n+- December 21, 2026\r\n+    - Teams Phone Agent now supports [83 voices](aa-cq-reference-limits-supported-configurations#teams-phone-agent-voices), including 42 new ones.\r\n - November 16, 2026\r\n     - Dial by name enhanced search context for [multiple users with the same name](aa-cq-setup-teams-phone-agent#multiple-users-with-the-same-name)\r\n - October 21, 2026\r\n",
+      "baseCommitSha": "9f8baafd459786d1ec3c716e82c65404a2f7120e",
+      "commitSha": "b4d2bdefe5efa864a56a3a8f556059d31e542360",
+      "commitMessage": "Mirror Learn: 12 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-21 22:35:05 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/aa-cq-setup-teams-phone-agent-agents-queues.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-teams-phone-agent-agents-queues",
+      "eventId": "teams-docs:b4d2bdefe5efa864a56a3a8f556059d31e542360:modified:Teams/aa-cq-setup-teams-phone-agent-agents-queues.md",
+      "firstSeenAt": "2026-12-22T02:29:56.360Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Teams Phone Agent now supports 83 voices",
+        "summary": "The documentation states that Teams Phone Agent supports 83 voices, including 42 newly supported voices, as of December 21, 2026.",
+        "adminImpact": "Administrators have more supported voice options when configuring Teams Phone Agent; no action is specified.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/aa-cq-setup-teams-phone-agent-cmdlets.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "patch": "diff --git a/Teams/aa-cq-setup-teams-phone-agent-cmdlets.md b/Teams/aa-cq-setup-teams-phone-agent-cmdlets.md\nindex 1f12720..7e2787f 100644\n--- a/Teams/aa-cq-setup-teams-phone-agent-cmdlets.md\n+++ b/Teams/aa-cq-setup-teams-phone-agent-cmdlets.md\n@@ -65,6 +65,8 @@ Help us improve Teams Phone Agent. [Share your feedback](https://go.microsoft.co\n \r\n ## What's new in Teams Phone Agent (last six months)\r\n \r\n+- December 21, 2026\r\n+    - Teams Phone Agent now supports [83 voices](aa-cq-reference-limits-supported-configurations#teams-phone-agent-voices), including 42 new ones.\r\n - November 16, 2026\r\n     - Dial by name enhanced search context for [multiple users with the same name](aa-cq-setup-teams-phone-agent#multiple-users-with-the-same-name)\r\n - October 21, 2026\r\n",
+      "baseCommitSha": "9f8baafd459786d1ec3c716e82c65404a2f7120e",
+      "commitSha": "b4d2bdefe5efa864a56a3a8f556059d31e542360",
+      "commitMessage": "Mirror Learn: 12 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-21 22:35:05 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/aa-cq-setup-teams-phone-agent-cmdlets.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-teams-phone-agent-cmdlets",
+      "eventId": "teams-docs:b4d2bdefe5efa864a56a3a8f556059d31e542360:modified:Teams/aa-cq-setup-teams-phone-agent-cmdlets.md",
+      "firstSeenAt": "2026-12-22T02:29:56.366Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Teams Phone Agent adds 42 voices",
+        "summary": "Teams Phone Agent now supports 83 voices, including 42 new voices.",
+        "adminImpact": "Administrators configuring Teams Phone Agent can select from the expanded voice set; no action is required.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/aa-cq-setup-teams-phone-agent-template-spam-detection.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "patch": "diff --git a/Teams/aa-cq-setup-teams-phone-agent-template-spam-detection.md b/Teams/aa-cq-setup-teams-phone-agent-template-spam-detection.md\nindex 531ce71..cb8bfae 100644\n--- a/Teams/aa-cq-setup-teams-phone-agent-template-spam-detection.md\n+++ b/Teams/aa-cq-setup-teams-phone-agent-template-spam-detection.md\n@@ -90,6 +90,8 @@ None.\n \r\n ## What's new in Teams Phone Agent (last six months)\r\n \r\n+- December 21, 2026\r\n+    - Teams Phone Agent now supports [83 voices](aa-cq-reference-limits-supported-configurations#teams-phone-agent-voices), including 42 new ones.\r\n - November 16, 2026\r\n     - Dial by name enhanced search context for [multiple users with the same name](aa-cq-setup-teams-phone-agent#multiple-users-with-the-same-name)\r\n - October 21, 2026\r\n",
+      "baseCommitSha": "9f8baafd459786d1ec3c716e82c65404a2f7120e",
+      "commitSha": "b4d2bdefe5efa864a56a3a8f556059d31e542360",
+      "commitMessage": "Mirror Learn: 12 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-21 22:35:05 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/aa-cq-setup-teams-phone-agent-template-spam-detection.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-teams-phone-agent-template-spam-detection",
+      "eventId": "teams-docs:b4d2bdefe5efa864a56a3a8f556059d31e542360:modified:Teams/aa-cq-setup-teams-phone-agent-template-spam-detection.md",
+      "firstSeenAt": "2026-12-22T02:29:56.372Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Teams Phone Agent expands voice support to 83 voices",
+        "summary": "The documentation states that Teams Phone Agent now supports 83 voices, including 42 new voices, as of December 21, 2026.",
+        "adminImpact": "Administrators configuring Teams Phone Agent can review the expanded supported voice list when selecting voices.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/aa-cq-setup-teams-phone-agent-tools-appointments.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "patch": "diff --git a/Teams/aa-cq-setup-teams-phone-agent-tools-appointments.md b/Teams/aa-cq-setup-teams-phone-agent-tools-appointments.md\nindex a77b780..8b0d4db 100644\n--- a/Teams/aa-cq-setup-teams-phone-agent-tools-appointments.md\n+++ b/Teams/aa-cq-setup-teams-phone-agent-tools-appointments.md\n@@ -82,6 +82,8 @@ None.\n \r\n ## What's new in Teams Phone Agent (last six months)\r\n \r\n+- December 21, 2026\r\n+    - Teams Phone Agent now supports [83 voices](aa-cq-reference-limits-supported-configurations#teams-phone-agent-voices), including 42 new ones.\r\n - November 16, 2026\r\n     - Dial by name enhanced search context for [multiple users with the same name](aa-cq-setup-teams-phone-agent#multiple-users-with-the-same-name)\r\n - October 21, 2026\r\n",
+      "baseCommitSha": "9f8baafd459786d1ec3c716e82c65404a2f7120e",
+      "commitSha": "b4d2bdefe5efa864a56a3a8f556059d31e542360",
+      "commitMessage": "Mirror Learn: 12 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-21 22:35:05 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/aa-cq-setup-teams-phone-agent-tools-appointments.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-teams-phone-agent-tools-appointments",
+      "eventId": "teams-docs:b4d2bdefe5efa864a56a3a8f556059d31e542360:modified:Teams/aa-cq-setup-teams-phone-agent-tools-appointments.md",
+      "firstSeenAt": "2026-12-22T02:29:56.378Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Teams Phone Agent now supports 83 voices",
+        "summary": "The documentation states that Teams Phone Agent supports 83 voices, including 42 new voices, as of December 21, 2026.",
+        "adminImpact": "Administrators have more voice options available when configuring Teams Phone Agent.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/aa-cq-setup-teams-phone-agent-tools-questions-answers.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "patch": "diff --git a/Teams/aa-cq-setup-teams-phone-agent-tools-questions-answers.md b/Teams/aa-cq-setup-teams-phone-agent-tools-questions-answers.md\nindex b5e6409..2056b0f 100644\n--- a/Teams/aa-cq-setup-teams-phone-agent-tools-questions-answers.md\n+++ b/Teams/aa-cq-setup-teams-phone-agent-tools-questions-answers.md\n@@ -82,6 +82,8 @@ None.\n \r\n ## What's new in Teams Phone Agent (last six months)\r\n \r\n+- December 21, 2026\r\n+    - Teams Phone Agent now supports [83 voices](aa-cq-reference-limits-supported-configurations#teams-phone-agent-voices), including 42 new ones.\r\n - November 16, 2026\r\n     - Dial by name enhanced search context for [multiple users with the same name](aa-cq-setup-teams-phone-agent#multiple-users-with-the-same-name)\r\n - October 21, 2026\r\n",
+      "baseCommitSha": "9f8baafd459786d1ec3c716e82c65404a2f7120e",
+      "commitSha": "b4d2bdefe5efa864a56a3a8f556059d31e542360",
+      "commitMessage": "Mirror Learn: 12 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-21 22:35:05 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/aa-cq-setup-teams-phone-agent-tools-questions-answers.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-teams-phone-agent-tools-questions-answers",
+      "eventId": "teams-docs:b4d2bdefe5efa864a56a3a8f556059d31e542360:modified:Teams/aa-cq-setup-teams-phone-agent-tools-questions-answers.md",
+      "firstSeenAt": "2026-12-22T02:29:56.383Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Teams Phone Agent now supports 83 voices",
+        "summary": "The documentation states that Teams Phone Agent supports 83 voices, including 42 new voices, as of December 21, 2026.",
+        "adminImpact": "Administrators can review the expanded voice options when configuring Teams Phone Agent. No required action is stated.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/aa-cq-setup-teams-phone-agent-ubb.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "patch": "diff --git a/Teams/aa-cq-setup-teams-phone-agent-ubb.md b/Teams/aa-cq-setup-teams-phone-agent-ubb.md\nindex de26179..d1b4d44 100644\n--- a/Teams/aa-cq-setup-teams-phone-agent-ubb.md\n+++ b/Teams/aa-cq-setup-teams-phone-agent-ubb.md\n@@ -83,6 +83,8 @@ None.\n \r\n ## What's new in Teams Phone Agent (last six months)\r\n \r\n+- December 21, 2026\r\n+    - Teams Phone Agent now supports [83 voices](aa-cq-reference-limits-supported-configurations#teams-phone-agent-voices), including 42 new ones.\r\n - November 16, 2026\r\n     - Dial by name enhanced search context for [multiple users with the same name](aa-cq-setup-teams-phone-agent#multiple-users-with-the-same-name)\r\n - October 21, 2026\r\n",
+      "baseCommitSha": "9f8baafd459786d1ec3c716e82c65404a2f7120e",
+      "commitSha": "b4d2bdefe5efa864a56a3a8f556059d31e542360",
+      "commitMessage": "Mirror Learn: 12 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-21 22:35:05 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/aa-cq-setup-teams-phone-agent-ubb.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-teams-phone-agent-ubb",
+      "eventId": "teams-docs:b4d2bdefe5efa864a56a3a8f556059d31e542360:modified:Teams/aa-cq-setup-teams-phone-agent-ubb.md",
+      "firstSeenAt": "2026-12-22T02:29:56.389Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Teams Phone Agent now supports 83 voices",
+        "summary": "The documentation states that, as of December 21, 2026, Teams Phone Agent supports 83 voices, including 42 new voices.",
+        "adminImpact": "Administrators have an expanded set of supported voices to consider when configuring Teams Phone Agent.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/aa-cq-setup-teams-phone-agent.md",
+      "status": "modified",
+      "additions": 130,
+      "deletions": 85,
+      "changes": 215,
+      "patch": "diff --git a/Teams/aa-cq-setup-teams-phone-agent.md b/Teams/aa-cq-setup-teams-phone-agent.md\nindex 585d2d1..1cea242 100644\n--- a/Teams/aa-cq-setup-teams-phone-agent.md\n+++ b/Teams/aa-cq-setup-teams-phone-agent.md\n@@ -134,6 +134,8 @@ None.\n \r\n ## What's new in Teams Phone Agent (last six months)\r\n \r\n+- December 21, 2026\r\n+    - Teams Phone Agent now supports [83 voices](aa-cq-reference-limits-supported-configurations#teams-phone-agent-voices), including 42 new ones.\r\n - November 16, 2026\r\n     - Dial by name enhanced search context for [multiple users with the same name](aa-cq-setup-teams-phone-agent#multiple-users-with-the-same-name)\r\n - October 21, 2026\r\n@@ -213,69 +215,69 @@ Specify a supported language for this Teams Phone Agent. This is the default lan\n \r\n | # | Locale | Language | Optimized Voice |\r\n | --- | --- | --- | --- |\r\n-| 01 | ar-EG | Arabic (Egypt) |  |\r\n-| 02 | ar-SA | Arabic (Saudi Arabia) |  |\r\n-| 03 | hy-AM | Armenian (Armenia) |  |\r\n-| 04 | bg-BG | Bulgarian (Bulgaria) |  |\r\n-| 05 | ca-ES | Catalan (Spain) |  |\r\n+| 01 | ar-EG | Arabic (Egypt) | Hoda |\r\n+| 02 | ar-SA | Arabic (Saudi Arabia) | Hamed |\r\n+| 03 | hy-AM | Armenian (Armenia) | Anahit |\r\n+| 04 | bg-BG | Bulgarian (Bulgaria) | Kalina |\r\n+| 05 | ca-ES | Catalan (Spain) | Joana |\r\n | 06 | zh-CN | Chinese (Simplified, PRC) | 🎵 [Xiaoqi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2557618e5d7ef0fb.wav), 🎵 [Xiaoxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5386fbd85fec2a30.wav), 🎵 [Yunfan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ae8a9d8e9887231e.wav), 🎵 [Yunxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d7132d65af0021a.wav) |\r\n-| 07 | zh-HK | Chinese (Traditional, Hong Kong SAR) |  |\r\n-| 08 | zh-TW | Chinese (Traditional, Taiwan) |  |\r\n-| 09 | hr-HR | Croatian (Croatia) |  |\r\n-| 10 | cs-CZ | Czech (Czechia) |  |\r\n+| 07 | zh-HK | Chinese (Traditional, Hong Kong SAR) | PerlaCourante |\r\n+| 08 | zh-TW | Chinese (Traditional, Taiwan) | HsiaoChen |\r\n+| 09 | hr-HR | Croatian (Croatia) | Gabrijela |\r\n+| 10 | cs-CZ | Czech (Czechia) | Vlasta |\r\n | 11 | da-BE | Danish (Belgium) |  |\r\n-| 12 | da-DK | Danish (Denmark) |  |\r\n-| 13 | nl-NL | Dutch (Netherlands) |  |\r\n+| 12 | da-DK | Danish (Denmark) | Christel |\r\n+| 13 | nl-NL | Dutch (Netherlands) | Fenna |\r\n | 14 | en-AU | English (Australia) | 🎵 [Siennatopaz](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7ca1b390392076cb.wav) |\r\n-| 15 | en-CA | English (Canada) |  |\r\n+| 15 | en-CA | English (Canada) | Emma |\r\n | 16 | en-GB | English (United Kingdom) | 🎵 [Ollie](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/9381153e68254f72.wav) |\r\n-| 17 | en-IE | English (Ireland) |  |\r\n+| 17 | en-IE | English (Ireland) | Emily |\r\n | 18 | en-IN | English (India) | 🎵 [Aarti](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/b5b6793994cc8297.wav) |\r\n-| 19 | en-PH | English (Philippines) |  |\r\n+| 19 | en-PH | English (Philippines) | Rosa |\r\n | 20 | en-US | English (United States) | 🎵 [Andrew](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d788fa6d3b13b1d.wav), 🎵 [Ava](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/76dc76cf370e8d30.wav), Tessa |\r\n-| 21 | en-ZA | English (South Africa) |  |\r\n-| 22 | et-EE | Estonian (Estonia) |  |\r\n-| 23 | fi-FI | Finnish (Finland) |  |\r\n-| 24 | fr-BE | French (Belgium) |  |\r\n-| 25 | fr-CA | French (Canada) |  |\r\n+| 21 | en-ZA | English (South Africa) | Leah |\r\n+| 22 | et-EE | Estonian (Estonia) | Anu |\r\n+| 23 | fi-FI | Finnish (Finland) | Selma |\r\n+| 24 | fr-BE | French (Belgium) | Anne |\r\n+| 25 | fr-CA | French (Canada) | 🎵 [Thierry](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7fd3fe8bb32c6c4d.wav) |\r\n | 26 | fr-CH | French (Switzerland) |  |\r\n | 27 | fr-FR | French (France) | 🎵 [Remy](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/845af550721d91bd.wav) |\r\n | 28 | gl-ES | Galician (Spain) |  |\r\n-| 29 | de-AT | German (Austria) |  |\r\n-| 30 | de-CH | German (Switzerland) |  |\r\n+| 29 | de-AT | German (Austria) | Ingrid |\r\n+| 30 | de-CH | German (Switzerland) | Leni |\r\n | 31 | de-DE | German (Germany) | 🎵 [Florian](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/a9dcb83eef8018e5.wav), 🎵 [Seraphina](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2be05baa1a93d733.wav) |\r\n | 32 | el-GR | Greek (Greece) |  |\r\n-| 33 | he-IL | Hebrew (Israel) |  |\r\n+| 33 | he-IL | Hebrew (Israel) | Hila |\r\n | 34 | hi-IN | Hindi (India) | 🎵 [Diya](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5908b5cfd1247ee1.wav), 🎵 [Meera](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/6fd584f9d50c9a45.wav) |\r\n-| 35 | hu-HU | Hungarian (Hungary) |  |\r\n-| 36 | is-IS | Icelandic (Iceland) |  |\r\n+| 35 | hu-HU | Hungarian (Hungary) | Noemi |\r\n+| 36 | is-IS | Icelandic (Iceland) | Gudrun |\r\n | 37 | id-ID | Indonesian (Indonesia) |  |\r\n | 38 | it-IT | Italian (Italy) | 🎵 [Isabella](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ba55a9d5c9d78e3d.wav) |\r\n | 39 | ja-JP | Japanese (Japan) |  |\r\n-| 40 | kn-IN | Kannada (India) |  |\r\n+| 40 | kn-IN | Kannada (India) | Sapna |\r\n | 41 | ko-KR | Korean (Korea) |  |\r\n-| 42 | lv-LV | Latvian (Latvia) |  |\r\n-| 43 | lt-LT | Lithuanian (Lithuania) |  |\r\n+| 42 | lv-LV | Latvian (Latvia) | Everita |\r\n+| 43 | lt-LT | Lithuanian (Lithuania) | Ona |\r\n | 44 | mr-IN | Marathi (India) |  |\r\n-| 45 | nb-NO | Norwegian Bokmål (Norway) |  |\r\n-| 46 | fa-IR | Persian (Iran) |  |\r\n-| 47 | pl-PL | Polish (Poland) |  |\r\n+| 45 | nb-NO | Norwegian Bokmål (Norway) | Iselin |\r\n+| 46 | fa-IR | Persian (Iran) | Dila |\r\n+| 47 | pl-PL | Polish (Poland) | Agnieszka |\r\n | 48 | pt-BR | Portuguese (Brazil) | 🎵 [Thalita](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/c401a47404d465bb.wav) |\r\n-| 49 | pt-PT | Portuguese (Portugal) |  |\r\n-| 50 | ro-RO | Romanian (Romania) |  |\r\n+| 49 | pt-PT | Portuguese (Portugal) | Sofia |\r\n+| 50 | ro-RO | Romanian (Romania) | Alina |\r\n | 51 | ru-RU | Russian (Russia) |  |\r\n-| 52 | sr-RS | Serbian (Serbia) |  |\r\n-| 53 | sk-SK | Slovak (Slovakia) |  |\r\n-| 54 | sl-SI | Slovenian (Slovenia) |  |\r\n+| 52 | sr-RS | Serbian (Serbia) | Sophie |\r\n+| 53 | sk-SK | Slovak (Slovakia) | Viktoria |\r\n+| 54 | sl-SI | Slovenian (Slovenia) | Petra |\r\n | 55 | es-MX | Spanish (Mexico) |  |\r\n-| 56 | es-ES | Spanish (Spain, International) | 🎵 [Ximena](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5c0ab10bfbdf65f6.wav) |\r\n-| 57 | sv-SE | Swedish (Sweden) |  |\r\n-| 58 | ta-IN | Tamil (India) |  |\r\n-| 59 | th-TH | Thai (Thailand) |  |\r\n-| 60 | tr-TR | Turkish (Turkey) |  |\r\n+| 56 | es-ES | Spanish (Spain, International) | Arabella, 🎵 [Ximena](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5c0ab10bfbdf65f6.wav) |\r\n+| 57 | sv-SE | Swedish (Sweden) | Sofie |\r\n+| 58 | ta-IN | Tamil (India) | Valluvar |\r\n+| 59 | th-TH | Thai (Thailand) | Premwadee |\r\n+| 60 | tr-TR | Turkish (Turkey) | Seda |\r\n | 61 | uk-UA | Ukrainian (Ukraine) |  |\r\n-| 62 | ur-PK | Urdu (Pakistan) |  |\r\n-| 63 | vi-VN | Vietnamese (Vietnam) |  |\r\n+| 62 | ur-PK | Urdu (Pakistan) | Ghalib |\r\n+| 63 | vi-VN | Vietnamese (Vietnam) | HoaiMy |\r\n \r\n ##### Voice\r\n \r\n@@ -292,49 +294,92 @@ Note: Not all of the voices in the Voice Gallery are available in Teams Phone Ag\n | # | Name | Available for all languages | Optimized for |\r\n | --- | --- | --- | --- |\r\n | 01 | 🎵 [Aarti](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/b5b6793994cc8297.wav) | Y | en-IN - English (India) |\r\n-| 02 | 🎵 [Andrew](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d788fa6d3b13b1d.wav) | Y | en-US - English (US) |\r\n-| 03 | 🎵 [Angelo](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/f0c42d76d5138945.wav) | Y |  |\r\n-| 04 | 🎵 [Ardi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/e4324afae88363bc.wav) | Y |  |\r\n-| 05 | 🎵 [Arjun](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/cd8534eb02d4e295.wav) | Y |  |\r\n-| 06 | 🎵 [Athina](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/59f1771897da72d1.wav) | Y |  |\r\n-| 07 | 🎵 [Ava](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/76dc76cf370e8d30.wav)^1 ^ | Y | en-US - English (US) |\r\n-| 08 | 🎵 [Blessica](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ce2bdba0b5b80105.wav) | Y |  |\r\n-| 09 | 🎵 [Dalia](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2e85733b5c851222.wav) | Y |  |\r\n-| 10 | 🎵 [Diya](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5908b5cfd1247ee1.wav) | Y | hi-IN - Hindi (India) |\r\n-| 11 | 🎵 [Florian](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/a9dcb83eef8018e5.wav) | Y | de-DE - German (Germany) |\r\n-| 12 | 🎵 [Gadis](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/edb0f7db412e1bb6.wav) | Y |  |\r\n-| 13 | 🎵 [Giuseppe](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/8ea04653132d2b6a.wav) | Y |  |\r\n-| 14 | 🎵 [Hyunsu](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/24a766ff9e761466.wav) | Y |  |\r\n-| 15 | 🎵 [Isabella](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ba55a9d5c9d78e3d.wav) | Y | it-IT - Italian (Italy) |\r\n-| 16 | 🎵 [Jorge](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/403575a451ca3bf2.wav) | Y |  |\r\n-| 17 | Mariela | Y |  |\r\n-| 18 | 🎵 [Masaru](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/91d84257457e6efc.wav) | Y |  |\r\n-| 19 | 🎵 [Meera](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/6fd584f9d50c9a45.wav) | Y | hi-IN - Hindi |\r\n-| 20 | Nadira | Y |  |\r\n-| 21 | 🎵 [Nanami](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/1900643fce2d9968.wav) | Y |  |\r\n-| 22 | 🎵 [Ollie](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/9381153e68254f72.wav) | Y | en-GB - English (United Kingdom) |\r\n-| 23 | 🎵 [Osman](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/4a1f3c0b0d6744a5.wav) | Y |  |\r\n-| 24 | 🎵 [Remy](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/845af550721d91bd.wav) | Y | fr-FR - French (France) |\r\n-| 25 | 🎵 [Seraphina](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2be05baa1a93d733.wav) | Y | de-DE - German (Germany) |\r\n-| 26 | 🎵 [Siennatopaz](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7ca1b390392076cb.wav) | N | en-AU - English (Australia) |\r\n-| 27 | 🎵 [Sonia](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/313967fd6dce703a.wav) | Y |  |\r\n-| 28 | 🎵 [SunHi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/bf0f9feea4890a67.wav) | Y |  |\r\n-| 29 | 🎵 [Sylvie](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/224d84b1abc2ca72.wav) | Y |  |\r\n-| 30 | Tessa | N | en-US - English (United States) |\r\n-| 31 | 🎵 [Thalita](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/c401a47404d465bb.wav) | Y | pt-BR - Portuguese (Brazil) |\r\n-| 32 | 🎵 [Thierry](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7fd3fe8bb32c6c4d.wav) | Y |  |\r\n-| 33 | 🎵 [Tristan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/24c5decabb66554c.wav) | Y |  |\r\n-| 34 | 🎵 [Tyler](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/c5e80be5762456ea.wav) | Y |  |\r\n-| 35 | 🎵 [Vivienne](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/fc1381f6f4ad5878.wav) | Y |  |\r\n-| 36 | 🎵 [William](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/1a6341780b08d409.wav) | Y |  |\r\n-| 37 | 🎵 [Xiaoqi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2557618e5d7ef0fb.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n-| 38 | 🎵 [Xiaoxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5386fbd85fec2a30.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n-| 39 | 🎵 [Ximena](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5c0ab10bfbdf65f6.wav) | Y | es-ES - Spanish (Spain) |\r\n-| 40 | 🎵 [Yasmin](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/3cd089d65d1d3cab.wav) | Y |  |\r\n-| 41 | 🎵 [Yunfan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ae8a9d8e9887231e.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n-| 42 | 🎵 [Yunxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d7132d65af0021a.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n-\r\n-1. Ava is the default voice and is recommended for all languages that don't have an optimized voice.\r\n+| 02 | Agnieszka | Y | pl-PL - Polish (Poland) |\r\n+| 03 | Alina | Y | ro-RO - Romanian (Romania) |\r\n+| 04 | Anahit | Y | hy-AM - Armenian (Armenia) |\r\n+| 05 | 🎵 [Andrew](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d788fa6d3b13b1d.wav) | Y | en-US - English (US) |\r\n+| 06 | 🎵 [Angelo](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/f0c42d76d5138945.wav) | Y |  |\r\n+| 07 | Anne | Y | fr-BE - French (Belgium) |\r\n+| 08 | Anu | Y | et-EE - Estonian (Estonia) |\r\n+| 09 | Arabella | Y | es-ES - Spanish (Spain, International) |\r\n+| 10 | 🎵 [Ardi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/e4324afae88363bc.wav) | Y |  |\r\n+| 11 | 🎵 [Arjun](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/cd8534eb02d4e295.wav) | Y |  |\r\n+| 12 | 🎵 [Athina](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/59f1771897da72d1.wav) | Y |  |\r\n+| 13 | 🎵 [Ava](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/76dc76cf370e8d30.wav)^See Note 1^ | Y | en-US - English (US) |\r\n+| 14 | 🎵 [Blessica](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ce2bdba0b5b80105.wav) | Y |  |\r\n+| 15 | Christel | Y | da-DK - Danish (Denmark) |\r\n+| 16 | 🎵 [Dalia](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2e85733b5c851222.wav) | Y |  |\r\n+| 17 | Dila | Y | fa-IR - Persian (Iran) |\r\n+| 18 | 🎵 [Diya](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5908b5cfd1247ee1.wav) | Y | hi-IN - Hindi (India) |\r\n+| 19 | Emily | Y | en-IE - English (Ireland) |\r\n+| 20 | Emma | Y | en-CA - English (Canada) |\r\n+| 21 | Everita | Y | lv-LV - Latvian (Latvia) |\r\n+| 22 | Fenna | Y | nl-NL - Dutch (Netherlands) |\r\n+| 23 | 🎵 [Florian](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/a9dcb83eef8018e5.wav) | Y | de-DE - German (Germany) |\r\n+| 24 | Gabrijela | Y | hr-HR - Croatian (Croatia) |\r\n+| 25 | 🎵 [Gadis](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/edb0f7db412e1bb6.wav) | Y |  |\r\n+| 26 | Ghalib | Y | ur-PK - Urdu (Pakistan) |\r\n+| 27 | 🎵 [Giuseppe](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/8ea04653132d2b6a.wav) | Y |  |\r\n+| 28 | Gudrun | Y | is-IS - Icelandic (Iceland) |\r\n+| 29 | Hamed | Y | ar-SA - Arabic (Saudi Arabia) |\r\n+| 30 | Hila | Y | he-IL - Hebrew (Israel) |\r\n+| 31 | HoaiMy | Y | vi-VN - Vietnamese (Vietnam) |\r\n+| 32 | Hoda | Y | ar-EG - Arabic (Egypt) |\r\n+| 33 | HsiaoChen | Y | zh-TW - Chinese (Traditional, Taiwan) |\r\n+| 34 | 🎵 [Hyunsu](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/24a766ff9e761466.wav) | Y |  |\r\n+| 35 | Ingrid | Y | de-AT - German (Austria) |\r\n+| 36 | 🎵 [Isabella](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ba55a9d5c9d78e3d.wav) | Y | it-IT - Italian (Italy) |\r\n+| 37 | Iselin | Y | nb-NO - Norwegian Bokmål (Norway) |\r\n+| 38 | Joana | Y | ca-ES - Catalan (Spain) |\r\n+| 39 | 🎵 [Jorge](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/403575a451ca3bf2.wav) | Y |  |\r\n+| 40 | Kalina | Y | bg-BG - Bulgarian (Bulgaria) |\r\n+| 41 | Leah | Y | en-ZA - English (South Africa) |\r\n+| 42 | Leni | Y | de-CH - German (Switzerland) |\r\n+| 43 | Mariela | Y |  |\r\n+| 44 | 🎵 [Masaru](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/91d84257457e6efc.wav) | Y |  |\r\n+| 45 | 🎵 [Meera](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/6fd584f9d50c9a45.wav) | Y | hi-IN - Hindi |\r\n+| 46 | Nadira | Y |  |\r\n+| 47 | 🎵 [Nanami](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/1900643fce2d9968.wav) | Y |  |\r\n+| 48 | Noemi | Y | hu-HU - Hungarian (Hungary) |\r\n+| 49 | 🎵 [Ollie](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/9381153e68254f72.wav) | Y | en-GB - English (United Kingdom) |\r\n+| 50 | Ona | Y | lt-LT - Lithuanian (Lithuania) |\r\n+| 51 | 🎵 [Osman](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/4a1f3c0b0d6744a5.wav) | Y |  |\r\n+| 52 | PerlaCourante | Y | zh-HK - Chinese (Traditional, Hong Kong SAR) |\r\n+| 53 | Petra | Y | sl-SI - Slovenian (Slovenia) |\r\n+| 54 | Premwadee | Y | th-TH - Thai (Thailand) |\r\n+| 55 | 🎵 [Remy](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/845af550721d91bd.wav) | Y | fr-FR - French (France) |\r\n+| 56 | Rosa | Y | en-PH - English (Philippines) |\r\n+| 57 | Sapna | Y | kn-IN - Kannada (India) |\r\n+| 58 | Seda | Y | tr-TR - Turkish (Turkey) |\r\n+| 59 | Selma | Y | fi-FI - Finnish (Finland) |\r\n+| 60 | 🎵 [Seraphina](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2be05baa1a93d733.wav) | Y | de-DE - German (Germany) |\r\n+| 61 | 🎵 [Siennatopaz](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7ca1b390392076cb.wav) | N | en-AU - English (Australia) |\r\n+| 62 | Sofia | Y | pt-PT - Portuguese (Portugal) |\r\n+| 63 | Sofie | Y | sv-SE - Swedish (Sweden) |\r\n+| 64 | 🎵 [Sonia](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/313967fd6dce703a.wav) | Y |  |\r\n+| 65 | Sophie | Y | sr-RS - Serbian (Serbia) |\r\n+| 66 | 🎵 [SunHi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/bf0f9feea4890a67.wav) | Y |  |\r\n+| 67 | 🎵 [Sylvie](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/224d84b1abc2ca72.wav) | Y |  |\r\n+| 68 | Tessa | N | en-US - English (United States) |\r\n+| 69 | 🎵 [Thalita](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/c401a47404d465bb.wav) | Y | pt-BR - Portuguese (Brazil) |\r\n+| 70 | 🎵 [Thierry](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7fd3fe8bb32c6c4d.wav) | Y | fr-CA - French (Canada) |\r\n+| 71 | 🎵 [Tristan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/24c5decabb66554c.wav) | Y |  |\r\n+| 72 | 🎵 [Tyler](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/c5e80be5762456ea.wav) | Y |  |\r\n+| 73 | Valluvar | Y | ta-IN - Tamil (India) |\r\n+| 74 | Viktoria | Y | sk-SK - Slovak (Slovakia) |\r\n+| 75 | 🎵 [Vivienne](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/fc1381f6f4ad5878.wav) | Y |  |\r\n+| 76 | Vlasta | Y | cs-CZ - Czech (Czechia) |\r\n+| 77 | 🎵 [William](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/1a6341780b08d409.wav) | Y |  |\r\n+| 78 | 🎵 [Xiaoqi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2557618e5d7ef0fb.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n+| 79 | 🎵 [Xiaoxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5386fbd85fec2a30.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n+| 80 | 🎵 [Ximena](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5c0ab10bfbdf65f6.wav) | Y | es-ES - Spanish (Spain) |\r\n+| 81 | 🎵 [Yasmin](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/3cd089d65d1d3cab.wav) | Y |  |\r\n+| 82 | 🎵 [Yunfan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ae8a9d8e9887231e.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n+| 83 | 🎵 [Yunxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d7132d65af0021a.wav) | Y | zh-CN - Chinese (Simplified, PRC) |\r\n+\r\n+#### Notes\r\n+\r\n+1. Ava is the default voice and is recommended for all languages that don't have an optimized voice. ↩\r\n \r\n ##### Voice inputs\r\n \r\n",
+      "baseCommitSha": "9f8baafd459786d1ec3c716e82c65404a2f7120e",
+      "commitSha": "b4d2bdefe5efa864a56a3a8f556059d31e542360",
+      "commitMessage": "Mirror Learn: 12 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-21 22:35:05 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/aa-cq-setup-teams-phone-agent.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-teams-phone-agent",
+      "eventId": "teams-docs:b4d2bdefe5efa864a56a3a8f556059d31e542360:modified:Teams/aa-cq-setup-teams-phone-agent.md",
+      "firstSeenAt": "2026-12-22T02:29:56.396Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Teams Phone Agent voice catalog expands to 83 voices",
+        "summary": "The documentation now lists 83 supported voices, including 42 new voices, with names and some audio samples added to the language tables.",
+        "adminImpact": "Administrators can review the expanded voice catalog when selecting voices for Teams Phone Agent deployments.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/migration-from-teams.md",
+      "status": "modified",
+      "additions": 56,
+      "deletions": 10,
+      "changes": 66,
+      "patch": "diff --git a/Teams/migration-from-teams.md b/Teams/migration-from-teams.md\nindex 5bd7a7e..88ff3b0 100644\n--- a/Teams/migration-from-teams.md\n+++ b/Teams/migration-from-teams.md\n@@ -46,7 +46,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Sky\n \n Microsoft supports customer choice, including enabling the export of data at no charge when switching from Teams to another provider. For any customer who prefers to use Teams Export APIs, refer to Access the Teams Export APIs.\r\n \r\n-In addition to the APIs, Teams now offers a brand-new data export tool for small to medium-sized customers to export data when switching. This tool allows for unlimited exports during a 90-day period with just a single action in the Teams admin center. For more information about how to use the tool, see Steps to access the Teams data export tool.\r\n+In addition to the APIs, Teams now offers a brand-new data export tool for small- to medium-sized customers to export data when switching. This tool allows for unlimited exports during a 90-day period with just a single action in the Teams admin center. For more information about how to use the tool, see Steps to access the Teams data export tool.\r\n \r\n Note\r\n \r\n@@ -80,25 +80,71 @@ When you start exporting data or when an export is in progress, any new data cre\n \r\n ### Step-by-step: Using the Teams data export tool\r\n \r\n-Note\r\n+Using the new Teams Admin Center dashboard\r\n+\r\n+[![Screenshot of the Microsoft Teams admin center, showing the New dashboard option toggled on.](media/export/teams-data-export-toggle-to-disable-classic-portal.png)](media/export/teams-data-export-toggle-to-disable-classic-portal.png#lightbox)\r\n+\r\n+1. Locate the **Teams data export tool** in the **Teams admin center**.\r\n+\r\n+    Sign in to the **Microsoft Teams admin center** as a Global Administrator. On the **Dashboard**, locate the **Edit** option inside the **Quick links** section.\r\n+\r\n+    [![Screenshot of the Microsoft Teams admin center, highlighting the edit section inside the quick links section for the new dashboard.](media/export/teams-export-v2-edit-button.png)](media/export/teams-export-v2-edit-button.png#lightbox)\r\n+2. Add the **Teams data export** quick link to the dashboard.\r\n+\r\n+    In the **Quick links** right-side panel, click on the + icon next to **Teams data export** under **Quick links available to add** and click on **Close**.\r\n+\r\n+    [![Screenshot of the Microsoft Teams admin center, showing the quick links right-side panel, highlighting the Teams data export option under the Quick links available to add section.](media/export/teams-v2-quick-links-to-add.png)](media/export/teams-v2-quick-links-to-add.png#lightbox)\r\n+3. Open the **Teams data export tool** panel.\r\n+\r\n+    Click on **Teams data export** inside the **Quick links section**.\r\n+\r\n+    [![Screenshot of the Microsoft Teams admin center, highlighting the Teams Data Export option inside the quick links section for the new dashboard.](media/export/teams-export-v2-export-panel.png)](media/export/teams-export-v2-export-panel.png#lightbox)\r\n+4. Select the export scope and start the export.\r\n+\r\n+    In the **Teams data export** right-side panel, select the desired **date range** (for example, *Entire history*), and then select **Export** to begin the data export process.\r\n+\r\n+    [![Screenshot of the Microsoft Teams data export panel and date range experience.](media/export/teams-export-v2-entire-history.png)](media/export/teams-export-v2-entire-history.png#lightbox)\r\n+5. Review the permissions prompt.\r\n \r\n-The **Teams data export tool** widget is only available for the classic Microsoft Teams admin center dashboard. To switch to the classic portal, toggle off the 'New Dashboard' option:\r\n+    When initiating the export, you will see a **permissions request** screen for the *Teams Data Export Tool*. The tool requests read-only access required to export **Teams** data, such as chats, channels, meetings, and related metadata.\r\n \r\n-[![Screenshot of the Microsoft Teams admin center, showing the New dashboard toggle.](media/export/teams-data-export-toggle-to-disable-classic-portal.png)](media/export/teams-data-export-toggle-to-disable-classic-portal.png#lightbox)\r\n+    [![Screenshot of the Microsoft Teams data export panel and permissions experience.](media/export/teams-export-v2-permissions-screen.png)](media/export/teams-export-v2-permissions-screen.png#lightbox)\r\n+6. Monitor export progress.\r\n+\r\n+    After the export is initiated, the **Teams data export** panel shows the current status (for example, *Preparing the data*). Once the export is complete, a download button will be made available for a limited time.\r\n+\r\n+    [![Screenshot of the Microsoft Teams data export status experience in the new dashboard.](media/export/teams-data-export-v2-preparing-data.png)](media/export/teams-data-export-v2-preparing-data.png#lightbox)\r\n+7. Download the exported data.\r\n+\r\n+    Once the export is complete, a **Download** button appears with the export file (in .zip format). Select **Download** to retrieve the exported data.\r\n+\r\n+    [![Screenshot of the Microsoft Teams data export download button.](media/export/teams-export-v2-download-ready.png)](media/export/teams-export-v2-download-ready.png#lightbox)\r\n+\r\n+Using the legacy Teams Admin Center dashboard\r\n+\r\n+[![Screenshot of the Microsoft Teams admin center, showing the New dashboard option toggled off.](media/export/teams-admin-center-legacy-dashboard.png)](media/export/teams-admin-center-legacy-dashboard.png#lightbox)\r\n \r\n 1. Locate the **Teams data export tool** in the **Teams admin center**. Sign in to the **Microsoft Teams admin center** as a Global Administrator. On the **Dashboard**, locate the **Teams data export card**.\r\n \r\n     [![Screenshot of the Microsoft Teams admin center, showing the Teams data export experience.](media/export/teams-data-export-1.png)](media/export/teams-data-export-1.png#lightbox)\r\n-2. Select the export scope and start the export In the **Teams data export card**, select the desired **date range** (for example, *Entire history*), and then select **Export** to begin the data export process.\r\n+2. Select the export scope and start the export.\r\n+\r\n+    In the **Teams data export card**, select the desired **date range** (for example, *Entire history*), and then select **Export** to begin the data export process.\r\n \r\n     [![Screenshot of the Microsoft Teams data export card and date range experience.](media/export/teams-data-export-button-2.png)](media/export/teams-data-export-button-2.png#lightbox)\r\n-3. Review the permissions prompt When initiating the export, you will see a **permissions request** screen for the *Teams Data Export Tool*. The tool requests read-only access required to export **Teams** data, such as chats, channels, meetings, and related metadata.\r\n+3. Review the permissions prompt.\r\n+\r\n+    When initiating the export, you will see a **permissions request** screen for the *Teams Data Export Tool*. The tool requests read-only access required to export **Teams** data, such as chats, channels, meetings, and related metadata.\r\n \r\n     [![Screenshot of the Microsoft Teams data export card and permissions and accept experience.](media/migration-from-teams/teams-data-export-accept-3.png)](media/migration-from-teams/teams-data-export-accept-3.png#lightbox)\r\n-4. Monitor export progress After the export is initiated, the **Teams data export** card shows the current status (for example, *Preparing the data*). Once the export is complete, a download link will be made available for a limited time.\r\n+4. Monitor export progress.\r\n+\r\n+    After the export is initiated, the **Teams data export** card shows the current status (for example, *Preparing the data*). Once the export is complete, a download link will be made available for a limited time.\r\n+\r\n+    [![Screenshot of the Microsoft Teams data export status experience in the legacy dashboard.](media/export/teams-data-export-progress-4.png)](media/export/teams-data-export-progress-4.png#lightbox)\r\n+5. Download the exported data.\r\n \r\n-    [![Screenshot of the Microsoft Teams data export status experience.](media/export/teams-data-export-progress-4.png)](media/export/teams-data-export-progress-4.png#lightbox)\r\n-5. Download the exported data Once the export is complete, navigate to **Analytics & reports** &gt; **Usage reports**, and select the **Downloads** tab. When the export is ready, a **Download link** appears with the export file (in .zip format). Select **Download** to retrieve the exported data.\r\n+    Once the export is complete, navigate to **Analytics & reports** &gt; **Usage reports**, and select the **Downloads** tab. When the export is ready, a **Download link** appears with the export file (in .zip format). Select **Download** to retrieve the exported data.\r\n \r\n     [![Screenshot of the Microsoft Teams data export download link.](media/export/teams-data-export-files-5.png)](media/export/teams-data-export-files-5.png#lightbox)\r\n \r\n@@ -143,7 +189,7 @@ To export meeting transcript links, an administrator must enable Microsoft Graph\n | /teams/{teamId}/teamInstalledApps\\_{teamId}.json | List of installed apps of a team | [List apps in team](/en-us/graph/api/team-list-installedapps) |\r\n | /teams/{teamId}/groupEvents\\_{teamdId}.json | List of meetings for a team | [List calendarView](/en-us/graph/api/calendar-list-calendarview) |\r\n | /teams/{teamId}/channels\\_{teamId}.json | List of channels for a team | [List allChannels](/en-us/graph/api/team-list-allchannels) |\r\n-| /teams/{teamId}/channels/{channelId}/channelMembers.json | List of members of a channel (Only available for shared and private channels; standard channel members are the same as teams member.) | [List members of a channel](/en-us/graph/api/channel-list-members) |\r\n+| /teams/{teamId}/channels/{channelId}/channelMembers.json | List of members of a channel. (Only available for shared and private channels; standard channel members are the same as teams member.) | [List members of a channel](/en-us/graph/api/channel-list-members) |\r\n | /meetings/questionsAndAnswers.json | List of questions, answers, and reactions from meetings | [List Q&A Messages in a Meeting](/en-us/graph/api/resources/onlinemeetingengagementconversation) |\r\n \r\n ## Access the Teams Export APIs\r\n",
+      "baseCommitSha": "9f8baafd459786d1ec3c716e82c65404a2f7120e",
+      "commitSha": "b4d2bdefe5efa864a56a3a8f556059d31e542360",
+      "commitMessage": "Mirror Learn: 12 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-21 22:35:05 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/migration-from-teams.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/migration-from-teams",
+      "eventId": "teams-docs:b4d2bdefe5efa864a56a3a8f556059d31e542360:modified:Teams/migration-from-teams.md",
+      "firstSeenAt": "2026-12-22T02:29:56.403Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Teams data export instructions now cover the new admin center dashboard",
+        "summary": "The documentation adds steps for adding and using Teams data export from the new Teams admin center dashboard, including permissions, progress monitoring, and ZIP download. Legacy dashboard instructions remain available.",
+        "adminImpact": "Administrators can access exports from the new dashboard, but must sign in as a Global Administrator and approve the tool’s read-only permissions prompt.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/rooms/certified-hardware.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "patch": "diff --git a/Teams/rooms/certified-hardware.md b/Teams/rooms/certified-hardware.md\nindex ca1992a..f049a93 100644\n--- a/Teams/rooms/certified-hardware.md\n+++ b/Teams/rooms/certified-hardware.md\n@@ -274,6 +274,7 @@ The following devices are certified under the Microsoft Teams Rooms peripherals\n | [Owl Labs Meeting Owl 5 Pro](https://owllabs.com/products/meeting-owl-5-pro) | 6.9.36.7 |  |  |  |  |\r\n | [Panasonic 360 degree camera speakerphone PressIT360](https://docs.connect.panasonic.com/prodisplays/products/ty-csp1/) | 0.0.7904.54 |  |  |  |  |\r\n | [Panasonic AW-UE4 camera](https://pro-av.panasonic.net/products/aw-ue4/) | 02.03 |  |  |  |  |\r\n+| [Panasonic AW-UE20 camera](https://pro-av.panasonic.net/products/aw-ue20/) | V1.47 |  |  |  |  |\r\n | [Polycom Studio Soundbar](https://www.polycom.com/hd-video-conferencing/room-video-systems/polycom-studio.html) | 1.1.2.000570 |  |  |  |  |\r\n | [Poly Sync 40](https://www.poly.com/us/en/products/phones/sync/sync-40) | 0.0.94.1461 |  |  |  |  |\r\n | [Poly Sync 60](https://www.poly.com/us/en/products/phones/sync/sync-60) | 0.0.150.1671 |  |  |  |  |\r\n",
+      "baseCommitSha": "9f8baafd459786d1ec3c716e82c65404a2f7120e",
+      "commitSha": "b4d2bdefe5efa864a56a3a8f556059d31e542360",
+      "commitMessage": "Mirror Learn: 12 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-21 22:35:05 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/rooms/certified-hardware.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/rooms/certified-hardware",
+      "eventId": "teams-docs:b4d2bdefe5efa864a56a3a8f556059d31e542360:modified:Teams/rooms/certified-hardware.md",
+      "firstSeenAt": "2026-12-22T02:29:56.410Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Panasonic AW-UE20 camera added to certified hardware",
+        "summary": "The certified hardware documentation now lists the Panasonic AW-UE20 camera with version V1.47.",
+        "adminImpact": "Administrators evaluating Teams Rooms camera hardware can reference this newly listed model and version. No action is required.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/vdi-2.md",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 3,
+      "changes": 9,
+      "patch": "diff --git a/Teams/vdi-2.md b/Teams/vdi-2.md\nindex ab2f8c4..fe65ba6 100644\n--- a/Teams/vdi-2.md\n+++ b/Teams/vdi-2.md\n@@ -15,7 +15,7 @@ author: DivySri-RK\n ms.author: divyasrirk\n manager: jtremper\n ms.topic: article\n-ms.date: 2026-12-14T00:00:00Z\n+ms.date: 2026-12-18T00:00:00Z\n ms.service: msteams\n ms.subservice: msteams-admin\n audience: admin\n@@ -54,7 +54,7 @@ The new VDI solution for Teams is a new architecture for optimizing the delivery\n | Azure Virtual Desktop/Windows 365 | -Windows App for Windows: 2.0.352.0-Remote Desktop Client for Windows: No longer supported. Upgrade to the latest Windows App.-Windows App for MAC: 11.3.4 Non-App Store version. Users must use the stand-alone .pkg file, which can auto-update. Store version isn't supported.-Evergreen link to the latest MAU client: https://aka.ms/RDMacMAU |\r\n | Citrix | -Virtual Desktop Agent (VDA): 2203 Long Term Service Release (LTSR) Cumulative Update (CU) 3 or 2305 Current Release (CR)-Citrix Workspace app (CWA) for Windows: 2203 LTSR (any cumulative update), 2402 LTSR, or 2302 CR.-MsTeamsPluginCitrix: 2024.41.1.1 (for Windows)-Citrix Workspace app for MAC: 2508.10 -MsTeamsPluginCitrix: 2025.49.x.x (for MAC) https://aka.ms/macplugin-[Only CWA versions not at End of Life are supported](https://www.citrix.com/support/product-lifecycle/workspace-app.html) |\r\n | Amazon WorkSpaces | Client 5.31.0.5733. WSP (Server Agent) 2.1.0.1840 |\r\n-| Omnissa Horizon | Client for Windows 8.17 or higher |\r\n+| Omnissa Horizon | Client for Windows 8.17 or higherClient for MAC 2609.1 |\r\n | Endpoint | -Windows 10 1809 (SlimCore minimum requirement)-[Windows Enterprise Long Term Service Channel](/en-us/windows/whats-new/ltsc/overview#the-long-term-servicing-channel-ltsc) Thin clients on Windows 10 2019/2021, or Windows 11 2024 are supported-GPOs must not block MSIX installations (see Step 3: SlimCore MSIX staging and registration on the endpoint) -Minimum CPU: Intel Celeron (or equivalent) @ 1.10 GHz, four Cores, Minimum RAM: 4 GB-macOS 14, 15 or 26 (requires CWA 2511) |\r\n \r\n ## Components\r\n@@ -215,7 +215,7 @@ For **App Control for Business and AppLocker**, make sure there's no blocking co\n \r\n Note\r\n \r\n-Mac is now rolled out 100% to General Availability for AVD/W365 and Citrix environments.\r\n+Mac is now rolled out 100% to General Availability for AVD/W365 and Citrix environments, and public preview for Omnissa.\r\n \r\n Users that meet the minimum requirements described earlier in this article can be optimized using the new architecture (SlimCore-based).\r\n \r\n@@ -223,6 +223,8 @@ AVD and Windows 365 customers must use the nonstore Windows App version (also kn\n \r\n For Citrix customers, CWA 2508.10 can present a User Interface upon installation that prompts the user to install the Plugin, but this flow requires user action. CWA 2603 also supports plugin deployment via Global App Config Service, or the Virtual Channel Plugin Download Manager policy in Citrix Studio. CWA 2609 will automatically install the Plugin. Administrators can also deploy the Plugin using other tools like JAMF.\r\n \r\n+For Omnissa customers, Horizon Client 2609.1 bundles the Teams Plugin and can optimize users in Public Preview ring.\r\n+\r\n Important\r\n \r\n - The Plugin is in charge of virtual channel establishment and automatic and silent media engine installation on the Mac device.\r\n@@ -792,6 +794,7 @@ If both endpoints are the same type (for example, a person-to-person call), firs\n ## Known issues\r\n \r\n - For Omnissa (Windows), Citrix/AVD (Mac) and Citrix/AVD (Windows endpoints in Public Preview), Presenter (and by extension, the viewer) might experience mouse dragging or cursor lag while app sharing. If the presenter stops and reinitiates app sharing, the lag is not present anymore. This is fixed in Teams 26149.x.x.x or higher.\r\n+- Coexistence of Citrix HDX Plus and Windows 365 on the same virtual machine is not supported (in other words, the presence of the VDA stack and RD Agent stack in the same vm will cause Teams to fail to optimize if the user switches from Workspace app to Windows app or vice versa).\r\n - For Omnissa (Windows), Citrix/AVD (Mac) and Citrix/AVD (Windows endpoints in Public Preview), anonymous VDI users trying to join a meeting that has Captcha enabled are not able to share their screens.\r\n - For voice or face recognition enrollment (Teams/Settings/Recognition), users can't change the camera/mic from the drop-down menu. It will always use the default system devices that are available to the Virtual Desktop through the RDP/HDX/Blast/DCV protocol itself. Therefore, Administrators have to ensure the VM/Teams has access to them by configuring the respective policies for peripheral redirection.\r\n - Volume mixer under System/Settings/Sound in the virtual machine can't control volume levels if Teams is optimized. Users must rely on the built-in volume sliders in Teams audio settings, or the volume mixer on the endpoint itself.\r\n",
+      "baseCommitSha": "9f8baafd459786d1ec3c716e82c65404a2f7120e",
+      "commitSha": "b4d2bdefe5efa864a56a3a8f556059d31e542360",
+      "commitMessage": "Mirror Learn: 12 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-21 22:35:05 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/vdi-2.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/vdi-2",
+      "eventId": "teams-docs:b4d2bdefe5efa864a56a3a8f556059d31e542360:modified:Teams/vdi-2.md",
+      "firstSeenAt": "2026-12-22T02:29:56.418Z",
+      "englishSummary": {
+        "category": "Public preview",
+        "headline": "Omnissa Horizon Mac support and VDI coexistence guidance added",
+        "summary": "The VDI documentation now lists Omnissa Horizon Client 2609.1, which bundles the Teams Plugin for Mac optimization. It also warns that Citrix HDX Plus and Windows 365 must not coexist on the same virtual machine because switching clients can cause optimization to fail.",
+        "adminImpact": "Use Horizon Client 2609.1 for the documented Omnissa Mac scenario, and avoid installing Citrix HDX Plus and Windows 365 on the same VM.",
+        "actionRequired": true,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1602135",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-21",
+      "title": "Generate workflow field values with AI",
+      "summary": "AI in Microsoft Teams Workflows app will generate values for supported fields using natural language descriptions and prior workflow data, enabling dynamic workflows with less manual setup. This feature rolls out worldwide mid to late January 2027, requires no admin action, and aligns with existing data policies.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1602135/",
+      "originalUrl": "https://mc.merill.net/message/MC1602135",
+      "body": "<p><b>What and why</b></p><p>When building workflows in the Workflows app in Microsoft Teams, you can use AI to generate values for supported fields. Simply describe what you want in natural language, and AI uses information available from earlier steps in your workflow to generate the value when the workflow runs. This makes it easier to create dynamic, context-aware workflows without having to manually find and configure the right dynamic content.</p><p></p><p><b>Rollout schedule</b></p><p>General Availability (Worldwide): We will begin rolling out on mid January 2027 and expect to complete by late January 2027.</p><p></p><p><b>Impact on your organization</b></p><p>Users will be able to create more dynamic workflows with less manual configuration. Instead of finding and inserting dynamic content for supported fields, users can describe the value they want in natural language. AI will use information available from earlier steps in the workflow to generate the value when the workflow runs.</p><p>This capability is available when building workflows in the Workflows app in Microsoft Teams and does not change existing workflows unless a user chooses to configure a supported field using AI.</p><p></p><p><b>Action required / Recommendations</b></p><p>No admin action is required to prepare for this feature. You may want to inform users who create workflows in Microsoft Teams about this new AI-assisted option for configuring supported workflow fields.</p><p><b>Compliance considerations</b></p><p>This AI-assisted field-generation capability uses information already available within the user's own workflow (from earlier steps) to populate supported fields - it does not introduce new external data storage or processing. Organizations should confirm this usage aligns with their existing AI and workflow data handling policies.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "New feature"
+      ],
+      "startDate": "2026-12-21T21:14:15Z",
+      "endDate": "2027-04-01T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-21T21:15:39.373Z",
+      "version": "2026-12-21T21:15:39.373Z",
+      "eventId": "message-center:MC1602135:2026-12-21T21:15:39.373Z",
+      "firstSeenAt": "2026-12-22T02:30:19.464Z"
+    },
+    {
+      "id": "MC1602122",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-21",
+      "title": "Add Microsoft 365 Copilot to your Teams Workflows",
+      "summary": "Microsoft 365 Copilot will be integrated into Teams Workflows by late February 2027, enabling users to automate content summarization, generation, and transformation with options for human review. No admin action is needed, but organizations should update user guidance and review AI data policies accordingly.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1602122/",
+      "originalUrl": "https://mc.merill.net/message/MC1602122",
+      "body": "<p><b>What and why</b></p><p>Create more intelligent automations in the Workflows app in Teams by adding Microsoft 365 Copilot to your automated processes. Use prebuilt templates or build your own workflows with Copilot to summarize, generate, and transform content, with the ability to include human review and approval where needed.</p><p></p><p><b>Rollout schedule</b></p><p>General Availability (Worldwide): We will begin rolling out on late January 2027 and expect to complete by late February 2027.</p><p></p><p><b>Impact on your organization</b></p><p>Users will be able to incorporate Microsoft 365 Copilot directly into workflows created in the Workflows app in Microsoft Teams. This enables workflows to use Copilot to summarize information, generate content, and transform data as part of an automated process.</p><p>Users can start from prebuilt templates or add Copilot when building their own workflows. Human review and approval can also be included when needed, helping organizations keep people in control of AI-generated outputs before subsequent actions are taken.</p><p></p><p><b>Action required / Recommendations</b></p><p>No admin action is required to prepare for this feature. You may want to inform users who create workflows in Microsoft Teams about the new Microsoft 365 Copilot capabilities and review your organization's existing guidance for the use of AI-generated content and automated workflows.</p><p><b>Compliance considerations:</b></p><p>This capability uses Microsoft 365 Copilot within the Workflows app to process workflow content (summarizing, generating, and transforming data) under existing Copilot data handling and governance policies. No new data storage locations are introduced. Organizations should review their existing AI/Copilot usage and data handling policies to confirm they cover this workflow integration.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "New feature"
+      ],
+      "startDate": "2026-12-21T21:12:00Z",
+      "endDate": "2027-04-29T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-21T21:13:44.837Z",
+      "version": "2026-12-21T21:13:44.837Z",
+      "eventId": "message-center:MC1602122:2026-12-21T21:13:44.837Z",
+      "firstSeenAt": "2026-12-22T02:30:19.464Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 12,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 12 updated, and 0 removed Microsoft Teams documentation files across 2 documentation areas.",
+    "groups": [
+      {
+        "category": "Feature update",
+        "title": "Microsoft Teams",
+        "summary": "The documentation states that Teams Phone Agent supports 83 voices, including 42 newly supported voices, effective December 21, 2026. The reference now lists 83 supported voices, up from 42, and adds voice names for many language locales. The documentation states that Teams Phone Agent supports 83 voices, including 42 newly supported voices, as of December 21, 2026. Teams Phone Agent now supports 83 voices, including 42 new voices. The documentation states that Teams Phone Agent now supports 83 voices, including 42 new voices, as of December 21, 2026. The documentation states that Teams Phone Agent supports 83 voices, including 42 new voices, as of December 21, 2026. The documentation states",
+        "sourceFiles": [
+          "Teams/aa-cq-plan-overview.md",
+          "Teams/aa-cq-reference-limits-supported-configurations.md",
+          "Teams/aa-cq-setup-teams-phone-agent-agents-queues.md",
+          "Teams/aa-cq-setup-teams-phone-agent-cmdlets.md",
+          "Teams/aa-cq-setup-teams-phone-agent-template-spam-detection.md",
+          "Teams/aa-cq-setup-teams-phone-agent-tools-appointments.md",
+          "Teams/aa-cq-setup-teams-phone-agent-tools-questions-answers.md",
+          "Teams/aa-cq-setup-teams-phone-agent-ubb.md",
+          "Teams/aa-cq-setup-teams-phone-agent.md",
+          "Teams/migration-from-teams.md",
+          "Teams/vdi-2.md"
+        ]
+      },
+      {
+        "category": "Feature update",
+        "title": "Teams Rooms",
+        "summary": "The certified hardware documentation now lists the Panasonic AW-UE20 camera with version V1.47.",
+        "sourceFiles": [
+          "Teams/rooms/certified-hardware.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Feature update",
+        "headline": "Microsoft Teams",
+        "detail": "The documentation states that Teams Phone Agent supports 83 voices, including 42 newly supported voices, effective December 21, 2026. The reference now lists 83 supported voices, up from 42, and adds voice names for many language locales. The documentation states that Teams Phone Agent supports 83 voices, including 42 newly supported voices, as of December 21, 2026. Teams Phone Agent now supports 83 voices, including 42 new voices. The documentation states that Teams Phone Agent now supports 83 voices, including 42 new voices, as of December 21, 2026. The documentation states that Teams Phone Agent supports 83 voices, including 42 new voices, as of December 21, 2026. The documentation states"
+      },
+      {
+        "category": "Feature update",
+        "headline": "Teams Rooms",
+        "detail": "The certified hardware documentation now lists the Panasonic AW-UE20 camera with version V1.47."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}

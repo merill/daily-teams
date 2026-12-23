@@ -29,7 +29,45 @@
     }
   ],
   "deletedFiles": [],
-  "messageCenterItems": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1603751",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-23",
+      "title": "1080p Resolution Support for Microsoft Teams Town Hall Silent Testing",
+      "summary": "Microsoft Teams Town Hall silent tests now support 1080p resolution at 4 Mbps, allowing IT admins to better assess network readiness. This feature will roll out worldwide from mid to late January 2027. No action is required, and no compliance changes are involved.",
+      "product": {
+        "slug": "teams",
+        "name": "Microsoft Teams",
+        "short": "Teams",
+        "learn": "https://learn.microsoft.com/en-us/microsoftteams/",
+        "icon": "teams.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1603751/",
+      "originalUrl": "https://mc.merill.net/message/MC1603751",
+      "body": "<p><b>What and Why:</b></p><p>IT administrators can now select 720p or 1080p (4 Mbps) when scheduling a Microsoft Teams Town Hall silent test through the Teams Admin Center (TAC). This lets organizations test network readiness using the resolution and bitrate planned for an upcoming Town Hall event.</p><p><b>Rollout Schedule:</b></p><p>General Availability (Worldwide): We will begin rolling out in mid January 2027 and expect to complete by late January 2027.</p><p><b>Impact on Your Organization:</b></p><p>Organizations can run Town Hall silent tests at 1080p and 4 Mbps, providing a more representative assessment of network performance and bandwidth requirements. This helps identify possible issues before live events and reduce the risk of disruption.</p><p><b>Action Required/Recommendations:</b></p><p>No action is required. IT administrators may use 1080p silent testing to validate their network readiness before Town Hall events.</p><p><b>Compliance considerations:</b></p><p>No customer data storage or processing changes are described. No changes to existing compliance capabilities or controls are identified.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "New feature"
+      ],
+      "startDate": "2026-12-23T04:49:02Z",
+      "endDate": "2027-04-01T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-23T04:49:02.557Z",
+      "version": "2026-12-23T04:49:02.557Z",
+      "eventId": "message-center:MC1603751:2026-12-23T04:49:02.557Z",
+      "firstSeenAt": "2026-12-23T08:29:03.446Z"
+    }
+  ],
   "summary": {
     "totalCommits": 1,
     "totalFiles": 1,

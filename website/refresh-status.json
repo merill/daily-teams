@@ -1,9 +1,9 @@
 {
-  "lastCheckedAt": "2026-12-23T02:29:22.959Z",
-  "lastContentChangedAt": "2026-12-23T02:29:22.959Z",
-  "nextScheduledAt": "2026-12-23T08:15:00.000Z",
+  "lastCheckedAt": "2026-12-23T08:29:03.463Z",
+  "lastContentChangedAt": "2026-12-23T08:29:03.463Z",
+  "nextScheduledAt": "2026-12-23T14:15:00.000Z",
   "sourceChanges": {
-    "documentation": 1,
-    "messageCenter": 0
+    "documentation": 0,
+    "messageCenter": 1
   }
 }

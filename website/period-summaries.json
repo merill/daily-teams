@@ -1417,13 +1417,19 @@
       }
     },
     "2026-12-23": {
-      "headline": "Teams Phone guidance now identifies which resource account needs additional licensing",
-      "overview": "The updated Teams Phone licensing reference says the resource account performing an external transfer requires the additional license. It also explains that outbound external calls use the resource account that first answered and adds 12 call-flow examples for complex scenarios.",
-      "adminImpact": "Administrators can use the clarified account mapping to identify which resource account needs the additional license during external-transfer and outbound-call flows.",
+      "headline": "Teams Town Hall silent tests add 1080p at 4 Mbps ahead of January rollout",
+      "overview": "Town Hall silent tests now support 1080p at 4 Mbps and are scheduled for worldwide rollout from mid to late January 2027, giving IT administrators a more detailed way to assess network readiness. A Teams Phone licensing reference also clarifies resource-account requirements and outbound-call routing.",
+      "adminImpact": "No action is required for the Town Hall testing update, and the message specifies no compliance changes. Teams Phone administrators can use the clarified call flows to identify which resource account needs the additional license during external transfers and outbound calls.",
       "keyChanges": [
         {
-          "title": "External-transfer licensing and outbound-call flow guidance",
-          "detail": "The reference now specifies the licensing requirement for the resource account performing an external transfer, identifies the first-answering resource account for outbound external calls, and includes 12 call-flow examples.",
+          "title": "Town Hall silent tests gain 1080p network-readiness testing",
+          "detail": "Silent tests now support 1080p resolution at 4 Mbps. The capability will roll out worldwide from mid to late January 2027, enabling IT administrators to better assess network readiness; no action is required.",
+          "product": "Teams",
+          "sourceId": "MC1603751"
+        },
+        {
+          "title": "Teams Phone reference identifies the licensed resource account in external-call flows",
+          "detail": "The updated guidance specifies that the resource account performing an external transfer needs the additional licensing. It also states that outbound external calls use the resource account that first answered and adds 12 call-flow examples.",
           "product": "Teams Phone",
           "sourceId": "doc-2026-12-23-aa-cq-reference-prerequisites-licensing-01"
         }
@@ -1431,11 +1437,11 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-23T02:29:23.167Z",
+      "generatedAt": "2026-12-23T08:29:03.664Z",
       "usage": {
-        "inputTokens": 1031,
-        "outputTokens": 836,
-        "costUsd": 0.001209
+        "inputTokens": 1152,
+        "outputTokens": 732,
+        "costUsd": 0.001109
       }
     }
   },
@@ -1763,49 +1769,49 @@
       }
     },
     "2026-12-21": {
-      "headline": "Teams Phone Agent adds 42 voices, reaching 83 supported options",
-      "overview": "The clearest capability expansion is Teams Phone Agent’s documented voice catalog, which now lists 83 voices, including 42 new voices effective December 21, 2026. Other meaningful updates clarify which resource account needs licensing for external transfers, add a Teams data-export procedure in the new Teams admin center, and warn against an incompatible VDI client combination. Microsoft 365 Copilot is also scheduled to integrate with Teams Workflows by late February 2027.",
-      "adminImpact": "Review the expanded Teams Phone Agent voice catalog, verify licensing for the resource account performing external transfers, and keep Citrix HDX Plus and Windows 365 off the same virtual machine. For Teams data exports, the new dashboard flow requires Global Administrator sign-in and approval of the tool’s read-only permissions prompt. Microsoft says no admin action is required for the planned Teams Workflows Copilot integration, but recommends updating user guidance and reviewing AI data policies.",
+      "headline": "Teams Phone Agent lists 83 voices, with new guidance on export, licensing and VDI",
+      "overview": "Most Teams Phone entries repeat the same substantive update across planning and setup material: Teams Phone Agent now lists 83 supported voices, including 42 new voices effective December 21, 2026. The more distinct administrator-facing items are a Teams data-export procedure through the new Teams admin center dashboard, a resource-account licensing rule for external transfers, a VDI client coexistence warning, and a 4,900-record agent-report limit. Message Center separately schedules Copilot in Teams Workflows for late February 2027 and AI-generated workflow field values for mid-to-late January 2027; both messages say no admin action is required.",
+      "adminImpact": "Review the expanded voice tables when selecting voices for Teams Phone Agent, auto attendants, or call queues. For migration exports, sign in as a Global Administrator, approve the tool's read-only permissions prompt, monitor progress, and download the ZIP from the new dashboard. Confirm that the resource account performing an external transfer has the additional licensing; outbound external calls use the resource account that first answered. For the documented Omnissa Mac VDI scenario, use Horizon Client 2609.1 and do not install Citrix HDX Plus and Windows 365 on the same VM. Expect no agent data when an agent call report contains 4,900 or more records. The upcoming Teams Workflows AI messages require no admin action, although the Copilot announcement advises updating user guidance and​​",
       "keyChanges": [
         {
-          "title": "Teams Phone Agent’s documented voice catalog reaches 83",
-          "detail": "The planning reference now states that Teams Phone Agent supports 83 voices, including 42 newly supported voices, effective December 21, 2026. Administrators can review the expanded catalog when configuring the agent.",
+          "title": "Teams Phone Agent now lists 83 supported voices",
+          "detail": "The setup guidance lists 83 supported voices, including 42 new voices, and adds voice names plus some audio samples to the language tables. Administrators can use the expanded catalog when configuring Teams Phone Agent.",
           "product": "Teams Phone",
-          "sourceId": "doc-2026-12-22-aa-cq-plan-overview-01"
+          "sourceId": "doc-2026-12-22-aa-cq-setup-teams-phone-agent-09"
         },
         {
-          "title": "External-transfer guidance identifies the resource account needing licensing",
-          "detail": "The prerequisites reference specifies that the resource account performing an external transfer needs the additional licensing. It also says outbound external calls use the resource account that first answered and adds 12 call-flow examples.",
-          "product": "Teams Phone",
-          "sourceId": "doc-2026-12-23-aa-cq-reference-prerequisites-licensing-01"
-        },
-        {
-          "title": "Migration guidance adds Teams admin center data-export steps",
-          "detail": "The guide adds steps for adding and using Teams data export from the new Teams admin center dashboard, including permissions, progress monitoring, and ZIP download; legacy dashboard instructions remain. The operator must sign in as a Global Administrator and approve the tool’s read-only permissions prompt.",
+          "title": "Teams data export procedure covers the new admin center dashboard",
+          "detail": "The migration procedure adds steps for adding and using Teams data export from the new Teams admin center dashboard, including permission approval, progress monitoring, and ZIP download; legacy dashboard instructions remain available. The documented flow requires a Global Administrator to sign in and approve the tool's read-only permissions prompt.",
           "product": "Migration",
           "sourceId": "doc-2026-12-22-migration-from-teams-10"
         },
         {
-          "title": "VDI guidance adds Horizon 2609.1 and a client coexistence warning",
-          "detail": "The VDI page lists Omnissa Horizon Client 2609.1, which bundles the Teams Plugin for Mac optimization. It warns that Citrix HDX Plus and Windows 365 must not coexist on the same virtual machine because switching clients can cause optimization to fail.",
+          "title": "External-transfer licensing is tied to the resource account doing the transfer",
+          "detail": "The prerequisites page specifies that the resource account performing an external transfer needs the additional licensing. It also explains that outbound external calls use the resource account that first answered and adds 12 call-flow examples.",
+          "product": "Teams Phone",
+          "sourceId": "doc-2026-12-23-aa-cq-reference-prerequisites-licensing-01"
+        },
+        {
+          "title": "VDI guidance warns against mixing Citrix HDX Plus and Windows 365",
+          "detail": "The page lists Omnissa Horizon Client 2609.1, which bundles the Teams Plugin for Mac optimization. It warns that Citrix HDX Plus and Windows 365 must not coexist on the same virtual machine because switching clients can cause optimization to fail.",
           "product": "Clients",
           "sourceId": "doc-2026-12-22-vdi-2-12"
         },
         {
-          "title": "Copilot integration is scheduled for Teams Workflows by late February",
-          "detail": "The Message Center says Microsoft 365 Copilot will integrate into Teams Workflows by late February 2027, enabling content summarization, generation, and transformation with human-review options. It says no admin action is required while recommending updated user guidance and review of AI data policies.",
-          "product": "Teams",
-          "sourceId": "MC1602122"
+          "title": "Agent-call reports show no agent data at 4,900 records or more",
+          "detail": "When an agent call report contains 4,900 or more agent call records, a not-authorized message is displayed and agent data isn't shown. Administrators should treat that threshold as a reporting availability boundary.",
+          "product": "Analytics",
+          "sourceId": "doc-2026-12-22-aa-cq-report-historical-13"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-23T02:29:23.167Z",
+      "generatedAt": "2026-12-23T08:29:03.664Z",
       "usage": {
-        "inputTokens": 2738,
-        "outputTokens": 7373,
-        "costUsd": 0.009395
+        "inputTokens": 2851,
+        "outputTokens": 10610,
+        "costUsd": 0.013302
       }
     }
   },
@@ -1857,54 +1863,54 @@
       }
     },
     "2026-12": {
-      "headline": "Teams shifts device health monitoring to Pro Management before January retirement",
-      "overview": "Teams is moving device health monitoring out of the Teams admin center by January 2027, with existing TAC rules and alerts not migrating; administrators also face a January 18 eCDN runner-key deadline. The period also brings new meeting AI policy controls, default file attachments in external chats, and explicit Copilot consent for PSTN participants. Much of the remaining supplied material consists of routine documentation maintenance rather than major product change.",
-      "adminImpact": "Rebuild device-state rules, health alerts, and integrations in the Teams Rooms Pro Management portal before the TAC retirement. Generate and configure tenant-specific eCDN runner keys by January 18, 2027, and update automation that references the retiring Copilot meeting policy. Review whether default file attachments in external chats fit organizational policy; Teams PowerShell can disable them if needed. PSTN participants will be prompted to consent and will remain muted until they do.",
+      "headline": "Teams health alerts leave TAC as legacy eCDN runners require keys by January 18",
+      "overview": "December’s highest-impact administrator work centered on control-plane migrations, an eCDN security deadline, and meeting-governance changes. Teams will move device-state rules and health alerts from the Teams admin center to Teams Rooms Pro Management by January 2027 without migrating existing configurations; legacy Microsoft eCDN Silent Test runners need tenant-specific runner keys by January 18. January rollouts also split the Copilot meeting policy, enable external-chat file sharing by default, and add explicit Copilot consent for PSTN participants. Many other entries were metadata, formatting, or link maintenance; a substantive security clarification says weaponizable file protection is enabled by default and that custom extension lists stop automatic updates to Microsoft’s default blocked-extension list.",
+      "adminImpact": "Prioritize the January work: reconfigure TAC device-state and health monitoring in Teams Rooms Pro Management because existing rules and alerts will not migrate; generate and configure tenant-specific eCDN runner keys before January 18; and update scripts that reference the old Copilot meeting policy. Review whether external-chat attachments should be enabled by default and disable the behavior through Teams PowerShell if necessary. Account for the new PSTN consent-and-muting flow in user support guidance. For weaponizable file protection, verify that the default configuration and any custom blocked-extension list match organizational policy.",
       "keyChanges": [
         {
-          "title": "Teams admin center health rules and alerts retire",
-          "detail": "Teams admin center device-state rules and health alerts will retire by January 2027. Monitoring moves to the Teams Rooms Pro Management portal, where administrators must reconfigure alerts and integrations because existing TAC configurations and alerts will not migrate.",
-          "product": "Teams Rooms Pro Management",
+          "title": "Teams device-state rules and health alerts retire from the admin center in January",
+          "detail": "By January 2027, device-state rules and health alerts in the Teams admin center will retire as monitoring moves to Teams Rooms Pro Management. Existing TAC configurations and alerts will not migrate, so administrators must reconfigure alerts and integrations in the new portal. The end-user experience remains unchanged.",
+          "product": "Teams",
           "sourceId": "MC1469551"
         },
         {
-          "title": "Legacy eCDN Silent Test runners require tenant-specific keys",
-          "detail": "By January 18, 2027, legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys. The requirement affects script-based and Direct Runner deployments on Windows and Mac; administrators should generate and configure the keys in the Microsoft eCDN admin portal.",
-          "product": "Microsoft eCDN",
+          "title": "Legacy eCDN Silent Test runners need tenant-specific keys by January 18",
+          "detail": "The requirement covers script-based and Direct Runner deployments on Windows and Mac. Administrators must generate and configure tenant-specific runner keys in the Microsoft eCDN admin portal before the January 18, 2027 enforcement date.",
+          "product": "Teams",
           "sourceId": "MC1575961"
         },
         {
-          "title": "Meeting AI controls replace the Copilot meeting policy",
-          "detail": "Teams is replacing the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI, with rollout beginning in January 2027. Existing settings will be automatically mapped, but scripts and policy references need updating; Microsoft says data processing will not change.",
-          "product": "Teams Meetings and AI",
+          "title": "Teams replaces the Copilot meeting policy with two named controls",
+          "detail": "The January 2027 rollout replaces the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI. Existing settings will be automatically mapped, but administrators should update scripts and inform affected teams. Microsoft says the change does not alter data processing.",
+          "product": "Teams",
           "sourceId": "MC1532253"
         },
         {
-          "title": "External chats get file attachments enabled by default",
-          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats, subject to existing OneDrive and SharePoint sharing policies. Files remain in the sender’s OneDrive, with permissions assigned automatically to chat participants; administrators can disable the capability through Teams PowerShell.",
-          "product": "Teams external chats",
+          "title": "External-chat Attach file and drag-and-drop become default in January",
+          "detail": "Starting January 2027, Attach file and drag-and-drop will be enabled by default in external chats while existing OneDrive and SharePoint sharing policies continue to apply. Files are stored in the sender’s OneDrive with permissions assigned to chat participants; administrators can disable the behavior through Teams PowerShell.",
+          "product": "Teams",
           "sourceId": "MC1479514"
         },
         {
-          "title": "PSTN participants receive explicit Copilot consent prompts",
-          "detail": "Beginning in mid-January 2027, Explicit Consent for Copilot will extend to PSTN participants in meetings and 1:1 calls. A single prompt covers recording, transcription, and Copilot: participants press 1 to consent or 2 to decline, and remain muted until they consent.",
-          "product": "Teams meetings and calling",
+          "title": "Copilot consent expands to PSTN participants in meetings and 1:1 calls",
+          "detail": "From mid-January 2027, consent for recording, transcription, and Copilot will be combined in one prompt. PSTN participants press 1 to consent or 2 to decline and remain muted until consenting, changing the participant flow for these calls.",
+          "product": "Teams",
           "sourceId": "MC1593027"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-23T02:29:23.167Z",
+      "generatedAt": "2026-12-23T08:29:03.664Z",
       "usage": {
-        "inputTokens": 6567,
-        "outputTokens": 3214,
-        "costUsd": 0.00517
+        "inputTokens": 6674,
+        "outputTokens": 9716,
+        "costUsd": 0.012994
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-23T02:29:23.167Z",
+  "generatedAt": "2026-12-23T08:29:03.664Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -2079,22 +2085,22 @@
       "costUsd": 0.02937
     },
     "2026-12-23": {
-      "inputTokens": 10336,
-      "outputTokens": 11423,
-      "requests": 3,
-      "costUsd": 0.015775
+      "inputTokens": 21013,
+      "outputTokens": 32481,
+      "requests": 6,
+      "costUsd": 0.04318
     }
   },
   "lastRun": {
-    "inputTokens": 10336,
-    "outputTokens": 11423,
+    "inputTokens": 10677,
+    "outputTokens": 21058,
     "requests": 3,
-    "costUsd": 0.015775
+    "costUsd": 0.027405
   },
   "totalUsage": {
-    "inputTokens": 821634,
-    "outputTokens": 804868,
-    "requests": 182,
-    "costUsd": 1.130168
+    "inputTokens": 832311,
+    "outputTokens": 825926,
+    "requests": 185,
+    "costUsd": 1.157573
   }
 }

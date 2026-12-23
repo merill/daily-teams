@@ -1,0 +1,61 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Teams/aa-cq-reference-prerequisites-licensing.md",
+      "status": "modified",
+      "additions": 23,
+      "deletions": 2,
+      "changes": 25,
+      "patch": "diff --git a/Teams/aa-cq-reference-prerequisites-licensing.md b/Teams/aa-cq-reference-prerequisites-licensing.md\nindex 3ee5384..759ed66 100644\n--- a/Teams/aa-cq-reference-prerequisites-licensing.md\n+++ b/Teams/aa-cq-reference-prerequisites-licensing.md\n@@ -15,7 +15,7 @@ author: CLYVR\n ms.author: colongma\n manager: roykuntz\n ms.reviewer: colongma\n-ms.date: 2026-11-30T00:00:00Z\n+ms.date: 2026-12-21T00:00:00Z\n ms.topic: reference\n ms.tgt.pltfrm: cloud\n ms.service: msteams\n@@ -104,7 +104,7 @@ If your Teams Phone Agents, Auto Attendants, or Call Queues perform any of the f\n - Use the Call Queue Callback feature.\r\n - Use resource accounts for representative on behalf of outbound calling line ID control in call queues.\r\n \r\n-Then, in addition to the **Teams Phone Resource Account** license, the resource account must also have one of the following assigned:\r\n+Then, in addition to the **Teams Phone Resource Account** license, the resource account performing the external transfer must also have one of the following assigned:\r\n \r\n For Microsoft-provided numbers:\r\n \r\n@@ -120,6 +120,27 @@ For Operator Connect numbers:\n \r\n - There are no other requirements when an [Operator Connect](operator-connect-plan) phone number is assigned.\r\n \r\n+#### Resource account used for outbound calls\r\n+\r\n+The outbound call (External phone number) uses the resource account that first answered the call. That resource account needs the additional licensing described earlier.\r\n+\r\n+Examples:\r\n+\r\n+| # | Call Flow | Resource Account Used For Transfer |\r\n+| --- | --- | --- |\r\n+| 1 | Resource Account 1 -&gt; Auto Atendant 1 -&gt; External phone number | Resource Account 1 |\r\n+| 2 | Resource Account 1 -&gt; Auto Atendant 1 -&gt; Resource Account 2 -&gt; Auto Attendant 2 -&gt; External phone number | Resource Account 1 |\r\n+| 3 | Resource Account 1 -&gt; Auto Atendant 1 -&gt; Auto Attendant 2 -&gt; External phone number | Resource Account 1 |\r\n+| 4 | Resource Account 1 -&gt; Auto Atendant 1 -&gt; Resource Account 2 -&gt; Call Queue 1 -&gt; External phone number | Resource Account 1 |\r\n+| 5 | Resource Account 1 -&gt; Auto Atendant 1 -&gt; Call Queue 1 -&gt; External phone number | Resource Account 1 |\r\n+| 6 | Resource Account 1 -&gt; Auto Atendant 1 -&gt; Resource Account 2 -&gt; Call Queue 1 -&gt; Resource Account 3 -&gt; Auto Attendant 2 -&gt; External phone number | Resource Account 1 |\r\n+| 7 | Resource Account 1 -&gt; Auto Atendant 1 -&gt; Call Queue 1 -&gt; Resource Account 3 -&gt; Auto Attendant 2 -&gt; External phone number | Resource Account 1 |\r\n+| 8 | Resource Account 1 -&gt; Call Queue 1 -&gt; External phone number | Resource Account 1 |\r\n+| 9 | Resource Account 1 -&gt; Call Queue 1 -&gt; Resource Account 2 -&gt; Call Queue 2 -&gt; External phone number | Resource Account 1 |\r\n+| 10 | Resource Account 1 -&gt; Call Queue 1 -&gt; Call Queue 2 -&gt; External phone number | Resource Account 1 |\r\n+| 11 | Resource Account 1 -&gt; Call Queue 1 -&gt; Resource Account 2 -&gt; Auto Attendant 2 -&gt; External phone number | Resource Account 1 |\r\n+| 12 | Resource Account 1 -&gt; Call Queue 1 -&gt; Auto Attendant 2 -&gt; External phone number | Resource Account 1 |\r\n+\r\n ### Queues App\r\n \r\n - All [Queues App](manage-queues-app) users require a [Teams Premium](teams-add-on-licensing/licensing-enhance-teams) license.\r\n",
+      "baseCommitSha": "26b3b1e02728bae9ce902262297d7d0082027428",
+      "commitSha": "c9dec38f760ed341aac7eeaa19c6d354659dfba5",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-22 22:35:44 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/aa-cq-reference-prerequisites-licensing.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-reference-prerequisites-licensing",
+      "eventId": "teams-docs:c9dec38f760ed341aac7eeaa19c6d354659dfba5:modified:Teams/aa-cq-reference-prerequisites-licensing.md",
+      "firstSeenAt": "2026-12-23T02:29:15.941Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "External transfer licensing guidance clarified",
+        "summary": "The page now specifies that the resource account performing an external transfer needs the additional licensing. It also explains that outbound external calls use the resource account that first answered and adds 12 call-flow examples.",
+        "adminImpact": "Administrators can identify which resource account requires the additional license in complex transfer and outbound-call flows.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 1,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 1 updated, and 0 removed Microsoft Teams documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Microsoft Teams",
+        "summary": "The page now specifies that the resource account performing an external transfer needs the additional licensing. It also explains that outbound external calls use the resource account that first answered and adds 12 call-flow examples.",
+        "sourceFiles": [
+          "Teams/aa-cq-reference-prerequisites-licensing.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Microsoft Teams",
+        "detail": "The page now specifies that the resource account performing an external transfer needs the additional licensing. It also explains that outbound external calls use the resource account that first answered and adds 12 call-flow examples."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}

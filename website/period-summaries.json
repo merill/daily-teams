@@ -1445,31 +1445,31 @@
       }
     },
     "2026-12-24": {
-      "headline": "Teams Phones marks five E2 models “Recalled” in certified hardware table",
-      "overview": "The Teams Phones certified hardware table now replaces the December 11, 2026 certification date with “Recalled” for MP52 E2, MP54 E2, MP55 E2, MP56 E2, and MP58 E2 devices running the listed versions. A separate Android hardware update adds six certified devices and records a December 19, 2026 certification date.",
-      "adminImpact": "Review deployments and procurement decisions involving the five affected Teams Phones models. For Android hardware, use the revised table to verify supported models and software versions; the supplied guidance states that no action is required.",
+      "headline": "Teams hardware tables add six Android certifications and mark five phone models recalled",
+      "overview": "The most consequential updates affect Teams-certified hardware. The Android table adds six devices with associated software versions and a December 19, 2026 certification date, while the Teams Phones table marks five MP5x E2 models as “Recalled.” Two meeting-document updates make editorial changes and continue to state the Edu A1 recording limitation.",
+      "adminImpact": "Use the updated Android table when checking supported device models and software versions. Review deployments and procurement involving MP52 E2, MP54 E2, MP55 E2, MP56 E2, and MP58 E2 devices running the listed versions. No administrator action is indicated for the recording-document updates.",
       "keyChanges": [
         {
-          "title": "Teams Phones hardware status changed to “Recalled”",
-          "detail": "The certified hardware table now labels MP52 E2, MP54 E2, MP55 E2, MP56 E2, and MP58 E2 as “Recalled,” replacing the December 11, 2026 date for the listed software versions.",
-          "product": "Devices",
-          "sourceId": "doc-2026-12-24-teams-phones-certified-hardware-02"
-        },
-        {
-          "title": "Six devices added to certified Android hardware listings",
-          "detail": "The Android certified hardware table now includes DTEN Bar, DTEN D7X 75\", DTEN D7X 55\", DTEN Mate Touch Console, IntelliMix Bar Pro IMXBP, and IntelliMix Touch Panel IMXTP10, alongside their software versions and December 19, 2026 certification date.",
+          "title": "Six Android devices added to the certified hardware table",
+          "detail": "The table now lists DTEN Bar, DTEN D7X 75\", DTEN D7X 55\", DTEN Mate Touch Console, IntelliMix Bar Pro IMXBP, and IntelliMix Touch Panel IMXTP10, along with their software versions and December 19, 2026 certification date.",
           "product": "Devices",
           "sourceId": "doc-2026-12-24-certified-hardware-android-01"
+        },
+        {
+          "title": "Five Teams Phone E2 models marked “Recalled”",
+          "detail": "The certified hardware table replaces the December 11, 2026 date with “Recalled” for MP52 E2, MP54 E2, MP55 E2, MP56 E2, and MP58 E2 devices running the listed versions. Administrators should review affected deployments and procurement decisions.",
+          "product": "Devices",
+          "sourceId": "doc-2026-12-24-teams-phones-certified-hardware-02"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-24T02:29:47.152Z",
+      "generatedAt": "2026-12-24T20:26:32.045Z",
       "usage": {
-        "inputTokens": 1177,
-        "outputTokens": 866,
-        "costUsd": 0.001275
+        "inputTokens": 1394,
+        "outputTokens": 885,
+        "costUsd": 0.001341
       }
     }
   },
@@ -1797,49 +1797,49 @@
       }
     },
     "2026-12-21": {
-      "headline": "Teams Phone Agent reaches 83 voices as Copilot heads to Teams Workflows",
-      "overview": "Teams Phone Agent is documented as supporting 83 voices, including 42 newly supported effective December 21, 2026. Microsoft separately schedules Microsoft 365 Copilot integration in Teams Workflows for late February 2027. The period also adds a 4,900-record agent-report boundary, clarifies resource-account licensing for external transfers, and replaces the December 11 date with “Recalled” for five Teams phone models.",
-      "adminImpact": "Use the expanded voice list when configuring Teams Phone Agent, expect agent data to be unavailable at or above 4,900 records, identify the resource account that requires additional external-transfer licensing, and review affected phone deployments and procurement. For the planned Workflows integration, Microsoft says no admin action is required, but organizations should update user guidance and review AI data policies.",
+      "headline": "Teams Phone Agent expands to 83 voices with 42 new options",
+      "overview": "Teams Phone Agent now supports 83 voices, including 42 newly supported voices effective December 21, 2026. Other meaningful developments include clearer resource-account licensing for external transfers, a VDI client-conflict warning, recalled Teams phone models in the certified-hardware table, and a planned Copilot integration for Teams Workflows. Several remaining updates are limited to dates, formatting, terminology, or existing guidance.",
+      "adminImpact": "Review the expanded Teams Phone Agent voice catalog, verify licensing for resource accounts handling external transfers, avoid the documented VDI client combination, and revisit deployments or procurement involving the recalled phone models. For the upcoming Teams Workflows Copilot rollout, update user guidance and review AI data policies as advised in the Message Center notice.",
       "keyChanges": [
         {
-          "title": "Teams Phone Agent expands to 83 supported voices",
-          "detail": "The planning documentation states that Teams Phone Agent supports 83 voices, including 42 newly supported voices, effective December 21, 2026.",
+          "title": "Teams Phone Agent expands to 83 voices",
+          "detail": "Teams Phone Agent support is documented at 83 voices, including 42 newly supported voices, effective December 21, 2026. Administrators should review the expanded options when configuring the service.",
           "product": "Teams Phone",
           "sourceId": "doc-2026-12-22-aa-cq-plan-overview-01"
         },
         {
-          "title": "Copilot is scheduled for Teams Workflows integration",
-          "detail": "Microsoft 365 Copilot is scheduled to integrate into Teams Workflows by late February 2027, enabling content summarization, generation, and transformation with human-review options.",
-          "product": "Teams",
-          "sourceId": "MC1602122"
-        },
-        {
-          "title": "Agent reports specify a 4,900-record data boundary",
-          "detail": "The historical-report documentation specifies that reports with 4,900 or more agent call records display a not-authorized message and do not show agent data.",
-          "product": "Analytics",
-          "sourceId": "doc-2026-12-22-aa-cq-report-historical-13"
-        },
-        {
-          "title": "External-transfer guidance identifies the licensed resource account",
-          "detail": "The prerequisites and licensing guidance now says the resource account performing an external transfer needs the additional licensing. It also says outbound external calls use the resource account that first answered and adds 12 call-flow examples.",
+          "title": "External-transfer guidance identifies the resource account needing licensing",
+          "detail": "The prerequisites guidance specifies that the resource account performing an external transfer needs the additional license. It also states that outbound external calls use the resource account that first answered and adds 12 call-flow examples.",
           "product": "Teams Phone",
           "sourceId": "doc-2026-12-23-aa-cq-reference-prerequisites-licensing-01"
         },
         {
-          "title": "Five Teams phone entries now show “Recalled”",
+          "title": "VDI guidance warns against mixed optimization clients",
+          "detail": "The VDI page lists Omnissa Horizon Client 2609.1, which bundles the Teams Plugin for Mac optimization. It also says Citrix HDX Plus and Windows 365 must not coexist on the same virtual machine because switching clients can cause optimization to fail.",
+          "product": "Clients",
+          "sourceId": "doc-2026-12-22-vdi-2-12"
+        },
+        {
+          "title": "Certified-hardware tables mark five Teams phone models Recalled",
           "detail": "The certified-hardware table replaces the December 11, 2026 date with “Recalled” for MP52 E2, MP54 E2, MP55 E2, MP56 E2, and MP58 E2 devices running the listed versions.",
           "product": "Devices",
           "sourceId": "doc-2026-12-24-teams-phones-certified-hardware-02"
+        },
+        {
+          "title": "Teams Workflows is scheduled to gain Microsoft 365 Copilot",
+          "detail": "Microsoft 365 Copilot is scheduled to integrate with Teams Workflows by late February 2027, enabling content summarization, generation, and transformation with human-review options. The notice calls for no admin action but advises organizations to update user guidance and review AI data policies.",
+          "product": "Teams",
+          "sourceId": "MC1602122"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-24T02:29:47.152Z",
+      "generatedAt": "2026-12-24T20:26:32.045Z",
       "usage": {
-        "inputTokens": 3132,
-        "outputTokens": 10539,
-        "costUsd": 0.013273
+        "inputTokens": 3349,
+        "outputTokens": 3195,
+        "costUsd": 0.004504
       }
     }
   },
@@ -1891,54 +1891,54 @@
       }
     },
     "2026-12": {
-      "headline": "Teams device management leaves TAC as eCDN runner keys face January 18",
-      "overview": "December’s clearest administrator deadlines are the move from Teams admin center (TAC) to the Teams Rooms Pro Management portal by January 2027 and mandatory tenant-specific keys for legacy Microsoft eCDN Silent Test runners by January 18. Teams is also splitting Copilot meeting controls into two policies, while external-chat file attachments and drag-and-drop become enabled by default in January.",
-      "adminImpact": "Rebuild TAC device-state rules, health alerts, and integrations in the Teams Rooms Pro Management portal because existing configurations will not migrate. Complete device migration steps and verify portal connectivity. Generate and configure eCDN runner keys before January 18 for affected Windows and Mac deployments, update automation that references the Copilot meeting policy, and review whether default external-chat file sharing fits organizational policy; Teams PowerShell can disable it.",
+      "headline": "Teams retires TAC health alerts by January 2027, requiring Teams Rooms Pro Management reconfiguration",
+      "overview": "December’s clearest administrator deadline is the retirement of Teams admin center device state rules and health alerts by January 2027. Monitoring shifts to the Teams Rooms Pro Management portal, and existing TAC configurations and alerts will not migrate. The month also brings a January 18 eCDN runner-key deadline, a split of the Copilot meeting policy into MeetingAI and TranscriptionWithMeetingAI, default file attachments in external chats, and explicit Copilot consent for PSTN participants.",
+      "adminImpact": "Reconfigure device-state rules, health alerts, and integrations in Teams Rooms Pro Management before January 2027 because TAC configurations will not migrate. Update automation and policy references from the Copilot meeting policy to MeetingAI and TranscriptionWithMeetingAI. Generate and configure tenant-specific keys for legacy eCDN Silent Test runners by January 18, 2027. Review external-chat sharing requirements and disable Attach file and drag-and-drop through Teams PowerShell if needed. Account for the new PSTN consent prompt and muted-until-consent behavior in user support and meeting guidance.",
       "keyChanges": [
         {
-          "title": "Teams device management is moving from TAC to Teams Rooms Pro Management",
-          "detail": "Teams device management in TAC is being deprecated by January 2027 and moved to the Teams Rooms Pro Management portal. Administrators must complete the migration steps, update devices, and verify portal connectivity to retain full management capabilities.",
-          "product": "Teams",
-          "sourceId": "MC1448373"
-        },
-        {
-          "title": "TAC device-state rules and health alerts will not migrate",
-          "detail": "Device state rules and health alerts in TAC will retire by January 2027. Administrators must recreate alerts and integrations in the Teams Rooms Pro Management portal because existing TAC configurations and alerts will not migrate; the end-user experience remains unchanged.",
-          "product": "Teams",
+          "title": "Teams device health rules and alerts leave the Teams admin center",
+          "detail": "Teams admin center device state rules and health alerts retire by January 2027. Device health monitoring moves to Teams Rooms Pro Management; existing TAC configurations and alerts will not migrate, so administrators must reconfigure alerts and integrations in the new portal. The end-user experience remains unchanged.",
+          "product": "Teams device management",
           "sourceId": "MC1469551"
         },
         {
-          "title": "Legacy eCDN Silent Test runners need tenant-specific keys by January 18",
-          "detail": "The requirement affects script-based and Direct Runner deployments on Windows and Mac. Administrators should generate and configure tenant-specific runner keys through the Microsoft eCDN admin portal before enforcement.",
-          "product": "Teams",
-          "sourceId": "MC1575961"
-        },
-        {
-          "title": "Copilot meeting controls split into MeetingAI and transcription policies",
-          "detail": "Beginning in January 2027, Teams will replace the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI. Existing settings will be mapped automatically, but scripts and policy references should be updated; Microsoft says data processing will not change.",
-          "product": "Teams",
+          "title": "Copilot meeting control splits into MeetingAI and TranscriptionWithMeetingAI",
+          "detail": "Starting in January 2027, Microsoft is replacing the Copilot meeting policy with two policies named MeetingAI and TranscriptionWithMeetingAI. Existing settings will be mapped automatically, but scripts and policy references need updating. Microsoft says the change does not alter data processing.",
+          "product": "Teams meetings and Copilot",
           "sourceId": "MC1532253"
         },
         {
-          "title": "External-chat file sharing becomes enabled by default",
-          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Files remain in the sender’s OneDrive, permissions are assigned to chat participants, and existing OneDrive and SharePoint sharing policies apply. Administrators can disable the capability through Teams PowerShell.",
-          "product": "Teams",
+          "title": "Legacy Microsoft eCDN Silent Test runners require tenant-specific keys",
+          "detail": "Script-based and Direct Runner Silent Test deployments on Windows and Mac must use tenant-specific Microsoft eCDN runner keys by January 18, 2027. Administrators need to generate and configure the keys through the Microsoft eCDN admin portal.",
+          "product": "Microsoft eCDN",
+          "sourceId": "MC1575961"
+        },
+        {
+          "title": "External chats gain file attachments and drag-and-drop by default",
+          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Existing OneDrive and SharePoint sharing policies continue to govern access; files are stored in the sender’s OneDrive with permissions assigned to chat participants. Administrators can disable the capability through Teams PowerShell.",
+          "product": "Teams external chats",
           "sourceId": "MC1479514"
+        },
+        {
+          "title": "PSTN participants receive explicit Copilot consent prompts",
+          "detail": "Beginning in mid-January 2027, Explicit Consent for Copilot will cover PSTN participants in Teams meetings and 1:1 calls. A single prompt combines consent for recording, transcription, and Copilot; participants press 1 to consent or 2 to decline and remain muted until they consent.",
+          "product": "Teams meetings and 1:1 calls",
+          "sourceId": "MC1593027"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-24T02:29:47.152Z",
+      "generatedAt": "2026-12-24T20:26:32.045Z",
       "usage": {
-        "inputTokens": 6546,
-        "outputTokens": 3051,
-        "costUsd": 0.00497
+        "inputTokens": 6531,
+        "outputTokens": 6951,
+        "costUsd": 0.009647
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-24T02:29:47.152Z",
+  "generatedAt": "2026-12-24T20:26:32.045Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -2113,22 +2113,22 @@
       "costUsd": 0.04318
     },
     "2026-12-24": {
-      "inputTokens": 10855,
-      "outputTokens": 14456,
-      "requests": 3,
-      "costUsd": 0.019518
+      "inputTokens": 22129,
+      "outputTokens": 25487,
+      "requests": 6,
+      "costUsd": 0.03501
     }
   },
   "lastRun": {
-    "inputTokens": 10855,
-    "outputTokens": 14456,
+    "inputTokens": 11274,
+    "outputTokens": 11031,
     "requests": 3,
-    "costUsd": 0.019518
+    "costUsd": 0.015492
   },
   "totalUsage": {
-    "inputTokens": 843166,
-    "outputTokens": 840382,
-    "requests": 188,
-    "costUsd": 1.177091
+    "inputTokens": 854440,
+    "outputTokens": 851413,
+    "requests": 191,
+    "costUsd": 1.192583
   }
 }

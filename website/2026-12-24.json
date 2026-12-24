@@ -52,19 +52,71 @@
         "generatedBy": "openai",
         "model": "gpt-5.6-luna"
       }
+    },
+    {
+      "filename": "Teams/recording-transcription-overview.md",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5,
+      "changes": 10,
+      "patch": "diff --git a/Teams/recording-transcription-overview.md b/Teams/recording-transcription-overview.md\nindex 153bb5a..5bf4e04 100644\n--- a/Teams/recording-transcription-overview.md\n+++ b/Teams/recording-transcription-overview.md\n@@ -12,7 +12,7 @@ feedback_system: Standard\n feedback_product_url: https://aka.ms/TeamsFeedback\n recommendations: true\n ms.reviewer: lisma, harinlee, wanqincao, yujin1\n-ms.date: 2025-03-19T00:00:00Z\n+ms.date: 2026-12-23T00:00:00Z\n ms.topic: article\n ms.author: wlibebe\n author: wlibebe\n@@ -64,9 +64,9 @@ As an admin, you can manage convenience recording and transcription for meetings\n \r\n ## Meeting, events, and calling policies\r\n \r\n-- **Meeting policies:** These policies control user permissions for recording and transcription in Teams meetings and group calls.\r\n-- **Events policies:** These policies control user permissions for recording and transcription in Teams events. Events have their own separate recording and transcription policies.\r\n-- **Voice calling policies:** These policies control user permissions for 1:1 calls, including both internal and external native Teams calls and Public Switched Telephone Network (PSTN) calls.\r\n+- **Meeting policies**: These policies control user permissions for recording and transcription in Teams meetings and group calls.\r\n+- **Events policies**: These policies control user permissions for recording and transcription in Teams events. Events have their own separate recording and transcription policies.\r\n+- **Voice calling policies**: These policies control user permissions for 1:1 calls, including both internal and external native Teams calls and Public Switched Telephone Network (PSTN) calls.\r\n \r\n If your users use Teams meetings, events, and calls, it’s important to align policy settings across these scenarios.\r\n \r\n@@ -124,7 +124,7 @@ If you have a Teams Premium license, you can use meeting sensitivity labels and\n \r\n ## Troubleshooting and diagnostics\r\n \r\n-If you or your users are having any issues or errors with recordings and transcripts, check out the following troubleshooting and end user articles:\r\n+If you or your users are having any issues or errors with recordings and transcripts, check out the following troubleshooting and end-user articles:\r\n \r\n | If users reports | Reference |\r\n | --- | --- |\r\n",
+      "baseCommitSha": "3e31809215df8347e9ca2a048bf0c57ff0bab083",
+      "commitSha": "4fb6c5dc19f208ad6fdb94af3f3a6195bd015ef9",
+      "commitMessage": "Mirror Learn: 2 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-24 16:35:11 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/recording-transcription-overview.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/recording-transcription-overview",
+      "eventId": "teams-docs:4fb6c5dc19f208ad6fdb94af3f3a6195bd015ef9:modified:Teams/recording-transcription-overview.md",
+      "firstSeenAt": "2026-12-24T20:26:25.911Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Recording and transcription overview wording updated",
+        "summary": "The page date was updated, policy bullet formatting was standardized, and “end user” was changed to “end-user.”",
+        "adminImpact": "No administrator action is required; the policy guidance is easier to scan.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/teams-recording-policy.md",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5,
+      "changes": 10,
+      "patch": "diff --git a/Teams/teams-recording-policy.md b/Teams/teams-recording-policy.md\nindex fbdb023..9a6c6d8 100644\n--- a/Teams/teams-recording-policy.md\n+++ b/Teams/teams-recording-policy.md\n@@ -14,7 +14,7 @@ recommendations: true\n ms.author: odocspr\n author: officedocspr5\n manager: pamgreen\n-ms.date: 2024-11-11T00:00:00Z\n+ms.date: 2026-12-24T00:00:00Z\n audience: Admin\n ms.topic: concept-article\n ms.service: msteams\n@@ -55,7 +55,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Sky\n \r\n ## Overview\r\n \r\n-In Microsoft Teams, your users can record calls, meetings, and events to reference later and share with others. Communications can also be automatically preserved for industry compliance reasons. Recordings capture media shared during the session (audio, video, and screen sharing activity), and are stored according to your policies.\r\n+In Microsoft Teams, your users can record calls, meetings, and events to reference later and share with others. Communications can also be automatically preserved for industry compliance reasons. Recordings capture media shared during the session (audio, video, and screen-sharing activity), and they are stored according to your policies.\r\n \r\n There are two recording features that can be enabled with policy:\r\n \r\n@@ -80,7 +80,7 @@ The following table compares convenience and compliance recording.\n - Guests can't initiate convenience recordings.\r\n - Users in trusted organizations can't initiate convenience recordings when they join meetings in your organization.\r\n - Users in trusted organizations can initiate convenience recordings of unscheduled, 1:1 calls originated by either party. If they initiate, the recording adheres to the calling policy defined in the trusted organization's tenant.\r\n-- Users assigned with Edu A1 license only, can record manually but can't use meeting options to auto-record.\r\n+- Users assigned with Edu A1 license, only, can record manually but can't use meeting options to auto-record.\r\n \r\n Meeting recordings don't capture:\r\n \r\n@@ -106,11 +106,11 @@ You can configure the policies for your organization or assign custom policies t\n \r\n ## Managing recording policies\r\n \r\n-For more specific details on convenience and compliance recording, see the following resources.\r\n+For more specific details on convenience and compliance recording, see the following resources:\r\n \r\n | Meeting convenience recording | Call convenience recording | Meeting and call compliance recording |\r\n | --- | --- | --- |\r\n-| [Manage Teams recording policies for meetings and events](meeting-recording) | [Manage Teams recording policies for calls](call-recording-transcription-captions) | [Third-party compliance recording for Microsoft Teams calls, meetings and, call queues](teams-recording-compliance) |\r\n+| [Manage Teams recording policies for meetings and events](meeting-recording) | [Manage Teams recording policies for calls](call-recording-transcription-captions) | [Third-party compliance recording for Microsoft Teams calls, meetings, and call queues](teams-recording-compliance) |\r\n \r\n ### Related articles\r\n \r\n",
+      "baseCommitSha": "3e31809215df8347e9ca2a048bf0c57ff0bab083",
+      "commitSha": "4fb6c5dc19f208ad6fdb94af3f3a6195bd015ef9",
+      "commitMessage": "Mirror Learn: 2 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-24 16:35:11 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/teams-recording-policy.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/teams-recording-policy",
+      "eventId": "teams-docs:4fb6c5dc19f208ad6fdb94af3f3a6195bd015ef9:modified:Teams/teams-recording-policy.md",
+      "firstSeenAt": "2026-12-24T20:26:25.925Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Teams recording policy documentation refreshed",
+        "summary": "The page date, wording, punctuation, and link text were updated. The documented Edu A1 recording limitation remains stated.",
+        "adminImpact": "No configuration change, migration, deadline, or other administrator action is indicated.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
     }
   ],
   "deletedFiles": [],
   "messageCenterItems": [],
   "summary": {
-    "totalCommits": 1,
-    "totalFiles": 2,
+    "totalCommits": 2,
+    "totalFiles": 4,
     "authors": [
       "github-actions[bot]"
     ]
   },
   "englishSummary": {
-    "overview": "Today's report includes 0 new, 2 updated, and 0 removed Microsoft Teams documentation files across 1 documentation area.",
+    "overview": "Today's report includes 0 new, 4 updated, and 0 removed Microsoft Teams documentation files across 2 documentation areas.",
     "groups": [
       {
         "category": "Doc update",
@@ -74,6 +126,15 @@
           "Teams/devices/certified-hardware-android.md",
           "Teams/devices/teams-phones-certified-hardware.md"
         ]
+      },
+      {
+        "category": "Doc update",
+        "title": "Microsoft Teams",
+        "summary": "The page date was updated, policy bullet formatting was standardized, and “end user” was changed to “end-user.” The page date, wording, punctuation, and link text were updated. The documented Edu A1 recording limitation remains stated.",
+        "sourceFiles": [
+          "Teams/recording-transcription-overview.md",
+          "Teams/teams-recording-policy.md"
+        ]
       }
     ],
     "highlights": [
@@ -81,6 +142,11 @@
         "category": "Doc update",
         "headline": "Teams devices",
         "detail": "The certified Android hardware table now includes DTEN Bar, DTEN D7X 75\", DTEN D7X 55\", DTEN Mate Touch Console, IntelliMix Bar Pro IMXBP, and IntelliMix Touch Panel IMXTP10, with their software versions and December 19, 2026 certification date. The certified hardware table replaces the December 11, 2026 date with “Recalled” for MP52 E2, MP54 E2, MP55 E2, MP56 E2, and MP58 E2 devices running the listed versions."
+      },
+      {
+        "category": "Doc update",
+        "headline": "Microsoft Teams",
+        "detail": "The page date was updated, policy bullet formatting was standardized, and “end user” was changed to “end-user.” The page date, wording, punctuation, and link text were updated. The documented Edu A1 recording limitation remains stated."
       }
     ],
     "generatedBy": "fallback"

@@ -1,0 +1,88 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Teams/devices/certified-hardware-android.md",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "changes": 6,
+      "patch": "diff --git a/Teams/devices/certified-hardware-android.md b/Teams/devices/certified-hardware-android.md\nindex 58262ff..cdade0b 100644\n--- a/Teams/devices/certified-hardware-android.md\n+++ b/Teams/devices/certified-hardware-android.md\n@@ -605,6 +605,10 @@ Devices must be updated to newer application releases (when available) to remain\n \r\n | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |\r\n | --- | --- | --- | --- | --- |\r\n+| DTEN Bar | `1.7.91 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | December 19, 2026 |\r\n+| DTEN D7X 75\" | `1.7.91 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | December 19, 2026 |\r\n+| DTEN D7X 55\" | `1.7.91 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | December 19, 2026 |\r\n+| DTEN Mate Touch Console | `2.4.91 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | December 19, 2026 |\r\n | DTEN Bar | `1.4.78 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | March 25, 2026 |\r\n | DTEN D7X 75\" | `1.7.78.0 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | March 25, 2026 |\r\n | DTEN D7X 55\" | `1.7.78.0 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | March 25, 2026 |\r\n@@ -1168,6 +1172,8 @@ Devices must be updated to newer application releases (when available) to remain\n \r\n | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |\r\n | --- | --- | --- | --- | --- |\r\n+| IntelliMix Bar Pro IMXBP | `1.5.0.37 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026142702` Microsoft Intune: `25.06.0` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPBA.251030.034` | December 19, 2026 |\r\n+| IntelliMix Touch Panel IMXTP10 | `1.5.0.22 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026142702` Microsoft Intune: `25.06.0` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPBA.251030.034` | December 19, 2026 |\r\n | IntelliMix Bar Pro IMXBP | `1.3.1.23 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026087210` Microsoft Intune: `25.02.1` Authenticator: `6.2605.3066` Admin Agent: `1.0.0.202511230136.product (803)` | August 11, 2026 |\r\n | IntelliMix Touch Panel IMXTP10 | `1.3.1.26 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026087210` Microsoft Intune: `25.02.1` Authenticator: `6.2605.3066` Admin Agent: `1.0.0.202511230136.product (803)` | August 11, 2026 |\r\n | IntelliMix Bar Pro IMXBP | `1.3.0.68 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025421910` Microsoft Intune: `25.02.1` Authenticator: `6.2601.0189` Admin Agent: `1.0.0.202511230136.product (803)` | June 25, 2026 |\r\n",
+      "baseCommitSha": "c9dec38f760ed341aac7eeaa19c6d354659dfba5",
+      "commitSha": "3e31809215df8347e9ca2a048bf0c57ff0bab083",
+      "commitMessage": "Mirror Learn: 2 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-23 22:35:15 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/devices/certified-hardware-android.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/devices/certified-hardware-android",
+      "eventId": "teams-docs:3e31809215df8347e9ca2a048bf0c57ff0bab083:modified:Teams/devices/certified-hardware-android.md",
+      "firstSeenAt": "2026-12-24T02:29:38.529Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Android-certified Teams device listings updated",
+        "summary": "The certified Android hardware table now includes DTEN Bar, DTEN D7X 75\", DTEN D7X 55\", DTEN Mate Touch Console, IntelliMix Bar Pro IMXBP, and IntelliMix Touch Panel IMXTP10, with their software versions and December 19, 2026 certification date.",
+        "adminImpact": "Administrators can use the updated table to verify supported device models and associated software versions; no action is stated as required.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/devices/teams-phones-certified-hardware.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "patch": "diff --git a/Teams/devices/teams-phones-certified-hardware.md b/Teams/devices/teams-phones-certified-hardware.md\nindex ca7b478..03c6530 100644\n--- a/Teams/devices/teams-phones-certified-hardware.md\n+++ b/Teams/devices/teams-phones-certified-hardware.md\n@@ -186,7 +186,7 @@ Devices must be updated to newer application releases (when available) to remain\n | CP965 E2 | `202.15.0.15` | `N/A` | Teams client: `1449/1.0.94.2026226711` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product（870）` MDEP:`VP00.251126.006 ` | December 15, 2026 |\r\n | MP54/MP56/MP58 | `122.15.0.246 (AOSP)` | Firmware :`122.15.0.166` | Teams client: `1449/1.0.94.2026226711` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 15, 2026 |\r\n | CP965 | `143.15.0.147 (AOSP)` | Firmware:`143.15.0.74` | Teams client: `1449/1.0.94.2026226711` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 15, 2026 |\r\n-| MP52 E2/MP54 E2/MP55 E2/MP56 E2/MP58 E2 | `176.15.0.200 (AOSP)` | Firmware: `176.15.0.160` | Teams client: `1449/1.0.94.2026226711` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)`MDEP: `VPA0.250418.193` | December 11, 2026 |\r\n+| MP52 E2/MP54 E2/MP55 E2/MP56 E2/MP58 E2 | `176.15.0.200 (AOSP)` | Firmware: `176.15.0.160` | Teams client: `1449/1.0.94.2026226711` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)`MDEP: `VPA0.250418.193` | Recalled |\r\n | MP66 W | `202.15.0.16` | `N/A` | Teams client: `1449/1.0.94.2026220406` Microsoft Intune: `26.03.1` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product  (856)` | September 02, 2026 |\r\n | MP52 E2/MP54 E2/MP55 E2/MP56 E2/MP58 E2 | `176.15.0.194 (AOSP)` | `176.15.0.160` | Teams client: `1449/1.0.94.2025443703` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | May 12, 2026 |\r\n | MP52 E2/MP54 E2/MP55 E2/MP56 E2/MP58 E2 | `176.15.0.191 (AOSP)` | `176.15.0.160` | Teams client: `1449/1.0.94.2025443703` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | February 11, 2026 |\r\n",
+      "baseCommitSha": "c9dec38f760ed341aac7eeaa19c6d354659dfba5",
+      "commitSha": "3e31809215df8347e9ca2a048bf0c57ff0bab083",
+      "commitMessage": "Mirror Learn: 2 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-23 22:35:15 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/devices/teams-phones-certified-hardware.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/devices/teams-phones-certified-hardware",
+      "eventId": "teams-docs:3e31809215df8347e9ca2a048bf0c57ff0bab083:modified:Teams/devices/teams-phones-certified-hardware.md",
+      "firstSeenAt": "2026-12-24T02:29:38.543Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "MP52 E2–MP58 E2 devices are marked as recalled",
+        "summary": "The certified hardware table replaces the December 11, 2026 date with “Recalled” for MP52 E2, MP54 E2, MP55 E2, MP56 E2, and MP58 E2 devices running the listed versions.",
+        "adminImpact": "Administrators should review deployments and procurement decisions involving these device models.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 2,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 2 updated, and 0 removed Microsoft Teams documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Teams devices",
+        "summary": "The certified Android hardware table now includes DTEN Bar, DTEN D7X 75\", DTEN D7X 55\", DTEN Mate Touch Console, IntelliMix Bar Pro IMXBP, and IntelliMix Touch Panel IMXTP10, with their software versions and December 19, 2026 certification date. The certified hardware table replaces the December 11, 2026 date with “Recalled” for MP52 E2, MP54 E2, MP55 E2, MP56 E2, and MP58 E2 devices running the listed versions.",
+        "sourceFiles": [
+          "Teams/devices/certified-hardware-android.md",
+          "Teams/devices/teams-phones-certified-hardware.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Teams devices",
+        "detail": "The certified Android hardware table now includes DTEN Bar, DTEN D7X 75\", DTEN D7X 55\", DTEN Mate Touch Console, IntelliMix Bar Pro IMXBP, and IntelliMix Touch Panel IMXTP10, with their software versions and December 19, 2026 certification date. The certified hardware table replaces the December 11, 2026 date with “Recalled” for MP52 E2, MP54 E2, MP55 E2, MP56 E2, and MP58 E2 devices running the listed versions."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}

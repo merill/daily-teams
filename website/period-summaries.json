@@ -1479,25 +1479,49 @@
       }
     },
     "2026-12-29": {
-      "headline": "SIP Gateway table now labels Rove and Yealink models by DECT role",
-      "overview": "The period contained one Devices documentation update: the SIP Gateway supported-device table now uses explicit DECT role classifications for listed Rove and Yealink models.",
-      "adminImpact": "Admins can identify handset and base-station models more easily when consulting the SIP Gateway device list. No action is required; firmware versions and update guidance remain documented.",
+      "headline": "SIP Gateway labels DECT models more precisely as handset or base station",
+      "overview": "Seven Microsoft Learn pages were updated, mostly for dates, grammar, punctuation, and explanatory wording. The practical exceptions are a more precise SIP Gateway device table, a direct QoS implementation link, and clearer meeting-compliance and template references.",
+      "adminImpact": "Most administrators have no configuration work from this set. Device teams can identify SIP Gateway hardware more accurately, while call-quality teams can reach QoS implementation guidance directly. Meeting and compliance owners can use the revised wording when reviewing the affected settings and guidance.",
       "keyChanges": [
         {
-          "title": "Explicit DECT classifications for Rove and Yealink models",
-          "detail": "The supported-device table now classifies listed Rove and Yealink models as “DECT Handset” or “DECT Base Station” instead of broader or abbreviated labels.",
+          "title": "SIP Gateway device classifications are more precise",
+          "detail": "The supported-device table now identifies listed Rove and Yealink models as either DECT Handset or DECT Base Station. Firmware versions and update guidance remain documented alongside the revised classifications.",
           "product": "Devices",
           "sourceId": "doc-2026-12-29-sip-gateway-plan-01"
+        },
+        {
+          "title": "Call-quality guidance links directly to QoS implementation instructions",
+          "detail": "The Monitor Call Quality page now explicitly points its QoS link to implementation instructions and refines explanations of QoS and federated-meeting visibility.",
+          "product": "Call quality",
+          "sourceId": "doc-2026-12-29-monitor-call-quality-qos-06"
+        },
+        {
+          "title": "Compliance guidance clarifies migrated Stream Classic recordings",
+          "detail": "The recordings compliance page uses clearer wording when describing migrated Stream (Classic) recordings, while its documented retention guidance remains unchanged.",
+          "product": "Meetings and events",
+          "sourceId": "doc-2026-12-29-manage-compliance-for-teams-recordings-of-meetings-and-events-microsoft-teams-04"
+        },
+        {
+          "title": "Meeting-template references refine descriptions of key controls",
+          "detail": "The meeting templates, sensitivity labels, and policies page now gives clearer descriptions of watermarks, encryption, attendee visibility, and meeting chat settings.",
+          "product": "Meetings and events",
+          "sourceId": "doc-2026-12-29-meeting-templates-sensitivity-labels-policies-05"
+        },
+        {
+          "title": "Custom template tables clarify screen-share watermark and recording options",
+          "detail": "The Custom Meeting Templates Overview page revised its table descriptions and explanatory text, including how screen-share watermarks and recording are described.",
+          "product": "Meetings and events",
+          "sourceId": "doc-2026-12-29-custom-meeting-templates-overview-02"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-29T02:41:14.487Z",
+      "generatedAt": "2026-12-29T14:26:56.187Z",
       "usage": {
-        "inputTokens": 1020,
-        "outputTokens": 693,
-        "costUsd": 0.001036
+        "inputTokens": 1725,
+        "outputTokens": 1916,
+        "costUsd": 0.002644
       }
     }
   },
@@ -1871,25 +1895,43 @@
       }
     },
     "2026-12-28": {
-      "headline": "SIP Gateway table now labels Rove and Yealink models by DECT role",
-      "overview": "The week brought one targeted SIP Gateway planning-document update: listed Rove and Yealink devices are now classified as “DECT Handset” or “DECT Base Station.” Firmware versions and update guidance are unchanged.",
-      "adminImpact": "Admins can identify handset and base-station models more easily when consulting the SIP Gateway device list. No action is required.",
+      "headline": "Meeting-template settings clarified while SIP Gateway device classifications become more precise",
+      "overview": "This was a documentation-maintenance week rather than a product rollout. Microsoft refined Teams meeting-template references, clarified call-quality guidance, and corrected SIP Gateway device classifications; the supplied updates identify no policy, configuration, availability, or recording-behavior changes.",
+      "adminImpact": "Administrators should use the revised references when reviewing meeting-template controls, implementing QoS, or identifying SIP Gateway hardware. No mandatory configuration or policy action is identified.",
       "keyChanges": [
         {
-          "title": "SIP Gateway device classifications were made more specific",
-          "detail": "The supported-device table now identifies listed Rove and Yealink models as “DECT Handset” or “DECT Base Station” instead of broader or abbreviated labels. Firmware versions and update guidance remain documented.",
+          "title": "Meeting-template references sharpen descriptions of protection and participation controls",
+          "detail": "The Meeting Templates Sensitivity Labels Policies page refined descriptions for watermarks, encryption, attendee visibility, and meeting chat. The Custom Meeting Templates Overview also clarified screen-share watermark and recording descriptions. These changes improve reference accuracy for reviewing template and sensitivity-label settings without indicating a settings change.",
+          "product": "Meetings and events",
+          "sourceId": "doc-2026-12-29-meeting-templates-sensitivity-labels-policies-05"
+        },
+        {
+          "title": "SIP Gateway tables now distinguish Rove and Yealink DECT roles",
+          "detail": "The supported-device table classifies listed Rove and Yealink models as either DECT Handset or DECT Base Station, replacing broader or abbreviated labels. Firmware versions and update guidance remain documented, and no administrator action is specified.",
           "product": "Devices",
           "sourceId": "doc-2026-12-29-sip-gateway-plan-01"
+        },
+        {
+          "title": "Call-quality guidance now links QoS explanations to implementation instructions",
+          "detail": "The Monitor Call Quality page refined its explanation of federated-meeting visibility and QoS, and its QoS link now explicitly points to implementation instructions. This gives administrators a clearer path from call-quality review to QoS deployment guidance.",
+          "product": "Call quality",
+          "sourceId": "doc-2026-12-29-monitor-call-quality-qos-06"
+        },
+        {
+          "title": "Compliance guidance clarifies migrated Stream recordings while retaining existing retention advice",
+          "detail": "The recordings compliance page updated wording about migrated Stream (Classic) recordings. Its documented retention guidance remains unchanged, so the update provides clearer reference language rather than a new retention requirement.",
+          "product": "Meetings and events",
+          "sourceId": "doc-2026-12-29-manage-compliance-for-teams-recordings-of-meetings-and-events-microsoft-teams-04"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-29T02:41:14.487Z",
+      "generatedAt": "2026-12-29T14:26:56.187Z",
       "usage": {
-        "inputTokens": 833,
-        "outputTokens": 427,
-        "costUsd": 0.000679
+        "inputTokens": 1538,
+        "outputTokens": 1002,
+        "costUsd": 0.00151
       }
     }
   },
@@ -1941,54 +1983,54 @@
       }
     },
     "2026-12": {
-      "headline": "Teams device health alerts move to Teams Rooms Pro Management before January retirement",
-      "overview": "December’s administrator briefing centers on two hard deadlines and several control changes. Teams admin center device-state rules and health alerts retire by January 2027 without migrating existing configurations, while legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys by January 18. Teams is also replacing the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI, and external-chat file attachments become enabled by default in January. Documentation updates mixed metadata and formatting maintenance with substantive RSC preapproval guidance covering Graph PowerShell policies, app permission limits, and the Global Administrator requirement for the first connection.",
-      "adminImpact": "Rebuild device-state rules, health alerts, and integrations in the Teams Rooms Pro Management portal because existing TAC configurations and alerts will not migrate. Generate and configure eCDN runner keys through the Microsoft eCDN admin portal by January 18, 2027 for affected script-based and Direct Runner deployments on Windows and Mac. Update automation and policy references for MeetingAI and TranscriptionWithMeetingAI; existing settings will be auto-mapped and Microsoft says data processing will not change. Review whether default-on external-chat file sharing fits organizational policy and disable it through Teams PowerShell if required. Voice Phishing Detection is admin-enabled, so decide whether to enable it as the January preview arrives. For RSC preapproval, use the listed Graph权限",
+      "headline": "January brings Teams device-alert retirement, eCDN key enforcement, and AI policy changes",
+      "overview": "December’s most consequential Teams changes create three near-term administrator priorities: Teams admin center device-state rules and health alerts are moving to the Teams Rooms Pro Management portal, legacy Microsoft eCDN Silent Test runners need tenant-specific runner keys by January 18, and the Copilot meeting policy is being replaced by MeetingAI and TranscriptionWithMeetingAI. Teams will also enable external-chat file attachments by default, while PSTN participants will receive a combined consent prompt for recording, transcription, and Copilot.",
+      "adminImpact": "Rebuild device-state rules, health alerts, and integrations in the Teams Rooms Pro Management portal before the January 2027 retirement because existing Teams admin center configurations will not migrate. Generate and configure eCDN runner keys by January 18, 2027, and update scripts that reference the Copilot meeting policy for the two new meeting-AI policies. Review whether default file sharing in external chats fits organizational policy; administrators can disable it through Teams PowerShell. Support teams should also account for PSTN participants remaining muted until they consent.",
       "keyChanges": [
         {
-          "title": "Teams admin center device health monitoring moves to Pro Management",
-          "detail": "Teams admin center device-state rules and health alerts retire by January 2027. Health monitoring moves to the Teams Rooms Pro Management portal, but existing TAC configurations and alerts will not migrate, requiring administrators to rebuild alerts and integrations there. The end-user experience remains unchanged.",
+          "title": "Teams admin center device rules and health alerts retire in January",
+          "detail": "Device state rules and health alerts in the Teams admin center will retire by January 2027. Monitoring is moving to the Teams Rooms Pro Management portal, and existing TAC configurations and alerts will not migrate, so administrators must recreate alerts and integrations there.",
           "product": "Teams",
           "sourceId": "MC1469551"
         },
         {
-          "title": "Tenant-specific keys become mandatory for legacy eCDN Silent Test runners",
-          "detail": "Legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys by January 18, 2027. The requirement covers script-based and Direct Runner deployments on Windows and Mac; administrators should generate and configure the keys in the Microsoft eCDN admin portal.",
+          "title": "Legacy Microsoft eCDN Silent Test runners require runner keys by January 18",
+          "detail": "Legacy script-based and Direct Runner deployments on Windows and Mac must use tenant-specific runner keys by January 18, 2027. Keys are generated and configured through the Microsoft eCDN admin portal to meet the new security requirement.",
           "product": "Teams",
           "sourceId": "MC1575961"
         },
         {
-          "title": "Copilot meeting controls split into MeetingAI and TranscriptionWithMeetingAI",
-          "detail": "Starting in January 2027, Teams replaces the Copilot meeting policy with two policies: MeetingAI and TranscriptionWithMeetingAI. Existing settings will be automatically mapped, but policy scripts and references need updating. Microsoft says the change does not alter data processing.",
+          "title": "Teams replaces the Copilot meeting policy with two AI controls",
+          "detail": "The existing Copilot meeting policy is being replaced by MeetingAI and TranscriptionWithMeetingAI, separating control of meeting AI and transcription. Existing settings will be automatically mapped, but administrators need to update scripts and policy references before the January 2027 rollout; Microsoft says data processing will not change.",
           "product": "Teams",
           "sourceId": "MC1532253"
         },
         {
-          "title": "External-chat file sharing turns on by default",
-          "detail": "Beginning in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. OneDrive and SharePoint sharing policies still apply; files are stored in the sender’s OneDrive and permissions are assigned to chat participants. Administrators can disable the capability through Teams PowerShell.",
+          "title": "External-chat file attachments become enabled by default",
+          "detail": "Starting in January 2027, external chats will support Attach file and drag-and-drop by default. Files remain in the sender’s OneDrive and inherit permissions for chat participants under existing OneDrive and SharePoint sharing policies; administrators can disable the capability through Teams PowerShell.",
           "product": "Teams",
           "sourceId": "MC1479514"
         },
         {
-          "title": "Voice Phishing Detection adds admin-enabled external-call warnings",
-          "detail": "AI-based Voice Phishing Detection for external one-to-one VoIP calls is scheduled for public preview in January 2027 and general availability in February. When enabled by administrators, it scans call transcripts for social-engineering attempts and warns users with visual and audio alerts.",
+          "title": "PSTN participants receive explicit consent prompts for meeting Copilot",
+          "detail": "From mid-January 2027, Teams will combine consent for recording, transcription, and Copilot into one prompt for PSTN participants in meetings and one-to-one calls. Participants press 1 to consent or 2 to decline and remain muted until they consent.",
           "product": "Teams",
-          "sourceId": "MC1584670"
+          "sourceId": "MC1593027"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-29T02:41:14.487Z",
+      "generatedAt": "2026-12-29T14:26:56.187Z",
       "usage": {
-        "inputTokens": 6643,
-        "outputTokens": 8815,
-        "costUsd": 0.011907
+        "inputTokens": 6641,
+        "outputTokens": 3239,
+        "costUsd": 0.005215
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-29T02:41:14.487Z",
+  "generatedAt": "2026-12-29T14:26:56.187Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -2151,22 +2193,22 @@
       "costUsd": 0.019645
     },
     "2026-12-29": {
-      "inputTokens": 8496,
-      "outputTokens": 9935,
-      "requests": 3,
-      "costUsd": 0.013621
+      "inputTokens": 18400,
+      "outputTokens": 16092,
+      "requests": 6,
+      "costUsd": 0.02299
     }
   },
   "lastRun": {
-    "inputTokens": 8496,
-    "outputTokens": 9935,
+    "inputTokens": 9904,
+    "outputTokens": 6157,
     "requests": 3,
-    "costUsd": 0.013621
+    "costUsd": 0.009369
   },
   "totalUsage": {
-    "inputTokens": 874455,
-    "outputTokens": 875799,
-    "requests": 197,
-    "costUsd": 1.225849
+    "inputTokens": 884359,
+    "outputTokens": 881956,
+    "requests": 200,
+    "costUsd": 1.235218
   }
 }

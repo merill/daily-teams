@@ -1479,49 +1479,43 @@
       }
     },
     "2026-12-29": {
-      "headline": "SIP Gateway labels DECT models more precisely as handset or base station",
-      "overview": "Seven Microsoft Learn pages were updated, mostly for dates, grammar, punctuation, and explanatory wording. The practical exceptions are a more precise SIP Gateway device table, a direct QoS implementation link, and clearer meeting-compliance and template references.",
-      "adminImpact": "Most administrators have no configuration work from this set. Device teams can identify SIP Gateway hardware more accurately, while call-quality teams can reach QoS implementation guidance directly. Meeting and compliance owners can use the revised wording when reviewing the affected settings and guidance.",
+      "headline": "Teams Meeting Migration Service guidance details manual CVI runs and future invitation rewrites",
+      "overview": "The period’s main operational item is the new Meeting Migration Service (MMS) page: CVI migrations require a manual MMS run after partner policy changes, and MMS updates future invitations by overwriting the online meeting information block. The remaining updates are mostly reference maintenance, with useful clarifications to meeting-template settings, QoS implementation links, and SIP Gateway device labels and tables.",
+      "adminImpact": "Admins handling CVI migrations should review MMS triggers, processing timing, limitations, retries, and the manual CVI procedure, then account for the online-meeting block being overwritten in future invitations. SIP Gateway and QoS administrators gain clearer lookup and implementation references; the meeting-template and recording edits identify no configuration action.",
       "keyChanges": [
         {
-          "title": "SIP Gateway device classifications are more precise",
-          "detail": "The supported-device table now identifies listed Rove and Yealink models as either DECT Handset or DECT Base Station. Firmware versions and update guidance remain documented alongside the revised classifications.",
+          "title": "MMS guidance specifies CVI execution and invitation updates",
+          "detail": "The new page documents MMS triggers, processing delays, limitations, and retries. For CVI migrations, administrators must run MMS manually after partner policy changes; MMS updates future meeting invitations and overwrites the online meeting information block.",
+          "product": "Migration",
+          "sourceId": "doc-2026-12-29-using-the-meeting-migration-service-mms-microsoft-teams-01"
+        },
+        {
+          "title": "SIP Gateway tables clarify DECT device categories",
+          "detail": "Listed Rove and Yealink models are now classified explicitly as DECT Handset or DECT Base Station instead of broader or abbreviated labels. Firmware versions and update guidance remain part of the device reference.",
           "product": "Devices",
-          "sourceId": "doc-2026-12-29-sip-gateway-plan-01"
+          "sourceId": "doc-2026-12-29-sip-gateway-plan-02"
+        },
+        {
+          "title": "Meeting-template guidance sharpens setting descriptions",
+          "detail": "The policy reference refines descriptions for watermarks, encryption, attendee visibility, and meeting chat across meeting templates and sensitivity-label settings, giving administrators a clearer reference when reviewing those controls.",
+          "product": "Meetings and events",
+          "sourceId": "doc-2026-12-29-meeting-templates-sensitivity-labels-policies-06"
         },
         {
           "title": "Call-quality guidance links directly to QoS implementation instructions",
-          "detail": "The Monitor Call Quality page now explicitly points its QoS link to implementation instructions and refines explanations of QoS and federated-meeting visibility.",
+          "detail": "The monitoring guidance now points explicitly to QoS implementation instructions and tightens the explanation of federated-meeting visibility and QoS details, helping administrators move from monitoring information to implementation guidance.",
           "product": "Call quality",
-          "sourceId": "doc-2026-12-29-monitor-call-quality-qos-06"
-        },
-        {
-          "title": "Compliance guidance clarifies migrated Stream Classic recordings",
-          "detail": "The recordings compliance page uses clearer wording when describing migrated Stream (Classic) recordings, while its documented retention guidance remains unchanged.",
-          "product": "Meetings and events",
-          "sourceId": "doc-2026-12-29-manage-compliance-for-teams-recordings-of-meetings-and-events-microsoft-teams-04"
-        },
-        {
-          "title": "Meeting-template references refine descriptions of key controls",
-          "detail": "The meeting templates, sensitivity labels, and policies page now gives clearer descriptions of watermarks, encryption, attendee visibility, and meeting chat settings.",
-          "product": "Meetings and events",
-          "sourceId": "doc-2026-12-29-meeting-templates-sensitivity-labels-policies-05"
-        },
-        {
-          "title": "Custom template tables clarify screen-share watermark and recording options",
-          "detail": "The Custom Meeting Templates Overview page revised its table descriptions and explanatory text, including how screen-share watermarks and recording are described.",
-          "product": "Meetings and events",
-          "sourceId": "doc-2026-12-29-custom-meeting-templates-overview-02"
+          "sourceId": "doc-2026-12-29-monitor-call-quality-qos-07"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-29T14:26:56.187Z",
+      "generatedAt": "2026-12-29T20:26:48.243Z",
       "usage": {
-        "inputTokens": 1725,
-        "outputTokens": 1916,
-        "costUsd": 0.002644
+        "inputTokens": 1987,
+        "outputTokens": 3088,
+        "costUsd": 0.004103
       }
     }
   },
@@ -1895,43 +1889,43 @@
       }
     },
     "2026-12-28": {
-      "headline": "Meeting-template settings clarified while SIP Gateway device classifications become more precise",
-      "overview": "This was a documentation-maintenance week rather than a product rollout. Microsoft refined Teams meeting-template references, clarified call-quality guidance, and corrected SIP Gateway device classifications; the supplied updates identify no policy, configuration, availability, or recording-behavior changes.",
-      "adminImpact": "Administrators should use the revised references when reviewing meeting-template controls, implementing QoS, or identifying SIP Gateway hardware. No mandatory configuration or policy action is identified.",
+      "headline": "New MMS guidance details CVI execution, timing, retries, and invitation overwrites",
+      "overview": "The week was led by a new Meeting Migration Service (MMS) article covering triggers, processing limitations, timing, retries, and future-meeting invitation updates. Other notable edits clarified SIP Gateway device classifications, linked QoS monitoring guidance directly to implementation instructions, and refined meeting-template setting descriptions. The remaining updates were primarily dates, grammar, punctuation, and wording improvements.",
+      "adminImpact": "Administrators handling CVI migrations should follow the documented procedure: MMS must be run manually after partner policy changes, with processing timing, retries, and limitations taken into account. MMS overwrites the online meeting information block in future invitations. The updated SIP Gateway and QoS references can support device identification and QoS implementation; no broader configuration change or required action is identified.",
       "keyChanges": [
         {
-          "title": "Meeting-template references sharpen descriptions of protection and participation controls",
-          "detail": "The Meeting Templates Sensitivity Labels Policies page refined descriptions for watermarks, encryption, attendee visibility, and meeting chat. The Custom Meeting Templates Overview also clarified screen-share watermark and recording descriptions. These changes improve reference accuracy for reviewing template and sensitivity-label settings without indicating a settings change.",
-          "product": "Meetings and events",
-          "sourceId": "doc-2026-12-29-meeting-templates-sensitivity-labels-policies-05"
+          "title": "MMS documentation adds the CVI migration procedure and processing details",
+          "detail": "The new page documents MMS triggers, processing timing, limitations, and retries. CVI migrations require manual MMS execution after partner policy changes, and MMS updates future meeting invitations by overwriting the online meeting information block.",
+          "product": "Migration",
+          "sourceId": "doc-2026-12-29-using-the-meeting-migration-service-mms-microsoft-teams-01"
         },
         {
-          "title": "SIP Gateway tables now distinguish Rove and Yealink DECT roles",
-          "detail": "The supported-device table classifies listed Rove and Yealink models as either DECT Handset or DECT Base Station, replacing broader or abbreviated labels. Firmware versions and update guidance remain documented, and no administrator action is specified.",
+          "title": "SIP Gateway tables now distinguish DECT handsets from base stations",
+          "detail": "Rove and Yealink models are classified explicitly as DECT Handset or DECT Base Station instead of broader or abbreviated labels. Firmware versions and update guidance remain documented for administrators consulting the supported-device list.",
           "product": "Devices",
-          "sourceId": "doc-2026-12-29-sip-gateway-plan-01"
+          "sourceId": "doc-2026-12-29-sip-gateway-plan-08"
         },
         {
-          "title": "Call-quality guidance now links QoS explanations to implementation instructions",
-          "detail": "The Monitor Call Quality page refined its explanation of federated-meeting visibility and QoS, and its QoS link now explicitly points to implementation instructions. This gives administrators a clearer path from call-quality review to QoS deployment guidance.",
+          "title": "Call-quality guidance now points directly to QoS implementation instructions",
+          "detail": "The monitoring article refined its explanations of federated-meeting visibility and QoS, and its QoS link now explicitly directs administrators to implementation instructions.",
           "product": "Call quality",
-          "sourceId": "doc-2026-12-29-monitor-call-quality-qos-06"
+          "sourceId": "doc-2026-12-29-monitor-call-quality-qos-07"
         },
         {
-          "title": "Compliance guidance clarifies migrated Stream recordings while retaining existing retention advice",
-          "detail": "The recordings compliance page updated wording about migrated Stream (Classic) recordings. Its documented retention guidance remains unchanged, so the update provides clearer reference language rather than a new retention requirement.",
+          "title": "Meeting-template references clarify security and collaboration setting descriptions",
+          "detail": "The policy reference refined descriptions for watermarks, encryption, attendee visibility, and meeting chat across meeting templates and sensitivity-label settings, giving administrators clearer reference material when reviewing those controls.",
           "product": "Meetings and events",
-          "sourceId": "doc-2026-12-29-manage-compliance-for-teams-recordings-of-meetings-and-events-microsoft-teams-04"
+          "sourceId": "doc-2026-12-29-meeting-templates-sensitivity-labels-policies-06"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-29T14:26:56.187Z",
+      "generatedAt": "2026-12-29T20:26:48.243Z",
       "usage": {
-        "inputTokens": 1538,
-        "outputTokens": 1002,
-        "costUsd": 0.00151
+        "inputTokens": 1800,
+        "outputTokens": 2579,
+        "costUsd": 0.003455
       }
     }
   },
@@ -1983,54 +1977,54 @@
       }
     },
     "2026-12": {
-      "headline": "January brings Teams device-alert retirement, eCDN key enforcement, and AI policy changes",
-      "overview": "December’s most consequential Teams changes create three near-term administrator priorities: Teams admin center device-state rules and health alerts are moving to the Teams Rooms Pro Management portal, legacy Microsoft eCDN Silent Test runners need tenant-specific runner keys by January 18, and the Copilot meeting policy is being replaced by MeetingAI and TranscriptionWithMeetingAI. Teams will also enable external-chat file attachments by default, while PSTN participants will receive a combined consent prompt for recording, transcription, and Copilot.",
-      "adminImpact": "Rebuild device-state rules, health alerts, and integrations in the Teams Rooms Pro Management portal before the January 2027 retirement because existing Teams admin center configurations will not migrate. Generate and configure eCDN runner keys by January 18, 2027, and update scripts that reference the Copilot meeting policy for the two new meeting-AI policies. Review whether default file sharing in external chats fits organizational policy; administrators can disable it through Teams PowerShell. Support teams should also account for PSTN participants remaining muted until they consent.",
+      "headline": "Teams device health alerts move to Teams Rooms Pro Management before January 2027 retirement",
+      "overview": "Teams admin center device-state rules and health alerts are the month’s clearest deadline: they retire by January 2027 in favor of Teams Rooms Pro Management, and existing configurations will not migrate. Microsoft also set a January 18, 2027 deadline for tenant-specific keys on legacy Microsoft eCDN Silent Test runners, split the Copilot meeting policy into MeetingAI and TranscriptionWithMeetingAI, and will enable external-chat file attachments by default. A new Meeting Migration Service article adds detailed CVI migration procedures and invitation-overwrite guidance.",
+      "adminImpact": "Rebuild device-state rules, health alerts, and related integrations in Teams Rooms Pro Management because Teams admin center configurations will not migrate. Generate and configure eCDN runner keys by January 18, 2027. Update scripts and policy references that use the Copilot meeting policy. Review whether default external-chat file sharing fits organizational policy and disable it through Teams PowerShell if necessary. For CVI migrations, follow the documented manual MMS procedure and account for processing delays, retries, limitations, and overwriting of the online meeting information block in future invitations.",
       "keyChanges": [
         {
-          "title": "Teams admin center device rules and health alerts retire in January",
-          "detail": "Device state rules and health alerts in the Teams admin center will retire by January 2027. Monitoring is moving to the Teams Rooms Pro Management portal, and existing TAC configurations and alerts will not migrate, so administrators must recreate alerts and integrations there.",
+          "title": "Teams admin center device health rules and alerts retire",
+          "detail": "Device state rules and health alerts in the Teams admin center will retire by January 2027, with monitoring moving to the Teams Rooms Pro Management portal. Existing TAC configurations and alerts will not migrate, so administrators must recreate alerts and integrations in the new portal.",
           "product": "Teams",
           "sourceId": "MC1469551"
         },
         {
-          "title": "Legacy Microsoft eCDN Silent Test runners require runner keys by January 18",
-          "detail": "Legacy script-based and Direct Runner deployments on Windows and Mac must use tenant-specific runner keys by January 18, 2027. Keys are generated and configured through the Microsoft eCDN admin portal to meet the new security requirement.",
+          "title": "Legacy Microsoft eCDN Silent Test runners require tenant-specific keys",
+          "detail": "By January 18, 2027, legacy script-based and Direct Runner Silent Test deployments on Windows and Mac must use tenant-specific runner keys. Administrators should generate and configure the keys through the Microsoft eCDN admin portal before enforcement.",
           "product": "Teams",
           "sourceId": "MC1575961"
         },
         {
-          "title": "Teams replaces the Copilot meeting policy with two AI controls",
-          "detail": "The existing Copilot meeting policy is being replaced by MeetingAI and TranscriptionWithMeetingAI, separating control of meeting AI and transcription. Existing settings will be automatically mapped, but administrators need to update scripts and policy references before the January 2027 rollout; Microsoft says data processing will not change.",
+          "title": "Copilot meeting controls split into two policies",
+          "detail": "Teams is replacing the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI for separate control of meeting AI and transcription. Existing settings will be automatically mapped, but administrators need to update scripts and policy references ahead of the January 2027 rollout.",
           "product": "Teams",
           "sourceId": "MC1532253"
         },
         {
-          "title": "External-chat file attachments become enabled by default",
-          "detail": "Starting in January 2027, external chats will support Attach file and drag-and-drop by default. Files remain in the sender’s OneDrive and inherit permissions for chat participants under existing OneDrive and SharePoint sharing policies; administrators can disable the capability through Teams PowerShell.",
+          "title": "External-chat file sharing becomes enabled by default",
+          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Files remain in the sender’s OneDrive, participant permissions are assigned automatically, and existing OneDrive and SharePoint sharing policies continue to apply; administrators can disable the capability through Teams PowerShell.",
           "product": "Teams",
           "sourceId": "MC1479514"
         },
         {
-          "title": "PSTN participants receive explicit consent prompts for meeting Copilot",
-          "detail": "From mid-January 2027, Teams will combine consent for recording, transcription, and Copilot into one prompt for PSTN participants in meetings and one-to-one calls. Participants press 1 to consent or 2 to decline and remain muted until they consent.",
-          "product": "Teams",
-          "sourceId": "MC1593027"
+          "title": "New MMS guidance documents the CVI migration procedure",
+          "detail": "A new Meeting Migration Service article documents triggers, processing timing, retries, limitations, and future-invitation updates. It specifies that CVI migrations require manual MMS execution after partner policy changes and that MMS overwrites the online meeting information block in future invitations.",
+          "product": "Migration",
+          "sourceId": "doc-2026-12-29-using-the-meeting-migration-service-mms-microsoft-teams-01"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-29T14:26:56.187Z",
+      "generatedAt": "2026-12-29T20:26:48.243Z",
       "usage": {
-        "inputTokens": 6641,
-        "outputTokens": 3239,
-        "costUsd": 0.005215
+        "inputTokens": 6724,
+        "outputTokens": 4296,
+        "costUsd": 0.0065
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-29T14:26:56.187Z",
+  "generatedAt": "2026-12-29T20:26:48.243Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -2193,22 +2187,22 @@
       "costUsd": 0.019645
     },
     "2026-12-29": {
-      "inputTokens": 18400,
-      "outputTokens": 16092,
-      "requests": 6,
-      "costUsd": 0.02299
+      "inputTokens": 28911,
+      "outputTokens": 26055,
+      "requests": 9,
+      "costUsd": 0.037048
     }
   },
   "lastRun": {
-    "inputTokens": 9904,
-    "outputTokens": 6157,
+    "inputTokens": 10511,
+    "outputTokens": 9963,
     "requests": 3,
-    "costUsd": 0.009369
+    "costUsd": 0.014058
   },
   "totalUsage": {
-    "inputTokens": 884359,
-    "outputTokens": 881956,
-    "requests": 200,
-    "costUsd": 1.235218
+    "inputTokens": 894870,
+    "outputTokens": 891919,
+    "requests": 203,
+    "costUsd": 1.249276
   }
 }

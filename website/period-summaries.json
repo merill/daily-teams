@@ -1477,6 +1477,28 @@
         "outputTokens": 2523,
         "costUsd": 0.003331
       }
+    },
+    "2026-12-29": {
+      "headline": "SIP Gateway table now labels Rove and Yealink models by DECT role",
+      "overview": "The period contained one Devices documentation update: the SIP Gateway supported-device table now uses explicit DECT role classifications for listed Rove and Yealink models.",
+      "adminImpact": "Admins can identify handset and base-station models more easily when consulting the SIP Gateway device list. No action is required; firmware versions and update guidance remain documented.",
+      "keyChanges": [
+        {
+          "title": "Explicit DECT classifications for Rove and Yealink models",
+          "detail": "The supported-device table now classifies listed Rove and Yealink models as “DECT Handset” or “DECT Base Station” instead of broader or abbreviated labels.",
+          "product": "Devices",
+          "sourceId": "doc-2026-12-29-sip-gateway-plan-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-29T02:41:14.487Z",
+      "usage": {
+        "inputTokens": 1020,
+        "outputTokens": 693,
+        "costUsd": 0.001036
+      }
     }
   },
   "weeks": {
@@ -1847,6 +1869,28 @@
         "outputTokens": 6637,
         "costUsd": 0.008657
       }
+    },
+    "2026-12-28": {
+      "headline": "SIP Gateway table now labels Rove and Yealink models by DECT role",
+      "overview": "The week brought one targeted SIP Gateway planning-document update: listed Rove and Yealink devices are now classified as “DECT Handset” or “DECT Base Station.” Firmware versions and update guidance are unchanged.",
+      "adminImpact": "Admins can identify handset and base-station models more easily when consulting the SIP Gateway device list. No action is required.",
+      "keyChanges": [
+        {
+          "title": "SIP Gateway device classifications were made more specific",
+          "detail": "The supported-device table now identifies listed Rove and Yealink models as “DECT Handset” or “DECT Base Station” instead of broader or abbreviated labels. Firmware versions and update guidance remain documented.",
+          "product": "Devices",
+          "sourceId": "doc-2026-12-29-sip-gateway-plan-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-29T02:41:14.487Z",
+      "usage": {
+        "inputTokens": 833,
+        "outputTokens": 427,
+        "costUsd": 0.000679
+      }
     }
   },
   "months": {
@@ -1897,77 +1941,59 @@
       }
     },
     "2026-12": {
-      "headline": "Teams device health monitoring shifts from TAC to Pro Management by January 2027",
-      "overview": "December’s most consequential administrator work is the move of Teams device health monitoring out of the Teams admin center: device state rules and health alerts will retire, and existing configurations will not migrate. A separate January 18 deadline requires tenant-specific Microsoft eCDN runner keys. Teams is also replacing its Copilot meeting policy with two controls, enabling external-chat file attachments by default, and extending mixed MTO group-chat messaging to desktop and web.",
-      "adminImpact": "Prioritize rebuilding device-state rules, health alerts, and integrations in the Teams Rooms Pro Management portal before the January 2027 retirement. Generate and configure eCDN runner keys by January 18, 2027. Update automation that references the Copilot meeting policy, review the external-chat file-sharing default and disable it through Teams PowerShell if necessary, and inform users about the MTO messaging change, which requires no administrator action.",
+      "headline": "Teams device health alerts move to Teams Rooms Pro Management before January retirement",
+      "overview": "December’s administrator briefing centers on two hard deadlines and several control changes. Teams admin center device-state rules and health alerts retire by January 2027 without migrating existing configurations, while legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys by January 18. Teams is also replacing the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI, and external-chat file attachments become enabled by default in January. Documentation updates mixed metadata and formatting maintenance with substantive RSC preapproval guidance covering Graph PowerShell policies, app permission limits, and the Global Administrator requirement for the first connection.",
+      "adminImpact": "Rebuild device-state rules, health alerts, and integrations in the Teams Rooms Pro Management portal because existing TAC configurations and alerts will not migrate. Generate and configure eCDN runner keys through the Microsoft eCDN admin portal by January 18, 2027 for affected script-based and Direct Runner deployments on Windows and Mac. Update automation and policy references for MeetingAI and TranscriptionWithMeetingAI; existing settings will be auto-mapped and Microsoft says data processing will not change. Review whether default-on external-chat file sharing fits organizational policy and disable it through Teams PowerShell if required. Voice Phishing Detection is admin-enabled, so decide whether to enable it as the January preview arrives. For RSC preapproval, use the listed Graph权限",
       "keyChanges": [
         {
-          "title": "Teams admin center health alerts retire; Pro Management becomes the destination",
-          "detail": "By January 2027, Teams admin center device state rules and health alerts will retire. Existing configurations and alerts will not migrate, so administrators must reconfigure alerts and integrations in the Teams Rooms Pro Management portal. The end-user experience remains unchanged.",
-          "product": "Teams device management",
+          "title": "Teams admin center device health monitoring moves to Pro Management",
+          "detail": "Teams admin center device-state rules and health alerts retire by January 2027. Health monitoring moves to the Teams Rooms Pro Management portal, but existing TAC configurations and alerts will not migrate, requiring administrators to rebuild alerts and integrations there. The end-user experience remains unchanged.",
+          "product": "Teams",
           "sourceId": "MC1469551"
         },
         {
-          "title": "Legacy Microsoft eCDN Silent Test runners require tenant-specific keys",
-          "detail": "By January 18, 2027, script-based and Direct Runner Silent Test deployments on Windows and Mac must use tenant-specific runner keys. Administrators should generate and configure the keys through the Microsoft eCDN admin portal before enforcement.",
-          "product": "Microsoft eCDN",
+          "title": "Tenant-specific keys become mandatory for legacy eCDN Silent Test runners",
+          "detail": "Legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys by January 18, 2027. The requirement covers script-based and Direct Runner deployments on Windows and Mac; administrators should generate and configure the keys in the Microsoft eCDN admin portal.",
+          "product": "Teams",
           "sourceId": "MC1575961"
         },
         {
-          "title": "Copilot meeting control splits into MeetingAI and transcription policies",
-          "detail": "Starting in January 2027, Teams will replace the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI. Existing settings will be automatically mapped, but administrators should update scripts and policy references. Microsoft says data processing will not change.",
-          "product": "Teams meetings and Copilot",
+          "title": "Copilot meeting controls split into MeetingAI and TranscriptionWithMeetingAI",
+          "detail": "Starting in January 2027, Teams replaces the Copilot meeting policy with two policies: MeetingAI and TranscriptionWithMeetingAI. Existing settings will be automatically mapped, but policy scripts and references need updating. Microsoft says the change does not alter data processing.",
+          "product": "Teams",
           "sourceId": "MC1532253"
         },
         {
-          "title": "External-chat file attachments become enabled by default",
-          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Existing OneDrive and SharePoint sharing policies still apply; files are stored in the sender’s OneDrive with permissions automatically assigned to chat participants. Administrators can disable the experience through Teams PowerShell.",
-          "product": "Teams external chats",
+          "title": "External-chat file sharing turns on by default",
+          "detail": "Beginning in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. OneDrive and SharePoint sharing policies still apply; files are stored in the sender’s OneDrive and permissions are assigned to chat participants. Administrators can disable the capability through Teams PowerShell.",
+          "product": "Teams",
           "sourceId": "MC1479514"
         },
         {
-          "title": "Mixed MTO group chats gain desktop and web messaging",
-          "detail": "Rollout starts in December 2026 and completes by February 2027, adding desktop and web messaging to mixed multi-tenant organization group chats in line with mobile behavior. Chats containing only MTO users remain blocked. No administrator action is required, but user communication is recommended.",
-          "product": "Teams multi-tenant organization group chats",
-          "sourceId": "MC1583201"
+          "title": "Voice Phishing Detection adds admin-enabled external-call warnings",
+          "detail": "AI-based Voice Phishing Detection for external one-to-one VoIP calls is scheduled for public preview in January 2027 and general availability in February. When enabled by administrators, it scans call transcripts for social-engineering attempts and warns users with visual and audio alerts.",
+          "product": "Teams",
+          "sourceId": "MC1584670"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-25T02:29:42.063Z",
+      "generatedAt": "2026-12-29T02:41:14.487Z",
       "usage": {
-        "inputTokens": 6542,
-        "outputTokens": 5291,
-        "costUsd": 0.007658
+        "inputTokens": 6643,
+        "outputTokens": 8815,
+        "costUsd": 0.011907
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-25T02:29:42.063Z",
+  "generatedAt": "2026-12-29T02:41:14.487Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
   },
   "usageByDay": {
-    "2026-11-20": {
-      "inputTokens": 35172,
-      "outputTokens": 27552,
-      "requests": 6,
-      "costUsd": 0.040097
-    },
-    "2026-11-21": {
-      "inputTokens": 36920,
-      "outputTokens": 38393,
-      "requests": 6,
-      "costUsd": 0.053455
-    },
-    "2026-11-22": {
-      "inputTokens": 17492,
-      "outputTokens": 13754,
-      "requests": 3,
-      "costUsd": 0.020003
-    },
     "2026-11-24": {
       "inputTokens": 28220,
       "outputTokens": 36612,
@@ -2123,18 +2149,24 @@
       "outputTokens": 14451,
       "requests": 3,
       "costUsd": 0.019645
+    },
+    "2026-12-29": {
+      "inputTokens": 8496,
+      "outputTokens": 9935,
+      "requests": 3,
+      "costUsd": 0.013621
     }
   },
   "lastRun": {
-    "inputTokens": 11519,
-    "outputTokens": 14451,
+    "inputTokens": 8496,
+    "outputTokens": 9935,
     "requests": 3,
-    "costUsd": 0.019645
+    "costUsd": 0.013621
   },
   "totalUsage": {
-    "inputTokens": 865959,
-    "outputTokens": 865864,
-    "requests": 194,
-    "costUsd": 1.212228
+    "inputTokens": 874455,
+    "outputTokens": 875799,
+    "requests": 197,
+    "costUsd": 1.225849
   }
 }

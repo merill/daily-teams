@@ -1,0 +1,115 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Teams/devices/certified-hardware-android.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "patch": "diff --git a/Teams/devices/certified-hardware-android.md b/Teams/devices/certified-hardware-android.md\nindex cdade0b..83f72b1 100644\n--- a/Teams/devices/certified-hardware-android.md\n+++ b/Teams/devices/certified-hardware-android.md\n@@ -124,7 +124,6 @@ For updates regarding certification and/or Microsoft support end dates, see [And\n | Logitech Rally Bar Mini (VR0020) | `CollabOS-2.0.23` | August 15, 2028 | Small Meeting Room (4.5 m x 4.5 m) | 12 |\r\n | Logitech Tap IP Touch console (VR0029) | `CollabOS-2.0.21` | August 15, 2028 | Compatible with Logitech Roommate, Rally Bar, Rally Bar Mini, Rally Bar Huddle and Rally Board 65 | 12 |\r\n | Logitech Roommate (VR0030) | `CollabOS-2.0.30` | August 15, 2028 | Large meeting room (4.5 m x 8.5 m) | 12 |\r\n-| Logitech Rally Bar Huddle (VR0034) | `CollabOS-1.10.53` | September 3, 2026 (re-certification is pending) | Focus room (2.4 m x 2.4 m) | 11 |\r\n | Logitech Rally Board 65 (VR0039) | `CollabOS-1.13.7` | August 15, 2028 | Medium size room (4.5 m x 6 m) | 13 |\r\n | Logitech Tap USB Touch Console | `N/A` | August 15, 2028 | Compatible with Logitech Rally Bar, Rally Bar Mini, Roommate and Rally Board 65 | `N/A` |\r\n | Logitech Scribe Content Camera | `N/A` | August 15, 2028 | Compatible with Logitech Rally Bar, Rally Bar Mini, Roommate and Rally Board 65 | `N/A` |\r\n@@ -1641,6 +1640,7 @@ Remote control functionality is not supported on Teams Rooms on Android. To mana\n \r\n | Device Category | Device Model | Android OS Version | Certification end date | Microsoft support end date |\r\n | --- | --- | --- | --- | --- |\r\n+| Teams Rooms for Android | Logitech Rally Bar Huddle (VR0034) | 11 | September 3, 2026 (re-certification is pending) | September 3, 2027 |\r\n | Teams Rooms for Android | Audiocodes RXV80 | 9 | August 5, 2023 | August 5, 2025 |\r\n | Teams Rooms for Android | Yealink VC210 | 9 | August 5, 2023 | August 5, 2025 |\r\n | Teams Rooms for Android | EPOS Expand Vision 3T | 9 | August 5, 2023 | September 3, 2025 |\r\n",
+      "baseCommitSha": "946dc4a8d5261b8bb90917820aa8c0cdb437e729",
+      "commitSha": "5f9b6246772fc8fab2a69e38deae10f7cad8d4fb",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-30 22:35:09 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/devices/certified-hardware-android.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/devices/certified-hardware-android",
+      "eventId": "teams-docs:5f9b6246772fc8fab2a69e38deae10f7cad8d4fb:modified:Teams/devices/certified-hardware-android.md",
+      "firstSeenAt": "2026-12-31T02:29:49.187Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Logitech Rally Bar Huddle entry revised",
+        "summary": "The certified hardware table now identifies the Logitech Rally Bar Huddle (VR0034) under Teams Rooms for Android and includes September 3, 2027 alongside the existing certification information.",
+        "adminImpact": "Administrators reviewing certified Android hardware should use the revised table entry. No action is stated as required.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/devices/teams-panels-certified-hardware.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "patch": "diff --git a/Teams/devices/teams-panels-certified-hardware.md b/Teams/devices/teams-panels-certified-hardware.md\nindex 6210b41..59b89ae 100644\n--- a/Teams/devices/teams-panels-certified-hardware.md\n+++ b/Teams/devices/teams-panels-certified-hardware.md\n@@ -73,7 +73,6 @@ For updates regarding certification and/or Microsoft support end dates, see [And\n | Crestron TSS-1080 | `1.0004.0118` | August 15, 2028 | 13 |\r\n | Jabra Scheduler | `8.2.0-1` | August 15, 2028 | 13 |\r\n | Logitech Tap Scheduler 2 (VR0054) | `CollabOS-2.1.178` | October 04,2028 | 14 |\r\n-| Logitech Dock Flex (VR0035) | `1.10.81` | September 3, 2026 (re-certification is pending) | 10 |\r\n | Logitech TAP Scheduler (VR0028) | `CollabOS-2.0.36` | August 15, 2028 | 12 |\r\n | MaxHub Panel SP10 | `AVP202.00.20260309.1852` | October 15, 2029 | 15 |\r\n | Neat Pad Gen 2 Panel (nf25a5) | `NFA5.20260810.1518` | October 15, 2029 | 15 |\r\n@@ -372,6 +371,7 @@ Devices must be updated to newer application releases (when available) to remain\n # [End of certification](#tab/eol)\r\n | Device Category | Device Model | Android OS Version | Certification End Date | Microsoft Support End Date |\r\n | --- | --- | --- | --- | --- |\r\n+| Teams Panel | Logitech Dock Flex (VR0035) | 10 | September 3, 2026 | September 3, 2027 |\r\n | Teams Panel | EPOS Expand Control Panel | 10 | September 3, 2025 | September 3, 2025 |\r\n | Teams Panel | Yealink RoomPanel Plus | 11 | September 3, 2026 | September 3, 2027 |\r\n \r\n",
+      "baseCommitSha": "946dc4a8d5261b8bb90917820aa8c0cdb437e729",
+      "commitSha": "5f9b6246772fc8fab2a69e38deae10f7cad8d4fb",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-30 22:35:09 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/devices/teams-panels-certified-hardware.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/devices/teams-panels-certified-hardware",
+      "eventId": "teams-docs:5f9b6246772fc8fab2a69e38deae10f7cad8d4fb:modified:Teams/devices/teams-panels-certified-hardware.md",
+      "firstSeenAt": "2026-12-31T02:29:49.200Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Logitech Dock Flex certification entry updated",
+        "summary": "The Teams Panels hardware table now lists Logitech Dock Flex (VR0035) for Teams Panel, with a September 3, 2026 certification date and September 3, 2027 expiration date.",
+        "adminImpact": "Administrators can use the updated certification details when reviewing supported Teams Panel hardware. No action is stated as required.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Teams/devices/teams-phones-certified-hardware.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "patch": "diff --git a/Teams/devices/teams-phones-certified-hardware.md b/Teams/devices/teams-phones-certified-hardware.md\nindex 03c6530..2632612 100644\n--- a/Teams/devices/teams-phones-certified-hardware.md\n+++ b/Teams/devices/teams-phones-certified-hardware.md\n@@ -92,6 +92,7 @@ For updates regarding certification and/or Microsoft support end dates, see [And\n | Yealink MP66 W | `202.15.0.5` | October 15, 2029 | 15 |\r\n | Yealink EXP50 supported on MP56, MP58 | For each supported device model, see firmware version | August 15, 2027 | N/A |\r\n | Yealink EXP50 supported on MP56 E2, MP58 E2 | `176.15.0.160` | August 15, 2027 | N/A |\r\n+| Yealink EXP55 supported on MP55 E2 | `176.15.0.200` | October 15, 2029 | N/A |\r\n \r\n # [Firmware](#tab/firmware)\r\n The following are the latest firmware versions released using Microsoft Teams Pro Management Portal for each device and OEM along with the Teams, Authenticator, Intune, and Admin Agent applications bundled into the firmware release.\r\n",
+      "baseCommitSha": "946dc4a8d5261b8bb90917820aa8c0cdb437e729",
+      "commitSha": "5f9b6246772fc8fab2a69e38deae10f7cad8d4fb",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-30 22:35:09 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/devices/teams-phones-certified-hardware.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/devices/teams-phones-certified-hardware",
+      "eventId": "teams-docs:5f9b6246772fc8fab2a69e38deae10f7cad8d4fb:modified:Teams/devices/teams-phones-certified-hardware.md",
+      "firstSeenAt": "2026-12-31T02:29:49.208Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Yealink EXP55 support added for MP55 E2",
+        "summary": "The certified hardware documentation now lists Yealink EXP55 as supported on MP55 E2, with version 176.15.0.200 and an October 15, 2029 date.",
+        "adminImpact": "No action is required. Administrators can use this information when evaluating compatible hardware.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 3,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 3 updated, and 0 removed Microsoft Teams documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Teams devices",
+        "summary": "The certified hardware table now identifies the Logitech Rally Bar Huddle (VR0034) under Teams Rooms for Android and includes September 3, 2027 alongside the existing certification information. The Teams Panels hardware table now lists Logitech Dock Flex (VR0035) for Teams Panel, with a September 3, 2026 certification date and September 3, 2027 expiration date. The certified hardware documentation now lists Yealink EXP55 as supported on MP55 E2, with version 176.15.0.200 and an October 15, 2029 date.",
+        "sourceFiles": [
+          "Teams/devices/certified-hardware-android.md",
+          "Teams/devices/teams-panels-certified-hardware.md",
+          "Teams/devices/teams-phones-certified-hardware.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Teams devices",
+        "detail": "The certified hardware table now identifies the Logitech Rally Bar Huddle (VR0034) under Teams Rooms for Android and includes September 3, 2027 alongside the existing certification information. The Teams Panels hardware table now lists Logitech Dock Flex (VR0035) for Teams Panel, with a September 3, 2026 certification date and September 3, 2027 expiration date. The certified hardware documentation now lists Yealink EXP55 as supported on MP55 E2, with version 176.15.0.200 and an October 15, 2029 date."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}

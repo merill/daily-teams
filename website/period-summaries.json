@@ -1539,6 +1539,40 @@
         "outputTokens": 717,
         "costUsd": 0.001068
       }
+    },
+    "2026-12-31": {
+      "headline": "Certified hardware tables add Logitech Rally Bar Huddle, Dock Flex, and Yealink EXP55",
+      "overview": "Teams Devices documentation updates add or revise three hardware references: Logitech Rally Bar Huddle (VR0034) is listed under Teams Rooms for Android with September 3, 2027 alongside its existing certification information; Logitech Dock Flex (VR0035) is listed for Teams Panels with certification on September 3, 2026 and expiration on September 3, 2027; and Yealink EXP55 is recorded as supported on MP55 E2 with firmware version 176.15.0.200 and an October 15, 2029 date.",
+      "adminImpact": "Administrators reviewing Teams Rooms, Teams Panels, or certified device compatibility should use the revised hardware tables. The supplied guidance states that no action is required.",
+      "keyChanges": [
+        {
+          "title": "Rally Bar Huddle is listed for Teams Rooms on Android",
+          "detail": "The Certified Hardware Android table now identifies Logitech Rally Bar Huddle (VR0034) under Teams Rooms for Android and includes September 3, 2027 alongside the existing certification information.",
+          "product": "Devices",
+          "sourceId": "doc-2026-12-31-certified-hardware-android-01"
+        },
+        {
+          "title": "Dock Flex receives Teams Panels certification dates",
+          "detail": "The Teams Panels hardware table now lists Logitech Dock Flex (VR0035), with a September 3, 2026 certification date and September 3, 2027 expiration date.",
+          "product": "Devices",
+          "sourceId": "doc-2026-12-31-end-of-certification-02"
+        },
+        {
+          "title": "Yealink EXP55 support is documented for MP55 E2",
+          "detail": "The certified hardware documentation now lists Yealink EXP55 as supported on MP55 E2, with version 176.15.0.200 and an October 15, 2029 date.",
+          "product": "Devices",
+          "sourceId": "doc-2026-12-31-firmware-03"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-31T02:29:59.536Z",
+      "usage": {
+        "inputTokens": 1244,
+        "outputTokens": 1124,
+        "costUsd": 0.001598
+      }
     }
   },
   "weeks": {
@@ -1911,43 +1945,43 @@
       }
     },
     "2026-12-28": {
-      "headline": "Meeting Migration Service procedures are documented as legacy V1.x voice-report guidance is removed",
-      "overview": "This was mainly a documentation-maintenance week, but two changes have clear operational relevance: a new Meeting Migration Service reference documents CVI migration execution and invitation updates, while the GCCH and DoD V1.64 historical-reports page was removed after recording that V1.x support ended July 8, 2026. SIP Gateway device classifications were also made more precise. The remaining edits largely refine wording, dates, punctuation, and descriptions of existing settings.",
-      "adminImpact": "Review the MMS procedure before migration work, especially the manual execution requirement for CVI migrations after partner policy changes, processing delays, retries, limitations, and its effect on the online meeting information block. Administrators still using V1.x voice-report templates should move to V3.x.x. SIP Gateway administrators can use the revised device classifications and firmware guidance when checking supported hardware.",
+      "headline": "Meeting Migration Service procedures documented as V1.x voice reports point to V3.x.x",
+      "overview": "This was a mostly maintenance-oriented week, but two administrator-relevant changes stand out: a new article details how the Meeting Migration Service (MMS) operates, particularly for CVI migrations, and the GCCH and DoD V1.64 Voice Applications Historical Reports page was removed after V1.x support ended July 8, 2026. Device tables also added or refreshed certification records, while meeting, compliance, QoS, and recording edits primarily clarified existing guidance.",
+      "adminImpact": "Review the MMS procedure before using it for migrations: CVI migrations require manual MMS execution after partner policy changes, processing has documented timing, limitations, and retries, and MMS overwrites the online meeting information block. Administrators still using V1.x templates should move to V3.x.x because V1.x support ended July 8, 2026. Hardware administrators can use the refreshed certification tables; no required policy or configuration changes are identified.",
       "keyChanges": [
         {
-          "title": "New MMS reference defines CVI execution and invitation updates",
-          "detail": "The new Meeting Migration Service page documents triggers, processing timing, retries, limitations, and how MMS updates future meeting invitations. CVI migrations require manual MMS execution after the partner policy changes, and MMS overwrites the online meeting information block.",
+          "title": "MMS guidance defines CVI execution and meeting-invite behavior",
+          "detail": "The new Meeting Migration Service article documents triggers, processing, limitations, timing, retries, and updates to future meeting invitations. CVI migrations require administrators to run MMS manually after partner policy changes, and MMS overwrites the online meeting information block.",
           "product": "Migration",
           "sourceId": "doc-2026-12-29-using-the-meeting-migration-service-mms-microsoft-teams-01"
         },
         {
-          "title": "Legacy V1.x historical-reports guidance is removed for GCCH and DoD",
-          "detail": "The V1.64 Voice Applications Historical Reports page was deleted. Its content stated that V1.x support ended July 8, 2026 and directed customers to V3.x.x, so administrators using V1.x templates should migrate.",
+          "title": "GCCH and DoD V1.64 voice-report documentation was removed",
+          "detail": "The V1.64 Voice Applications Historical Reports page was deleted. Its content states that V1.x support ended July 8, 2026, and directs customers to V3.x.x; administrators using V1.x templates should migrate.",
           "product": "Analytics",
           "sourceId": "doc-2026-12-30-aa-cq-cqd-historical-reports-v164-01"
         },
         {
-          "title": "SIP Gateway tables sharpen Rove and Yealink device classifications",
-          "detail": "The supported-device table now classifies listed Rove and Yealink models as DECT Handset or DECT Base Station instead of using broader or abbreviated labels. Firmware versions and update guidance remain documented.",
+          "title": "Teams Rooms for Android table adds Logitech Rally Bar Huddle",
+          "detail": "The certified hardware table now identifies Logitech Rally Bar Huddle (VR0034) under Teams Rooms for Android and includes September 3, 2027 alongside the existing certification information.",
           "product": "Devices",
-          "sourceId": "doc-2026-12-29-sip-gateway-plan-02"
+          "sourceId": "doc-2026-12-31-certified-hardware-android-01"
         },
         {
-          "title": "Call Quality guidance links QoS explanations to implementation instructions",
-          "detail": "The Monitor Call Quality page refines its wording about federated-meeting visibility and QoS, and the QoS link now explicitly points to implementation instructions.",
-          "product": "Call quality",
-          "sourceId": "doc-2026-12-29-monitor-call-quality-qos-07"
+          "title": "Teams Panel table adds Logitech Dock Flex certification dates",
+          "detail": "The Teams Panels hardware table now lists Logitech Dock Flex (VR0035), with a September 3, 2026 certification date and a September 3, 2027 expiration date.",
+          "product": "Devices",
+          "sourceId": "doc-2026-12-31-end-of-certification-02"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-30T02:30:13.927Z",
+      "generatedAt": "2026-12-31T02:29:59.536Z",
       "usage": {
-        "inputTokens": 1946,
-        "outputTokens": 2619,
-        "costUsd": 0.003532
+        "inputTokens": 2289,
+        "outputTokens": 3674,
+        "costUsd": 0.004867
       }
     }
   },
@@ -1999,65 +2033,59 @@
       }
     },
     "2026-12": {
-      "headline": "Teams device health monitoring shifts to Teams Rooms Pro Management by January 2027",
-      "overview": "December’s biggest administrator deadline is the move of Teams device-state rules and health alerts out of the Teams admin center: monitoring shifts to the Teams Rooms Pro Management portal by January 2027, and existing TAC configurations will not migrate. Microsoft also set a January 18 eCDN runner-key enforcement date and announced new meeting-AI policy names, default external-chat file sharing, and explicit Copilot consent for PSTN participants.",
-      "adminImpact": "Reconfigure device alerts and integrations in Teams Rooms Pro Management for the January 2027 retirement. Generate and configure tenant-specific eCDN runner keys by January 18, update scripts that reference the Copilot meeting policy, review the external-chat attachment default, and account for the new PSTN consent-and-muting flow in support guidance.",
+      "headline": "eCDN Silent Test runners require tenant-specific keys by January 18, 2027",
+      "overview": "December brings one hard security deadline and one management transition: legacy Microsoft eCDN Silent Test runners need tenant-specific runner keys by January 18, while Teams admin center device state rules and health alerts retire by January 2027 without configuration migration. Teams also announced a split of Copilot meeting controls, default file sharing in external chats, and desktop and web messaging for mixed MTO group chats.",
+      "adminImpact": "Generate and configure eCDN runner keys before January 18. Rebuild Teams device state rules, health alerts, and integrations in the Teams Rooms Pro Management portal because existing TAC configurations will not migrate. Update automation that references the Copilot meeting policy, review the external-chat file-sharing default, and inform users about the MTO group-chat rollout.",
       "keyChanges": [
         {
-          "title": "Teams admin center device rules and health alerts retire",
-          "detail": "The Teams admin center’s device state rules and health alerts will retire by January 2027 as monitoring moves to the Teams Rooms Pro Management portal. Existing TAC configurations and alerts will not migrate, so administrators must reconfigure alerts and integrations there. The end-user experience remains unchanged.",
-          "product": "Teams device management",
-          "sourceId": "MC1469551"
-        },
-        {
-          "title": "Legacy Microsoft eCDN Silent Test runners require tenant-specific keys",
-          "detail": "By January 18, 2027, legacy Microsoft eCDN Silent Test runners must use tenant-specific runner keys. The requirement covers script-based and Direct Runner deployments on Windows and Mac; administrators must generate and configure keys through the Microsoft eCDN admin portal before enforcement.",
+          "title": "eCDN runner-key enforcement affects legacy Silent Test deployments",
+          "detail": "Starting January 18, 2027, legacy Silent Test runners must use tenant-specific runner keys. The requirement covers script-based and Direct Runner deployments on Windows and Mac; administrators should generate and configure the keys in the Microsoft eCDN admin portal.",
           "product": "Microsoft eCDN",
           "sourceId": "MC1575961"
         },
         {
-          "title": "Teams replaces the Copilot meeting policy with two controls",
-          "detail": "Starting in January 2027, Teams will replace the Copilot meeting policy with MeetingAI and TranscriptionWithMeetingAI. Existing settings will be automatically mapped, but scripts and policy references need updating. Microsoft says the change does not alter data processing.",
-          "product": "Teams meetings and AI controls",
+          "title": "Teams device state rules and health alerts retire from TAC",
+          "detail": "Teams admin center device state rules and health alerts retire by January 2027 as monitoring moves to the Teams Rooms Pro Management portal. Existing configurations and alerts will not migrate, so administrators must reconfigure them in the new portal; the end-user experience is unchanged.",
+          "product": "Teams admin center and Teams Rooms Pro Management",
+          "sourceId": "MC1469551"
+        },
+        {
+          "title": "Copilot meeting policy is replaced by two named controls",
+          "detail": "Beginning in January 2027, MeetingAI and TranscriptionWithMeetingAI replace the Copilot meeting policy for meetings. Existing settings will be automatically mapped, but scripts and policy references need updating. Microsoft says the change does not alter data processing.",
+          "product": "Teams meetings and Copilot",
           "sourceId": "MC1532253"
         },
         {
-          "title": "External-chat file attachments become enabled by default",
-          "detail": "Starting in January 2027, Attach file and drag-and-drop will be enabled by default in external chats. Existing OneDrive and SharePoint sharing policies still apply; files are stored in the sender’s OneDrive with permissions assigned to chat participants. Administrators can disable the capability through Teams PowerShell.",
-          "product": "Teams external chats",
+          "title": "External-chat attachments become enabled by default",
+          "detail": "Starting in January 2027, Attach file and drag-and-drop become available by default in external chats. Files are stored in the sender’s OneDrive, permissions are assigned to chat participants, and existing OneDrive and SharePoint sharing policies continue to apply. Administrators can disable the capability through Teams PowerShell.",
+          "product": "Teams external chat",
           "sourceId": "MC1479514"
         },
         {
-          "title": "PSTN participants receive a combined Copilot consent prompt",
-          "detail": "From mid-January 2027, Explicit Consent for Copilot will extend to PSTN participants in Teams meetings and 1:1 calls. One prompt covers recording, transcription, and Copilot; participants press 1 to consent or 2 to decline and remain muted until they consent.",
-          "product": "Teams meetings and 1:1 calls",
-          "sourceId": "MC1593027"
+          "title": "Mixed MTO group chats add desktop and web messaging",
+          "detail": "Messaging in mixed multi-tenant organization group chats rolls out on desktop and the web from December 2026 through February 2027, aligning with mobile behavior. Chats containing only MTO users remain blocked; no administrator action is required, but users should be informed.",
+          "product": "Teams mixed multi-tenant organization group chats",
+          "sourceId": "MC1583201"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-30T02:30:13.927Z",
+      "generatedAt": "2026-12-31T02:29:59.536Z",
       "usage": {
-        "inputTokens": 6744,
-        "outputTokens": 9427,
-        "costUsd": 0.012661
+        "inputTokens": 6763,
+        "outputTokens": 3321,
+        "costUsd": 0.005338
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-30T02:30:13.927Z",
+  "generatedAt": "2026-12-31T02:29:59.536Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
   },
   "usageByDay": {
-    "2026-11-25": {
-      "inputTokens": 30965,
-      "outputTokens": 24951,
-      "requests": 6,
-      "costUsd": 0.036134
-    },
     "2026-11-26": {
       "inputTokens": 16973,
       "outputTokens": 14896,
@@ -2213,18 +2241,24 @@
       "outputTokens": 12763,
       "requests": 3,
       "costUsd": 0.017261
+    },
+    "2026-12-31": {
+      "inputTokens": 10296,
+      "outputTokens": 8119,
+      "requests": 3,
+      "costUsd": 0.011802
     }
   },
   "lastRun": {
-    "inputTokens": 9726,
-    "outputTokens": 12763,
+    "inputTokens": 10296,
+    "outputTokens": 8119,
     "requests": 3,
-    "costUsd": 0.017261
+    "costUsd": 0.011802
   },
   "totalUsage": {
-    "inputTokens": 904596,
-    "outputTokens": 904682,
-    "requests": 206,
-    "costUsd": 1.266537
+    "inputTokens": 914892,
+    "outputTokens": 912801,
+    "requests": 209,
+    "costUsd": 1.278339
   }
 }

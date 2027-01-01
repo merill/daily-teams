@@ -1,0 +1,61 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Teams/aa-cq-reference-cmdlets.md",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 7,
+      "changes": 26,
+      "patch": "diff --git a/Teams/aa-cq-reference-cmdlets.md b/Teams/aa-cq-reference-cmdlets.md\nindex dd96086..867cffe 100644\n--- a/Teams/aa-cq-reference-cmdlets.md\n+++ b/Teams/aa-cq-reference-cmdlets.md\n@@ -15,7 +15,7 @@ author: CLYVR\n ms.author: colongma\n manager: roykuntz\n ms.reviewer: colongma\n-ms.date: 2026-11-30T00:00:00Z\n+ms.date: 2026-12-31T00:00:00Z\n ms.topic: reference\n ms.tgt.pltfrm: cloud\n ms.service: msteams\n@@ -80,6 +80,7 @@ The following cmdlets are specific to Teams Phone Agent feature configuration. T\n - [Get-CsMainlineAttendantSupportedLanguages](/en-us/powershell/module/microsoftteams/get-csmainlineattendantsupportedlanguages)\r\n - [Get-CsMainlineAttendantSupportedVoices](/en-us/powershell/module/microsoftteams/get-csmainlineattendantsupportedvoices)\r\n - [Get-CsMainlineAttendantTenantInformation](/en-us/powershell/module/microsoftteams/get-csmainlineattendanttenantinformation)\r\n+- [Get-CsAutoAttendantSupportedTimeZone](/en-us/powershell/module/microsoftteams/Get-CsAutoAttendantSupportedTimeZone)\r\n \r\n ## Auto Attendant\r\n \r\n@@ -105,6 +106,8 @@ The following cmdlets allow you to create and manage an Auto Attendant:\n - [New-CsAutoAttendantCallHandlingAssociation](/en-us/powershell/module/microsoftteams/New-CsAutoAttendantCallHandlingAssociation)\r\n - [Get-CsAutoAttendantStatus](/en-us/powershell/module/microsoftteams/Get-CsAutoAttendantStatus)\r\n - [Get-CsAutoAttendantTenantInformation](/en-us/powershell/module/microsoftteams/Get-CsAutoAttendantTenantInformation)\r\n+- [Get-CsAutoAttendantSupportedLanguage](/en-us/powershell/module/microsoftteams/Get-CsAutoAttendantSupportedLanguage)\r\n+- [Get-CsAutoAttendantSupportedTimeZone](/en-us/powershell/module/microsoftteams/Get-CsAutoAttendantSupportedTimeZone)\r\n \r\n For a step-by-step guide to creating an Auto Attendant with PowerShell, see [Creating Auto attendants with PowerShell cmdlets](aa-cq-setup-auto-attendant-cmdlets)\r\n \r\n@@ -139,12 +142,16 @@ The following cmdlets allow you to create and manage Compliance Recording for Ca\n \r\n The following cmdlets are also required to manage common components of Teams Phone Agent, Auto Attendant and Call Queue such as:\r\n \r\n-- Users\r\n+- Automatic Recording for Teams Phone Agent and Call Queue\r\n+- Users and Teams\r\n - Resource accounts\r\n-- Licenses\r\n-- Phone numbers\r\n-- Audio files (for Auto Attendant and Call Queue only)\r\n-- Supported languages (for Auto Attendant and Call Queue only. See Teams Phone Agent for equivalent cmdlets.)\r\n+- Teams Phone Resource Account licenses\r\n+- Phone number assignment\r\n+- Audio files (for Auto Attendant and Call Queues only)\r\n+- Supported languages (for Auto Attendant and Call Queue only)\r\n+- Supported languages and voices for Teams Phone Agent\r\n+- Supported time zones\r\n+- Voice applications policies\r\n \r\n ### Automatic Recording for Teams Phone Agent and Call Queue\r\n \r\n@@ -197,7 +204,12 @@ The following cmdlets allow you to create and manage Automatic Recording templat\n \r\n - [Get-CsAutoAttendantSupportedLanguage](/en-us/powershell/module/microsoftteams/Get-CsAutoAttendantSupportedLanguage)\r\n \r\n-### Supported time zones (for Teams Phone Agent and Auto Attendant only)\r\n+### Supported languages and voices for Teams Phone Agent\r\n+\r\n+- [Get-CsMainlineAttendantSupportedLanguages](/en-us/powershell/module/microsoftteams/get-csmainlineattendantsupportedlanguages)\r\n+- [Get-CsMainlineAttendantSupportedVoices](/en-us/powershell/module/microsoftteams/get-csmainlineattendantsupportedvoices)\r\n+\r\n+### Supported time zones\r\n \r\n - [Get-CsAutoAttendantSupportedTimeZone](/en-us/powershell/module/microsoftteams/Get-CsAutoAttendantSupportedTimeZone)\r\n \r\n",
+      "baseCommitSha": "5f9b6246772fc8fab2a69e38deae10f7cad8d4fb",
+      "commitSha": "efe95f7a880ee6aeadff1a6895852c38ee946afc",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-31 22:35:00 +0000",
+      "githubUrl": "https://github.com/merill/teams-docs-mirror/blob/main/Teams/aa-cq-reference-cmdlets.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-reference-cmdlets",
+      "eventId": "teams-docs:efe95f7a880ee6aeadff1a6895852c38ee946afc:modified:Teams/aa-cq-reference-cmdlets.md",
+      "firstSeenAt": "2027-01-01T02:30:34.055Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Auto attendant and call queue reference adds setup details",
+        "summary": "The page now includes PowerShell links for supported languages and time zones, Teams Phone Agent languages and voices, automatic recording, resource account licensing, phone number assignment, audio files, and voice application policies.",
+        "adminImpact": "Administrators have updated configuration requirements and cmdlet references for Teams Phone Agent, Auto Attendant, and Call Queue setup. No action is explicitly required.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 1,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 1 updated, and 0 removed Microsoft Teams documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Microsoft Teams",
+        "summary": "The page now includes PowerShell links for supported languages and time zones, Teams Phone Agent languages and voices, automatic recording, resource account licensing, phone number assignment, audio files, and voice application policies.",
+        "sourceFiles": [
+          "Teams/aa-cq-reference-cmdlets.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Microsoft Teams",
+        "detail": "The page now includes PowerShell links for supported languages and time zones, Teams Phone Agent languages and voices, automatic recording, resource account licensing, phone number assignment, audio files, and voice application policies."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}

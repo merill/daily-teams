@@ -1573,6 +1573,28 @@
         "outputTokens": 1124,
         "costUsd": 0.001598
       }
+    },
+    "2027-01-01": {
+      "headline": "Teams Phone cmdlet references add links for Agent, Call Queue, and Auto Attendant setup",
+      "overview": "A single Teams Phone reference page was updated with broader PowerShell links for configuration topics spanning Teams Phone Agent, Auto Attendant, and Call Queue.",
+      "adminImpact": "Administrators have updated configuration requirements and cmdlet references available for these setups. No action is explicitly required.",
+      "keyChanges": [
+        {
+          "title": "PowerShell references expand across Teams Phone configuration topics",
+          "detail": "The Aa Cq Reference Cmdlets page now includes PowerShell links for supported languages and time zones, Teams Phone Agent languages and voices, automatic recording, resource account licensing, phone number assignment, audio files, and voice application policies.",
+          "product": "Teams Phone",
+          "sourceId": "doc-2027-01-01-aa-cq-reference-cmdlets-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2027-01-01T02:30:42.453Z",
+      "usage": {
+        "inputTokens": 1045,
+        "outputTokens": 695,
+        "costUsd": 0.001043
+      }
     }
   },
   "weeks": {
@@ -1945,31 +1967,37 @@
       }
     },
     "2026-12-28": {
-      "headline": "Meeting Migration Service procedures documented as V1.x voice reports point to V3.x.x",
-      "overview": "This was a mostly maintenance-oriented week, but two administrator-relevant changes stand out: a new article details how the Meeting Migration Service (MMS) operates, particularly for CVI migrations, and the GCCH and DoD V1.64 Voice Applications Historical Reports page was removed after V1.x support ended July 8, 2026. Device tables also added or refreshed certification records, while meeting, compliance, QoS, and recording edits primarily clarified existing guidance.",
-      "adminImpact": "Review the MMS procedure before using it for migrations: CVI migrations require manual MMS execution after partner policy changes, processing has documented timing, limitations, and retries, and MMS overwrites the online meeting information block. Administrators still using V1.x templates should move to V3.x.x because V1.x support ended July 8, 2026. Hardware administrators can use the refreshed certification tables; no required policy or configuration changes are identified.",
+      "headline": "Meeting Migration Service guidance documents CVI migration procedures and processing constraints",
+      "overview": "The week’s main operationally relevant change is new guidance for Teams Meeting Migration Service (MMS), covering triggers, processing timing, limitations, retries, and updates to future meeting invitations. It specifies that CVI migrations require manual MMS execution after partner policy changes and that MMS overwrites the online meeting information block. Separately, the GCCH and DoD V1.64 Voice Applications Historical Reports page was removed after stating that V1.x support ended July 8, 2026, with V3.x.x as the supported direction. Most remaining updates are reference maintenance for Teams Phone, devices, meetings, and call-quality guidance.",
+      "adminImpact": "Review the MMS procedure before CVI migrations, including its documented processing delay, limitations, retry behavior, and invitation-overwrite behavior; run MMS manually after partner policy changes. Administrators still using V1.x Voice Applications Historical Reports templates should migrate to V3.x.x because support ended July 8, 2026. The Teams Phone, SIP Gateway, and hardware updates refresh configuration and compatibility references but do not identify a required policy change.",
       "keyChanges": [
         {
-          "title": "MMS guidance defines CVI execution and meeting-invite behavior",
-          "detail": "The new Meeting Migration Service article documents triggers, processing, limitations, timing, retries, and updates to future meeting invitations. CVI migrations require administrators to run MMS manually after partner policy changes, and MMS overwrites the online meeting information block.",
+          "title": "MMS guidance documents the CVI migration procedure and constraints",
+          "detail": "The new Meeting Migration Service page covers MMS triggers, processing timing, limitations, and retries, and explains how it updates future meeting invitations. CVI migrations require manual MMS execution after partner policy changes, and MMS overwrites the online meeting information block.",
           "product": "Migration",
           "sourceId": "doc-2026-12-29-using-the-meeting-migration-service-mms-microsoft-teams-01"
         },
         {
-          "title": "GCCH and DoD V1.64 voice-report documentation was removed",
-          "detail": "The V1.64 Voice Applications Historical Reports page was deleted. Its content states that V1.x support ended July 8, 2026, and directs customers to V3.x.x; administrators using V1.x templates should migrate.",
+          "title": "GCCH and DoD V1.x historical reports reference is removed",
+          "detail": "The V1.64 Voice Applications Historical Reports page was deleted. Its documented status said V1.x support ended July 8, 2026, and directed customers to V3.x.x. Administrators using V1.x templates should migrate.",
           "product": "Analytics",
           "sourceId": "doc-2026-12-30-aa-cq-cqd-historical-reports-v164-01"
         },
         {
-          "title": "Teams Rooms for Android table adds Logitech Rally Bar Huddle",
-          "detail": "The certified hardware table now identifies Logitech Rally Bar Huddle (VR0034) under Teams Rooms for Android and includes September 3, 2027 alongside the existing certification information.",
-          "product": "Devices",
-          "sourceId": "doc-2026-12-31-certified-hardware-android-01"
+          "title": "Teams Phone cmdlet reference expands setup links",
+          "detail": "The updated reference now includes PowerShell links for supported languages and time zones, Teams Phone Agent languages and voices, automatic recording, resource-account licensing, phone-number assignment, audio files, and voice application policies. It provides refreshed lookup material for Teams Phone Agent, Auto Attendant, and Call Queue configuration; no required action is stated.",
+          "product": "Teams Phone",
+          "sourceId": "doc-2027-01-01-aa-cq-reference-cmdlets-01"
         },
         {
-          "title": "Teams Panel table adds Logitech Dock Flex certification dates",
-          "detail": "The Teams Panels hardware table now lists Logitech Dock Flex (VR0035), with a September 3, 2026 certification date and a September 3, 2027 expiration date.",
+          "title": "SIP Gateway tables clarify Rove and Yealink DECT roles",
+          "detail": "Listed Rove and Yealink models are now classified as DECT Handset or DECT Base Station instead of broader or abbreviated labels. Firmware versions and update guidance remain documented, giving administrators a clearer way to identify supported devices.",
+          "product": "Devices",
+          "sourceId": "doc-2026-12-29-sip-gateway-plan-02"
+        },
+        {
+          "title": "Teams Panel certification table adds Logitech Dock Flex lifecycle dates",
+          "detail": "The Teams Panels hardware table now lists Logitech Dock Flex (VR0035), with a September 3, 2026 certification date and September 3, 2027 expiration date. Administrators reviewing supported Teams Panel hardware should use the revised table.",
           "product": "Devices",
           "sourceId": "doc-2026-12-31-end-of-certification-02"
         }
@@ -1977,11 +2005,11 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-31T02:29:59.536Z",
+      "generatedAt": "2027-01-01T02:30:42.453Z",
       "usage": {
-        "inputTokens": 2289,
-        "outputTokens": 3674,
-        "costUsd": 0.004867
+        "inputTokens": 2435,
+        "outputTokens": 4695,
+        "costUsd": 0.006121
       }
     }
   },
@@ -2077,21 +2105,37 @@
         "outputTokens": 3321,
         "costUsd": 0.005338
       }
+    },
+    "2027-01": {
+      "headline": "Teams Phone PowerShell references now link Agent voices, licensing, and policies",
+      "overview": "The January update adds PowerShell links covering supported languages and time zones, Teams Phone Agent languages and voices, automatic recording, resource account licensing, phone number assignment, audio files, and voice application policies. The expanded reference supports Teams Phone Agent, Auto Attendant, and Call Queue configuration.",
+      "adminImpact": "Administrators can use the added references when checking Teams Phone Agent, Auto Attendant, and Call Queue setup requirements. No specific administrative action is stated as required.",
+      "keyChanges": [
+        {
+          "title": "Teams Phone cmdlet reference expands configuration links",
+          "detail": "The “Aa Cq Reference Cmdlets” page now links to references for supported languages and time zones, Teams Phone Agent languages and voices, automatic recording, resource account licensing, phone number assignment, audio files, and voice application policies.",
+          "product": "Teams Phone",
+          "sourceId": "doc-2027-01-01-aa-cq-reference-cmdlets-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2027-01-01T02:30:42.453Z",
+      "usage": {
+        "inputTokens": 1093,
+        "outputTokens": 730,
+        "costUsd": 0.001095
+      }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-31T02:29:59.536Z",
+  "generatedAt": "2027-01-01T02:30:42.453Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
   },
   "usageByDay": {
-    "2026-11-26": {
-      "inputTokens": 16973,
-      "outputTokens": 14896,
-      "requests": 3,
-      "costUsd": 0.02127
-    },
     "2026-11-28": {
       "inputTokens": 16615,
       "outputTokens": 16536,
@@ -2247,18 +2291,24 @@
       "outputTokens": 8119,
       "requests": 3,
       "costUsd": 0.011802
+    },
+    "2027-01-01": {
+      "inputTokens": 4573,
+      "outputTokens": 6120,
+      "requests": 3,
+      "costUsd": 0.008259
     }
   },
   "lastRun": {
-    "inputTokens": 10296,
-    "outputTokens": 8119,
+    "inputTokens": 4573,
+    "outputTokens": 6120,
     "requests": 3,
-    "costUsd": 0.011802
+    "costUsd": 0.008259
   },
   "totalUsage": {
-    "inputTokens": 914892,
-    "outputTokens": 912801,
-    "requests": 209,
-    "costUsd": 1.278339
+    "inputTokens": 919465,
+    "outputTokens": 918921,
+    "requests": 212,
+    "costUsd": 1.286598
   }
 }
